@@ -8,8 +8,8 @@ from openai import OpenAI
 # ==========================================
 # 1. 配置参数 (请在此处修改为你的实际配置)
 # ==========================================
-API_KEY = "sk-jx7RdM46bEIIGBlb40088871Ea2a40A2A85d91Dc76E3BbF2"
-BASE_URL = "https://api.v3.cm/v1" # 如果使用中转或其他兼容服务，请修改此处
+API_KEY = "<your_api_key>"
+BASE_URL = "<your_base_url>"  # 如果使用中转或其他兼容服务，请修改此处
 MODEL_NAME = "gpt-4o-2024-11-20" # 推荐使用 gpt-4o 以保证复杂指令的遵循能力
 
 # 初始化 OpenAI 客户端

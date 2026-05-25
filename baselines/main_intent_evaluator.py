@@ -15,8 +15,8 @@ from openai import OpenAI
 # ==========================================
 # 1. 配置参数
 # ==========================================
-API_KEY = "sk-jx7RdM46bEIIGBlb40088871Ea2a40A2A85d91Dc76E3BbF2"
-BASE_URL = "https://api.v3.cm/v1"
+API_KEY = "<your_api_key>"
+BASE_URL = "<your_base_url>"
 MODEL_NAME = "gpt-4o-2024-11-20"
 
 client = OpenAI(

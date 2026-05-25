@@ -9,9 +9,9 @@ from openai import OpenAI
 # ==========================================
 # 1. API 配置 (在这里填入你的配置)
 # ==========================================
-API_KEY = "sk-2w7rgyhWBmzeFR5y9bB3Ba707a1344BeA894359c4f3f0414"
+API_KEY = "<your_api_key>"
 # 注意：很多中转 API 或者 vLLM 部署的服务，base_url 结尾通常需要带上 "/v1"
-BASE_URL = "https://api.gpt.ge/v1"
+BASE_URL = "<your_base_url>"
 # 替换为你实际调用的模型名称 (例如 "gemini-1.5-pro", "gpt-4o", "qwen-max" 等)
 # MODEL_NAME = "gemini-1.5-pro" 
 MODEL_NAME = "gpt-4o-2024-11-20" 

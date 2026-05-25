@@ -19,8 +19,8 @@ from codecarbon import EmissionsTracker
 # ==========================================
 # 1. 基础配置
 # ==========================================
-API_KEY = "sk-2w7rgyhWBmzeFR5y9bB3Ba707a1344BeA894359c4f3f0414"
-BASE_URL = "https://api.gpt.ge/v1"
+API_KEY = "<your_api_key>"
+BASE_URL = "<your_base_url>"
 # MODEL_NAME = "gpt-4-turbo-2024-04-09"
 MODEL_NAME = "gpt-4-turbo"
 TEMPERATURE = 0.6

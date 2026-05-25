@@ -4,6 +4,17 @@
 
 Summarizing user intent from historical GUI interactions is key to personalized recommendation and proactive assistance. Running this task on mobile devices, however, is challenging: models must fit within tight latency and energy budgets, and sending screen captures to the cloud raises privacy concerns. We propose **IntentSum**, a lightweight framework that converts GUI trajectories into text via OCR. It then applies hierarchical temporal and spatial filtering to compress long trajectories while preserving action-relevant screen semantics. The filtered elements are reorganized into structured sequences, and a small encoder-decoder model (<300M) is fine-tuned to generate intent summaries. On the Android in the Zoo benchmark, IntentSum with Flan-T5-base (247M) achieves 0.674 BiFact F1, outperforming a 7B multimodal baseline. It also cuts inference latency by 46× and energy use by 169×, with similar efficiency gains on AndroidControl.
 
+## Environment Setup
+
+```bash
+conda env create -f environment.yml
+conda activate intentsum
+```
+
+The environment includes all core dependencies: PyTorch, transformers, PaddleOCR, vLLM, einops, scikit-learn.
+
+The training scripts automatically set `LD_LIBRARY_PATH` and `LD_PRELOAD` for CXXABI compatibility within the conda environment.
+
 ## Datasets
 
 Download the datasets and place them under `datasets/`:
@@ -44,8 +55,8 @@ Edit the parameter block at the top of the script:
 | `COMPRESS_HISTORY` | `0` | Set to `1` to drop SCROLL steps from history |
 | `SEED` | `42` | Random seed |
 | `GPU_ID` | `1` | Which GPU to use (via `CUDA_VISIBLE_DEVICES`) |
-| `TRAIN_SAMPLE` | `-1` | Training sample limit; `-1` = full dataset. Recommended: `5000` for AndroidControl |
-| `TEST_SAMPLE` | `-1` | Test sample limit; `-1` = full. Recommended: `500` for AndroidControl |
+| `TRAIN_SAMPLE` | `-1` | Training sample limit; `-1` = full dataset. |
+| `TEST_SAMPLE` | `-1` | Test sample limit; `-1` = full. |
 | `NOTE` | `"fix_baap2_5.3final"` | Suffix appended to checkpoint directory name |
 
 **OCR Filter Strategy** (`OCR_FILTER_STRATEGY`):
@@ -135,8 +146,3 @@ intentsum/
 └── checkpoints/               # Model checkpoints (git-ignored)
 ```
 
-## Requirements
-
-Core dependencies: PyTorch, transformers, PaddleOCR, vLLM (for BiFact evaluation), einops, scikit-learn.
-
-Conda environment with `LD_LIBRARY_PATH` fix for CXXABI compatibility is recommended (the scripts handle this automatically).
