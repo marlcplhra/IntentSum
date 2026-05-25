@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to bottom of screen",
+    "Select 'Undo I Save'",
+    "Navigate back to top of screen",
+    "Perform search action",
+    "Enter query 'razer naga'"
+  ],
+  "traj_id": "SINGLE-2707426872969833055.586-865.0115"
+}

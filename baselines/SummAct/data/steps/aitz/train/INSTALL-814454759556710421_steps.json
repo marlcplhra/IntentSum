@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Open search bar",
+    "Enter 'Instagram' in search bar",
+    "Select 'Instagram' from search results",
+    "Initiate installation process"
+  ],
+  "traj_id": "INSTALL-814454759556710421"
+}

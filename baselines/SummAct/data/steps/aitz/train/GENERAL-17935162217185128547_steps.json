@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open compose email",
+    "Set recipient as provided email address",
+    "Enter subject 'What is the speed of a tiger?'",
+    "Compose message",
+    "Perform task search about tigers",
+    "Search for restaurants in Los Angeles",
+    "Search for hotels in Austin TX",
+    "Search for 3 bedroom apartments in Los Angeles"
+  ],
+  "traj_id": "GENERAL-17935162217185128547"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to search bar",
+    "Type 'Red Lobster'",
+    "Press Enter/Search",
+    "Select 'Red Lobster'"
+  ],
+  "traj_id": "GENERAL-5505035922241145902"
+}

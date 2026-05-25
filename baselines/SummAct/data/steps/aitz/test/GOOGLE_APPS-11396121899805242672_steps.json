@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "View top content",
+    "Navigate to 'Safety & regulatory manual'",
+    "Scroll down in 'SIM status' section",
+    "Select 'Android'",
+    "Navigate to 'Model & hardware'"
+  ],
+  "traj_id": "GOOGLE_APPS-11396121899805242672"
+}

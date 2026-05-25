@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to product details page for JBL Charge 5",
+    "Dismiss the feedback request popup",
+    "Search for JBL Charge 4",
+    "Navigate to product details page for JBL Charge 4",
+    "Add JBL Charge 4 to the shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-11918678520210913410"
+}

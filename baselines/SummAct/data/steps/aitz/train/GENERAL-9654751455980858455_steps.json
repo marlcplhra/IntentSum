@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to Google search page",
+    "Search 'what is the speed of a plane'",
+    "Browse through results",
+    "Perform another search 'weather'",
+    "Search for 'how much does a 2 bedroom apartment rent for in Portland'",
+    "Browse through results",
+    "Perform final search 'news'"
+  ],
+  "traj_id": "GENERAL-9654751455980858455"
+}

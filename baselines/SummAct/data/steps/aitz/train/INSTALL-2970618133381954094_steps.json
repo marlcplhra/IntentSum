@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Downloads'",
+    "Search for 'Microsoft Authenticator'",
+    "Select search result",
+    "Enter installation details",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-2970618133381954094"
+}

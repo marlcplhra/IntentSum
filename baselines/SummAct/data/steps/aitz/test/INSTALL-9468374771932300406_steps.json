@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open App Store",
+    "Search for 'Facebook Messenger'",
+    "Select Facebook Messenger from search results",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-9468374771932300406"
+}

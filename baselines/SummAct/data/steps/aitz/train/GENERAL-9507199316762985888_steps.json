@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search bar",
+    "Search for 'Starbucks'",
+    "Select 'Starbucks' from search results",
+    "Navigate to directions"
+  ],
+  "traj_id": "GENERAL-9507199316762985888"
+}

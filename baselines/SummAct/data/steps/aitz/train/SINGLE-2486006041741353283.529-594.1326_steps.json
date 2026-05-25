@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Enter",
+    "Navigate to home screen",
+    "Open browser",
+    "Navigate to 'target.com'",
+    "Navigate to '/cart' page",
+    "Perform search with query 'Add usb-c to usb'",
+    "Select 'Search Results'"
+  ],
+  "traj_id": "SINGLE-2486006041741353283.529-594.1326"
+}

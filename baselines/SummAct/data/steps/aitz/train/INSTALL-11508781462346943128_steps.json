@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Settings",
+    "Find 'Backup and Sync' setting",
+    "Check upload size",
+    "Check upload over Wi-Fi option",
+    "Verify email address for backups"
+  ],
+  "traj_id": "INSTALL-11508781462346943128"
+}

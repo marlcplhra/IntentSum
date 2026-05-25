@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Find and tap 'Shop' menu",
+    "Find and tap 'Account' option",
+    "Find and tap 'Sign In/Up' button",
+    "Enter credentials for account creation or login"
+  ],
+  "traj_id": "WEB_SHOPPING-17689430548228061415"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to product details page",
+    "Verify product specifications",
+    "Scroll back to top",
+    "Add item to shopping cart"
+  ],
+  "traj_id": "SINGLE-2981609658862329662.404-506.1152"
+}

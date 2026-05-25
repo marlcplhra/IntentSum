@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select first item in cart",
+    "Open item details view",
+    "Navigate to 'Remove from Cart' option",
+    "Tap 'Remove from Cart'",
+    "Repeat process for each item in cart"
+  ],
+  "traj_id": "SINGLE-14403552035840715685.509-1289.1197"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Google Find My Device'",
+    "'Google Find My Device' search result selection",
+    "'Google Find My Device' installation initiation",
+    "'Google Find My Device' installation confirmation"
+  ],
+  "traj_id": "GOOGLE_APPS-11890967956924417732"
+}

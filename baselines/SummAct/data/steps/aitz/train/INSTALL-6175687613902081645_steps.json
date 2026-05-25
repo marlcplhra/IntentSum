@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Return to home screen",
+    "Navigate to 'Apps and Games' section",
+    "Perform search query 'uninstall Google Home'"
+  ],
+  "traj_id": "INSTALL-6175687613902081645"
+}

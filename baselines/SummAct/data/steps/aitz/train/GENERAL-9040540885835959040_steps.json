@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'U.S. dollar'",
+    "Clear search query",
+    "Enter 'capital of Uruguay'"
+  ],
+  "traj_id": "GENERAL-9040540885835959040"
+}

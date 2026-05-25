@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Flights' section",
+    "Scroll through flight updates",
+    "Expand 'All flight updates'",
+    "Search for specific flight update ('AY41')"
+  ],
+  "traj_id": "GENERAL-8774867208660363707"
+}

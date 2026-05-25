@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and open 'Settings' app",
+    "Navigate to 'Sound' section within 'Settings'"
+  ],
+  "traj_id": "GOOGLE_APPS-17439250185645266363"
+}

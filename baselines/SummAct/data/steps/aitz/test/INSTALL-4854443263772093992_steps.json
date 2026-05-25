@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Cash App'",
+    "Select 'Cash App' from search results",
+    "Navigate to 'Install' option",
+    "Initiate installation process",
+    "Confirm installation",
+    "Launch the installed application"
+  ],
+  "traj_id": "INSTALL-4854443263772093992"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to 'Apps' section",
+    "Search for 'Truecaller'",
+    "Select 'Truecaller' from search results",
+    "Initiate installation process",
+    "Wait for installation to complete",
+    "Open newly installed 'Truecaller' app",
+    "Proceed to login screen"
+  ],
+  "traj_id": "INSTALL-15527184072584438121"
+}

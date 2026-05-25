@@ -1,0 +1,23 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Select 'Settings' app",
+    "Navigate to 'Accounts & Sync' section",
+    "Add new account",
+    "Choose 'Email Account'",
+    "Enter email provider name ('Google', 'Outlook', 'Hotmail', 'Live', 'Yahoo', 'Exchange', 'Office 365', 'Other')",
+    "Enter email address",
+    "Set password",
+    "Confirm password",
+    "Agree to terms and conditions",
+    "Complete setup process",
+    "Navigate back to home screen",
+    "Perform search query ('nice wallpapers for desktop')",
+    "Open image results",
+    "Save selected wallpaper(s)",
+    "Switch to another app",
+    "Perform search query ('what time is it in Beijing China')",
+    "Display time information"
+  ],
+  "traj_id": "GENERAL-5927867599063427766"
+}

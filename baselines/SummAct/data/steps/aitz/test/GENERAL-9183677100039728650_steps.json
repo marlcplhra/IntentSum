@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate to 'Hotels' section",
+    "Search for 'hotels in buenos aires'",
+    "Filter results by location 'palermo'",
+    "View details of 'best hotels in buenos aires'",
+    "Explore 'luxury hotels in buenos aires'",
+    "Narrow search results to 'hotels in buenos aires recoleta'",
+    "Complete Search"
+  ],
+  "traj_id": "GENERAL-9183677100039728650"
+}

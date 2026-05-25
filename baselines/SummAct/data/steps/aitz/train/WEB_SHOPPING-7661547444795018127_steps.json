@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate from NewEgg to Amazon",
+    "Search for 'amazon' in browser",
+    "Access Amazon homepage",
+    "Locate and click 'Shopping Cart'",
+    "Identify items in shopping cart",
+    "Select item to delete",
+    "Initiate deletion process"
+  ],
+  "traj_id": "WEB_SHOPPING-7661547444795018127"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'Instagram' in App Store",
+    "Select 'Instagram Lite'",
+    "Enter search term 'Instagram Lite' in search bar",
+    "Press Enter/Go button",
+    "Click 'Get' button",
+    "Confirm installation",
+    "Wait for download and installation process to complete"
+  ],
+  "traj_id": "INSTALL-9087041576287226522"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Install WhatsApp Messenger",
+    "Provide email address for account creation",
+    "Add payment method for account creation",
+    "Open WhatsApp Messenger after installation"
+  ],
+  "traj_id": "INSTALL-12440843079810248134"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'flights'",
+    "Select 'Flights' option",
+    "Enter 'Zurich to Buenos Aires'",
+    "Click search button"
+  ],
+  "traj_id": "GENERAL-15534744386280595491"
+}

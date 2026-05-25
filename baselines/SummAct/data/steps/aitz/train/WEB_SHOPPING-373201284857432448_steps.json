@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate to Home Screen",
+    "Focus Input Field",
+    "Enter Query 'Crate&Barrel'",
+    "Press Enter Key"
+  ],
+  "traj_id": "WEB_SHOPPING-373201284857432448"
+}

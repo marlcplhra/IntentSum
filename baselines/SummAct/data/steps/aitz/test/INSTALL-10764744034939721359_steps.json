@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Google Play Store",
+    "Search for 'Skype'",
+    "Select Skype from search results",
+    "Install Skype"
+  ],
+  "traj_id": "INSTALL-10764744034939721359"
+}

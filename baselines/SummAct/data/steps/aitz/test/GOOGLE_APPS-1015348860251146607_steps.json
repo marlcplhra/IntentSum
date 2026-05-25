@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Add account' option",
+    "Enter email address for new account",
+    "Confirm email address entry",
+    "Provide password for new account",
+    "Save and complete account addition"
+  ],
+  "traj_id": "GOOGLE_APPS-1015348860251146607"
+}

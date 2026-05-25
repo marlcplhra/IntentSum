@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to App Store",
+    "Search for 'Adobe Acrobat Reader'",
+    "Select 'Install' button",
+    "Wait for installation to complete",
+    "Open installed app",
+    "Enter credentials in Microsoft Authenticator"
+  ],
+  "traj_id": "INSTALL-13003405398637427825"
+}

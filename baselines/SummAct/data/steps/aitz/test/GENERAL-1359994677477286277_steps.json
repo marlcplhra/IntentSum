@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'spotify'",
+    "Select Spotify app from search results",
+    "Initiate installation process",
+    "Complete installation"
+  ],
+  "traj_id": "GENERAL-1359994677477286277"
+}

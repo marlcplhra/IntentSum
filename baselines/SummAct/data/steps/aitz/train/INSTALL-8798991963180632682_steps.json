@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open App Store",
+    "Search for 'Walmart Shopping & Grocery'",
+    "Select 'Walmart Shopping & Grocery' from search results",
+    "Install 'Walmart Shopping & Grocery'"
+  ],
+  "traj_id": "INSTALL-8798991963180632682"
+}

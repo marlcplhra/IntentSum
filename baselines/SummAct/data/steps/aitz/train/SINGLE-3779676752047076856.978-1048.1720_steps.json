@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to first screen",
+    "Perform filtering operation with 'intel'",
+    "Perform filtering operation with 'CORE'",
+    "Perform filtering operation with '3060'",
+    "Select Dell Alienware Aurora from search results",
+    "View detailed information about selected product"
+  ],
+  "traj_id": "SINGLE-3779676752047076856.978-1048.1720"
+}

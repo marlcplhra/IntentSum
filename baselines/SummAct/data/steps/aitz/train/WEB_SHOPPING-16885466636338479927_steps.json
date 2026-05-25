@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search term 'dell xps'",
+    "Select category 'PC Laptops'",
+    "Scroll through results",
+    "Tap on specific product 'Dell XPS 13'",
+    "Add selected item to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-16885466636338479927"
+}

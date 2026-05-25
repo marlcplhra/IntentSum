@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Find suitable product for 'Razer Naga'",
+    "Evaluate products based on price, features, reviews etc.",
+    "Select the most preferred product among available options",
+    "Verify product availability",
+    "Check if there is enough stock for selected product",
+    "Navigate to 'Add to Cart' button",
+    "Click 'Add to Cart' button",
+    "Navigate to 'Proceed to Checkout' section",
+    "Confirm number of items in cart before checking out"
+  ],
+  "traj_id": "SINGLE-10942262977702411445.608-870.0047"
+}

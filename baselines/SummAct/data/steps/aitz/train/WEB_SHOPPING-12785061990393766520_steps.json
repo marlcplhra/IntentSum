@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to top of page",
+    "Navigate to bottom of page",
+    "Locate 'Duracell Triple A' product",
+    "Select 'Add' button for 'Duracell Triple A'",
+    "Open shopping cart",
+    "Add 'Duracell Triple A' to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-12785061990393766520"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'McDonald\\'s'",
+    "Navigate to App Store",
+    "Check if 'McDonald\\'s' app is installed",
+    "If not installed, initiate installation process",
+    "Open newly installed/existing 'McDonald\\'s' app",
+    "Go to login screen"
+  ],
+  "traj_id": "INSTALL-12713074468433240474"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open apps",
+    "Navigate to search bar in target app",
+    "Type 'new steph curry shoes' into the search bar",
+    "Select 'new steph curry shoes'"
+  ],
+  "traj_id": "WEB_SHOPPING-93045709117276325"
+}

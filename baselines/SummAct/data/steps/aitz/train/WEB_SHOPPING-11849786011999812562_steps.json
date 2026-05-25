@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Best Buy website",
+    "Navigate to search bar",
+    "Enter 'new nintendo switch' in search bar",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-11849786011999812562"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to 'Google Sheets'",
+    "Search for 'paramount+'",
+    "Return to search results",
+    "Continue searching",
+    "Find 'Spotify' in search results",
+    "Select 'Spotify'"
+  ],
+  "traj_id": "GOOGLE_APPS-18195240203025889622"
+}

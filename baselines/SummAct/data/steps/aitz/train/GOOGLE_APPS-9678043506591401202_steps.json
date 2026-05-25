@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Google Chat' app",
+    "Select search result 'Google Chat app for Android'",
+    "Check if 'Google Chat' is not installed",
+    "If not installed, initiate installation process",
+    "After successful installation, launch 'Google Chat'"
+  ],
+  "traj_id": "GOOGLE_APPS-9678043506591401202"
+}

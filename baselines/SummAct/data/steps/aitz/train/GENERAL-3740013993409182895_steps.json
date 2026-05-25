@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'latest tech news'",
+    "Navigate to results page",
+    "Select 'News'"
+  ],
+  "traj_id": "GENERAL-3740013993409182895"
+}

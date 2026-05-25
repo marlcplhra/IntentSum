@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Vizio TV'",
+    "Check price in India",
+    "Navigate to Amazon page",
+    "Add item to cart/view details",
+    "Dismiss sponsored content"
+  ],
+  "traj_id": "GENERAL-11847882233538842860"
+}

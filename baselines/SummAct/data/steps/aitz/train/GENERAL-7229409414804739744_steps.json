@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open web browser",
+    "Enter URL 'stuytown.com/' in address bar",
+    "Search for 'highlighter' on StuyTown website",
+    "Click on search result related to purchasing a highlighter"
+  ],
+  "traj_id": "GENERAL-7229409414804739744"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'walmart'",
+    "Find nearby locations",
+    "Select 'Walmart' from search results",
+    "Navigate to the location details page",
+    "Get the address of the selected store",
+    "Open web browser",
+    "Enter URL 'https://www.walmart.com'"
+  ],
+  "traj_id": "SINGLE-3420659651724869502.199-586.0254"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select 'Google' from home screen",
+    "Open App Drawer",
+    "Scroll through apps until 'Play Store' is visible",
+    "Perform tap on 'Play Store'",
+    "Search for 'Google Play Books'",
+    "Install/Update 'Google Play Books'",
+    "Open installed 'Google Play Books'"
+  ],
+  "traj_id": "GENERAL-8033145565587167888"
+}

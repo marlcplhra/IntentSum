@@ -1,0 +1,29 @@
+{
+  "dataset": "aitz",
+  "num_trajectories_sampled": 500,
+  "avg_screenshots_per_trajectory": 9.3,
+  "avg_image_tokens": 8493.0,
+  "avg_text_tokens": 367.0,
+  "estimated_output_tokens": 500,
+  "avg_total_tokens_per_inference": 9360.0,
+  "carbon_intensity_g_per_kwh": 474,
+  "estimates": {
+    "low": {
+      "energy_wh_per_1k_tokens": 0.3,
+      "g_co2eq_per_inference": 1.331,
+      "g_co2eq_per_1k_inferences": 1331.0
+    },
+    "mid": {
+      "energy_wh_per_1k_tokens": 1.0,
+      "g_co2eq_per_inference": 4.4366,
+      "g_co2eq_per_1k_inferences": 4437.0
+    },
+    "high": {
+      "energy_wh_per_1k_tokens": 5.0,
+      "g_co2eq_per_inference": 22.1829,
+      "g_co2eq_per_1k_inferences": 22183.0
+    }
+  },
+  "t5_baseline_g_co2eq_per_1k": 6.24,
+  "note": "间接估算，基于 token 分析 + 文献能耗系数，仅计云端 GPU 推理能耗"
+}

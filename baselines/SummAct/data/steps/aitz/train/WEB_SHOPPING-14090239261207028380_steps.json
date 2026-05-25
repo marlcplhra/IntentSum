@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search term",
+    "Search for 'razer naga'",
+    "Select the first search result",
+    "Add selected item to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-14090239261207028380"
+}

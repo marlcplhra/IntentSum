@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Open Ebay",
+    "Navigate to Shopping Cart",
+    "Select first item in shopping cart",
+    "Delete selected item",
+    "Select second item in shopping cart",
+    "Delete selected item",
+    "Select third item in shopping cart",
+    "Delete selected item",
+    "Select fourth item in shopping cart",
+    "Delete selected item",
+    "Perform task 'Go to Google Chrome'"
+  ],
+  "traj_id": "SINGLE-6298255628748460726.96-388.1470"
+}

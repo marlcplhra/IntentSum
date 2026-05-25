@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find 'Google' app icon",
+    "Tap Google app icon",
+    "Enter 'ebay.com' in search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-2940190402077982622.40-208.0974"
+}

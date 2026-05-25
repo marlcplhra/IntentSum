@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Site settings'",
+    "Select 'All sites'",
+    "Find 'Notifications'",
+    "Toggle 'Ask first'"
+  ],
+  "traj_id": "GOOGLE_APPS-4632426776645508978"
+}

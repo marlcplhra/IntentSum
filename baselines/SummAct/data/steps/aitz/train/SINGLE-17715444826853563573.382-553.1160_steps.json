@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to product details",
+    "Check price ($9.99)",
+    "Check stock quantity (611)",
+    "Check open box offer ($6.99)",
+    "Check delivery option ('Get it tomorrow')",
+    "View all availability"
+  ],
+  "traj_id": "SINGLE-17715444826853563573.382-553.1160"
+}

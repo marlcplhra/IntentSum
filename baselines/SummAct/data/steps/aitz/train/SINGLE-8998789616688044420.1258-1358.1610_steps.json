@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'usb -c'",
+    "Select 'USB-C Charger' from search results",
+    "Add selected USB-C Charger item"
+  ],
+  "traj_id": "SINGLE-8998789616688044420.1258-1358.1610"
+}

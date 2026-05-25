@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter first name",
+    "Type last name",
+    "Input phone number",
+    "Select phone type as 'Mobile'",
+    "Input email address",
+    "Save contact"
+  ],
+  "traj_id": "GOOGLE_APPS-2771438326844360528"
+}

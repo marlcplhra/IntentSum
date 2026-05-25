@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'messenger lite'",
+    "Select 'messenger lite' from search results",
+    "Download and install 'messenger lite'",
+    "Launch 'messenger lite' after installation",
+    "Navigate to password recovery section",
+    "Perform action due to forgetting password",
+    "Mark task as complete"
+  ],
+  "traj_id": "INSTALL-9164133634697433293"
+}

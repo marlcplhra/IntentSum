@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to Walmart homepage",
+    "Access Cart page",
+    "Empty shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-5730384041869559124"
+}

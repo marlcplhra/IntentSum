@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "View Amazon Basics store",
+    "Search for 'usb-a' products",
+    "Select the first search result",
+    "Add selected product to shopping cart",
+    "Navigate to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-4243513655924431778"
+}

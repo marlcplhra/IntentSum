@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Search for 'new products by Samsung'",
+    "Filter search results to show items from 'ebay'",
+    "Narrow down search results to '2022'",
+    "Further narrow down search results to 'today'",
+    "Expand search scope to include 'Taiwan'",
+    "Perform another search for 'capital of Bolivia'",
+    "Perform currency conversion 'US Dollar to Mexican Peso'",
+    "Perform another search for 'hotels in Buenos Aires'",
+    "Perform another search for 'news in Barbados'",
+    "Perform another search for 'us stock market news'",
+    "Perform another search for 'speed of a rocket'",
+    "Perform another search for 'speed of a rocket ship'"
+  ],
+  "traj_id": "GENERAL-9196160714099412736"
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Samsung'",
+    "Navigate to product results page"
+  ],
+  "traj_id": "GENERAL-15076720198997227687"
+}

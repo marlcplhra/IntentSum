@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Newegg app",
+    "Navigate to homepage",
+    "Find 'Dell XPS 13' product",
+    "Add 'Dell XPS 13' to cart",
+    "Access cart",
+    "Clear items from cart"
+  ],
+  "traj_id": "WEB_SHOPPING-5650247994731284656"
+}

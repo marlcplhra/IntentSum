@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Perform search for 'target black friday deals'",
+    "Browse search results",
+    "Select 'hottest gifts' from search results",
+    "Proceed to cart page"
+  ],
+  "traj_id": "SINGLE-1172345284121305622.387-458.1729"
+}

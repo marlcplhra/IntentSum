@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select product",
+    "Choose color: Black",
+    "Confirm selection",
+    "Proceed to add to cart",
+    "Complete task: Add to Cart"
+  ],
+  "traj_id": "SINGLE-13617805680219524913.516-556.1252"
+}

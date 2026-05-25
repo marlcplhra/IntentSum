@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main screen",
+    "Initiate search",
+    "Enter 'rayovac' as search query",
+    "Clear previous search results",
+    "Select 'Triple'"
+  ],
+  "traj_id": "SINGLE-3641251444916941562.1125-1694.0075"
+}

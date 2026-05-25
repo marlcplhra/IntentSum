@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to sign-in page",
+    "Enter email or phone number",
+    "Enter password",
+    "Sign in",
+    "Navigate to shopping cart",
+    "Select all items in the cart",
+    "Initiate delete action for selected items"
+  ],
+  "traj_id": "WEB_SHOPPING-13252795642130137497"
+}

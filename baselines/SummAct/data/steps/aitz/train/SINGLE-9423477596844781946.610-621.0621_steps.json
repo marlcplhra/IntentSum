@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Product Detail Page",
+    "Add Product to Shopping Cart",
+    "Open Comparison Tab",
+    "Select First Product in Comparison Tab",
+    "Find 'Compare' Option",
+    "Perform TAP on 'Compare' Option"
+  ],
+  "traj_id": "SINGLE-9423477596844781946.610-621.0621"
+}

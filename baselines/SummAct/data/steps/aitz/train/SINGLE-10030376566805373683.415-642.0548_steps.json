@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to search page",
+    "Enter zip code",
+    "Select 'Reserve pickup or delivery'",
+    "View available time slots",
+    "Browse epic deals",
+    "Check deal schedule",
+    "Go to deals page",
+    "Confirm human identity",
+    "Press and hold confirmation button"
+  ],
+  "traj_id": "SINGLE-10030376566805373683.415-642.0548"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Walmart website",
+    "Access account",
+    "View shopping cart",
+    "Identify items in the cart",
+    "Decide to remove item(s)",
+    "Select 'Remove'"
+  ],
+  "traj_id": "WEB_SHOPPING-5022690937765733020"
+}

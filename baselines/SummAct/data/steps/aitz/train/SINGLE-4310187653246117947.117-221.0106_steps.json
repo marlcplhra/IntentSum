@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Target' homepage",
+    "Find search bar",
+    "Enter 'bestbuy.com' in the search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-4310187653246117947.117-221.0106"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Search 'usb-a to usb-b'",
+    "Select search result",
+    "Add selected product to cart",
+    "Navigate to shopping cart",
+    "Check out"
+  ],
+  "traj_id": "WEB_SHOPPING-12385824092135277522"
+}

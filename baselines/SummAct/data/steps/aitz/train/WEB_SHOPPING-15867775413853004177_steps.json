@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to product details page for 'JBL Charge 4'",
+    "Add 'JBL Charge 4' to shopping cart",
+    "Proceed to checkout from shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-15867775413853004177"
+}

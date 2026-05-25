@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'the rock' in the search bar",
+    "Select 'the rock' from search results",
+    "Click 'Follow'"
+  ],
+  "traj_id": "SINGLE-15425493410076825223.2070-2227.1024"
+}

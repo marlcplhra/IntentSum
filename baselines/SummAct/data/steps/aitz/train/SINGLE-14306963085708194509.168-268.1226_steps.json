@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Leave Amazon sign-in page",
+    "Navigate back to homepage",
+    "Open Chrome browser",
+    "Access URL bar",
+    "Type 'walmart.com'"
+  ],
+  "traj_id": "SINGLE-14306963085708194509.168-268.1226"
+}

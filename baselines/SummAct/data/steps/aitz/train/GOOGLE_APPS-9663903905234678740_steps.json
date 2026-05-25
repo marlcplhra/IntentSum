@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Gmail homepage",
+    "Select 'All Mail' category",
+    "Find and select specific email message",
+    "Move selected email message to desired label"
+  ],
+  "traj_id": "GOOGLE_APPS-9663903905234678740"
+}

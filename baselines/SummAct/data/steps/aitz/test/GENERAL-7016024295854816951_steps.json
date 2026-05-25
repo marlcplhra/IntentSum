@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for flights",
+    "Specify search location as 'NYC' and destination as 'Barcelona'",
+    "Filter results based on travel dates 'Wed, Nov 2' to 'Thu, Nov 17'"
+  ],
+  "traj_id": "GENERAL-7016024295854816951"
+}

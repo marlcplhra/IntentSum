@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "View main menu",
+    "Scroll through menu options",
+    "Access full menu",
+    "Navigate to specific section (Vegan)",
+    "Browse menu items in selected section"
+  ],
+  "traj_id": "GENERAL-18269201983708998709"
+}

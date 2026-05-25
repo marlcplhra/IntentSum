@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Inbox",
+    "Open latest email",
+    "Select Forward option",
+    "Enter recipient's email address ('tau.amandabrenna.1654798856750@gmail.com')",
+    "Send email"
+  ],
+  "traj_id": "GOOGLE_APPS-6254054103638287260"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Maps App",
+    "Search for 'electronics stores'",
+    "Filter results based on 'open'"
+  ],
+  "traj_id": "GENERAL-4002393414721824513"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open the web shopping application",
+    "Navigate to search page",
+    "Enter 'custom t shirts' as search query",
+    "Search for custom t-shirts",
+    "Select a result related to custom t-shirts",
+    "Complete task successfully"
+  ],
+  "traj_id": "WEB_SHOPPING-8869448148964613563"
+}

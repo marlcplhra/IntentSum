@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find 'Paramount+' | 'Peak Streaming' app",
+    "Select 'Paramount+' | 'Peak Streaming' app for action",
+    "Initiate uninstallation process",
+    "Confirm uninstallation"
+  ],
+  "traj_id": "INSTALL-5064044627862942333"
+}

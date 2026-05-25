@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Viewing product details",
+    "Checking price",
+    "Comparing prices",
+    "Adding item to cart",
+    "Proceeding to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-12592416072546949304"
+}

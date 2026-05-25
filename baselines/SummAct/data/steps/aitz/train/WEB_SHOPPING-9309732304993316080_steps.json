@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'new nintendo switch'",
+    "Filter results by relevance",
+    "Sort results by price (low to high)",
+    "Check product ratings",
+    "Compare prices of different products",
+    "Select the most affordable option"
+  ],
+  "traj_id": "WEB_SHOPPING-9309732304993316080"
+}

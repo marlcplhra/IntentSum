@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search query",
+    "Submit search query",
+    "Navigate to search results page",
+    "Find 'The Dispatcher'",
+    "Select 'The Dispatcher'"
+  ],
+  "traj_id": "WEB_SHOPPING-481934002039140072"
+}

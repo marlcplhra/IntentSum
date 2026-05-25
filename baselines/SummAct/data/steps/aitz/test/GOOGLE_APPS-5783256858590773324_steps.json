@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Browse through previous screens",
+    "Return to home screen",
+    "Browse through previous screens again",
+    "Locate and select '23/13' item",
+    "Mark completion of a task associated with '23/13'"
+  ],
+  "traj_id": "GOOGLE_APPS-5783256858590773324"
+}

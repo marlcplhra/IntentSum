@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate back",
+    "Leave plans section",
+    "Enter search page in Walmart app",
+    "Search for 'Walmart Protection Plan'",
+    "Select/View a specific protection plan",
+    "Decide not to purchase the selected protection plan"
+  ],
+  "traj_id": "SINGLE-17827007234309852971.684-735.1231"
+}

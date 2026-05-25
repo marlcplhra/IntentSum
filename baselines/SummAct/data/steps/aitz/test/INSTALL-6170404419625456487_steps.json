@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for specific app",
+    "Select search results",
+    "Open selected app"
+  ],
+  "traj_id": "INSTALL-6170404419625456487"
+}

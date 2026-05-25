@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Download 'Expedia: Hotels, Flights & Car' app",
+    "Confirm installation",
+    "Proceed without setting up account",
+    "Launch downloaded app"
+  ],
+  "traj_id": "GOOGLE_APPS-11776853635597455703"
+}

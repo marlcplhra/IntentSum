@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open web browser",
+    "Search for 'ebay'",
+    "Select eBay website in search results",
+    "Navigate to eBay login page",
+    "Enter credentials to log in",
+    "Navigate to eBay Germany site",
+    "Change language to Dutch",
+    "Explore various sections such as coins, store, for sale, etc.",
+    "Navigate to main menu",
+    "Close eBay Motors section",
+    "Type 'walmart' into the search bar"
+  ],
+  "traj_id": "SINGLE-15080329297255449398.304-353.1089"
+}

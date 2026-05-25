@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Scroll to top",
+    "View product details",
+    "Check availability",
+    "Verify price",
+    "Read product description",
+    "Check for climate pledge friendly label",
+    "Navigate back to previous screen"
+  ],
+  "traj_id": "SINGLE-13673430105425045479.521-656.0799"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to app launcher",
+    "Find 'TextNow: Call + Text Unlimited'",
+    "Select 'TextNow: Call + Text Unlimited'",
+    "Prepare to perform action 'Uninstall'"
+  ],
+  "traj_id": "INSTALL-9884134186123892323"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main page",
+    "Navigate to search bar",
+    "Enter query 'best rated 4k tvs'",
+    "Submit search query",
+    "Browse search results"
+  ],
+  "traj_id": "WEB_SHOPPING-1842218923339355724"
+}

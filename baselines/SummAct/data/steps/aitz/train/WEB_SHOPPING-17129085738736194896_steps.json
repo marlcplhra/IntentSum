@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open web shop",
+    "Navigate to 'bestbuy.com'",
+    "Go to 'Cart' page",
+    "Search for 'alienware aurora'",
+    "Select specific model of 'alienware aurora'"
+  ],
+  "traj_id": "WEB_SHOPPING-17129085738736194896"
+}

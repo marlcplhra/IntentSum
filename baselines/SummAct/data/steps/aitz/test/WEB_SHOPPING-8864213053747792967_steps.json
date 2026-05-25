@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Search for web address",
+    "Access PayPal checkout page",
+    "Login to PayPal account",
+    "Purchase electronic item",
+    "Navigate back to homepage",
+    "Visit Amazon website",
+    "Find and access shopping cart",
+    "Add item to shopping cart",
+    "Remove item from shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-8864213053747792967"
+}

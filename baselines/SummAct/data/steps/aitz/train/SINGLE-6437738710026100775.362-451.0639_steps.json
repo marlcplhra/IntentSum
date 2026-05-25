@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Delete item from cart",
+    "Delete another item from cart",
+    "Delete yet another item from cart",
+    "Complete task of clearing the cart"
+  ],
+  "traj_id": "SINGLE-6437738710026100775.362-451.0639"
+}

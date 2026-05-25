@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Walmart app",
+    "Open Walmart app",
+    "Enter sign in screen",
+    "Choose 'Sign in'"
+  ],
+  "traj_id": "SINGLE-601814531665136672.0-62.1548"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to 'Play Store'",
+    "Search for 'Microsoft Excel'",
+    "Check if 'Microsoft Excel' is available",
+    "Install 'Microsoft Excel' if not found",
+    "Navigate back to home screen",
+    "Perform TAP on 'Microsoft Excel'",
+    "Enter username 'kidnapers@icloud.com'",
+    "Enter password 'Bessemerizes'"
+  ],
+  "traj_id": "INSTALL-13332362038717644324"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll down to view more options",
+    "Scroll down to find 'Go to cart' button",
+    "Click 'Go to cart' to add product to cart",
+    "Navigate to checkout page after adding product to cart",
+    "Click 'Checkout' to initiate checkout process"
+  ],
+  "traj_id": "WEB_SHOPPING-4780696952435945434"
+}

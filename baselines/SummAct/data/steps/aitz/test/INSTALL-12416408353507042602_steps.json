@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to 'All Apps' screen",
+    "Find 'Android Store' app",
+    "Open 'Android Store'",
+    "Search for target application",
+    "Select the desired application",
+    "Initiate installation process",
+    "Confirm installation request",
+    "Wait for installation completion"
+  ],
+  "traj_id": "INSTALL-12416408353507042602"
+}

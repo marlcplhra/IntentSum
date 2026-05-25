@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter query 'top rated burger restaurants'",
+    "Select Google Maps as search engine",
+    "Filter results by location 'United States'"
+  ],
+  "traj_id": "GENERAL-8520098391647924657"
+}

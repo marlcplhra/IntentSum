@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to Walmart search page",
+    "Search for 'razer blades'",
+    "Select item with price '$693.00'",
+    "Add selected item to cart",
+    "View cart contents",
+    "Find 'Continue to checkout' button",
+    "Tap 'Continue to checkout' button"
+  ],
+  "traj_id": "SINGLE-2366021355072281369.862-946.1309"
+}

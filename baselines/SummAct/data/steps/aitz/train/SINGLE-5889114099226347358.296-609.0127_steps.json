@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Accept all cookies",
+    "Navigate to search page",
+    "Focus search input field",
+    "Type 'lg ultragear'"
+  ],
+  "traj_id": "SINGLE-5889114099226347358.296-609.0127"
+}

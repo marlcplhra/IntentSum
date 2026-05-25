@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Amazon homepage",
+    "Find the search bar",
+    "Focus on the search bar",
+    "Type 'lenovo thinkpad' into the search bar",
+    "Submit the search query"
+  ],
+  "traj_id": "SINGLE-1051063548866889448.387-467.0650"
+}

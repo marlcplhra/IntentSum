@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open BBC News App",
+    "Navigate to 'BBC News Videos' section",
+    "Search for 'latest video'",
+    "Select search result",
+    "Enter query 'speed of sound in mph'"
+  ],
+  "traj_id": "GENERAL-5172662297122639397"
+}

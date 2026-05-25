@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Scroll up",
+    "Navigate to 'Battery' section",
+    "Check current battery level"
+  ],
+  "traj_id": "GOOGLE_APPS-3303118233123088435"
+}

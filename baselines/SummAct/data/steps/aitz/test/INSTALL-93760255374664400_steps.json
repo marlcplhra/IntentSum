@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'firefox browser'",
+    "Select first search result",
+    "Navigate to download page",
+    "Download the application",
+    "Confirm installation",
+    "Complete installation process"
+  ],
+  "traj_id": "INSTALL-93760255374664400"
+}

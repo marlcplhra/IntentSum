@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Scroll down",
+    "Find 'Search' input field",
+    "Focus on 'Search' input field",
+    "Type 'jbl flip 4'",
+    "Perform SEARCH"
+  ],
+  "traj_id": "SINGLE-1281050755654440304.798-1052.1185"
+}

@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open Chrome\", \"Navigate to home screen\", \"Find and tap on Chrome app\", \"Start Chrome\", \"Navigate to 'New tab'"
+  ],
+  "traj_id": "GENERAL-6228131330763847141"
+}

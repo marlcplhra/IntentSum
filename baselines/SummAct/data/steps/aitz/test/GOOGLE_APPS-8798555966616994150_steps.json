@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Read Privacy Policy",
+    "Accept Privacy Policy",
+    "Manage Privacy Preferences"
+  ],
+  "traj_id": "GOOGLE_APPS-8798555966616994150"
+}

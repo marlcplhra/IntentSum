@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to 'Install' screen",
+    "Determine whether 'Viber Messenger' is installed",
+    "If not installed, initiate installation process",
+    "Scroll up to view install button",
+    "Tap 'Open' button for existing installation",
+    "If installation required, tap 'Install'"
+  ],
+  "traj_id": "INSTALL-1410856004966906275"
+}

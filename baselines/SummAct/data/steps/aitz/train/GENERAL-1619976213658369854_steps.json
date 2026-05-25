@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open YouTube",
+    "Navigate to settings",
+    "Find and select 'Alarms' option",
+    "Set time for new alarm as 8 am",
+    "Confirm creation of new alarm"
+  ],
+  "traj_id": "GENERAL-1619976213658369854"
+}

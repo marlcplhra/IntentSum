@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'Google Find My Device'",
+    "Navigate to 'Download' section",
+    "Read about the app details and reviews",
+    "Decide to install the app",
+    "Find the 'Install' button",
+    "Initiate installation process",
+    "Wait for the installation to complete"
+  ],
+  "traj_id": "INSTALL-8080495682184277943"
+}

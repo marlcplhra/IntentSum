@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open NewEgg app",
+    "Navigate to cart",
+    "Find 'Apple MacBook Pro' item in cart",
+    "Select 'Delete' option for 'Apple MacBook Pro'",
+    "Confirm deletion of 'Apple MacBook Pro'"
+  ],
+  "traj_id": "SINGLE-8295363891010133087.447-479.0922"
+}

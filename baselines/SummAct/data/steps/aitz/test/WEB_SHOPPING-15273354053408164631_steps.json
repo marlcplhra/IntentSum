@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'ASUS ROG'",
+    "Filter results by 'Laptop Advantage Edition, 15.6''",
+    "Explore more details of selected product",
+    "Navigate back to top of page",
+    "Add selected product to shopping cart",
+    "Complete current task"
+  ],
+  "traj_id": "WEB_SHOPPING-15273354053408164631"
+}

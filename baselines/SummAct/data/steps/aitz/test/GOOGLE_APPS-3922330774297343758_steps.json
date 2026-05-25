@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll through content",
+    "Select 'Settings'",
+    "Navigate back to previous screen",
+    "Select 'Photos'",
+    "Open another app"
+  ],
+  "traj_id": "GOOGLE_APPS-3922330774297343758"
+}

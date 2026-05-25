@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Prepare for using GPS",
+    "Allow app access to device's location",
+    "Navigate to Best Buy store in Bangor",
+    "Find Black Friday deals at Best Buy",
+    "Check availability and quantity of desired items",
+    "Decide whether to proceed with purchase due to limited quantities and no rain checks",
+    "Proceed to checkout if items available and within budget",
+    "Confirm blocking of notifications during shopping trip"
+  ],
+  "traj_id": "SINGLE-9087149364139883456.789-817.1752"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open Firefox Browser",
+    "Navigate to App Store",
+    "Search for 'Firefox Focus'",
+    "Select Firefox Focus app",
+    "Install Firefox Focus",
+    "Enter Paramount+'s Peak Streaming service in search bar",
+    "Click on Paramount+'s Peak Streaming result",
+    "Complete installation process"
+  ],
+  "traj_id": "INSTALL-12953443805108929757"
+}

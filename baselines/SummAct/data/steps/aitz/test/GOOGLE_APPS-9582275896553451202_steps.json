@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open Google App",
+    "Navigate to 'New Incognito Tab'",
+    "Create new tab",
+    "Switch to camera app",
+    "Return to previous screen",
+    "Perform action in Chrome browser",
+    "Access Reddit website",
+    "Browse through posts"
+  ],
+  "traj_id": "GOOGLE_APPS-9582275896553451202"
+}

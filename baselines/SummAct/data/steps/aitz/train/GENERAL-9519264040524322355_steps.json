@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for location",
+    "Type 'home depot'",
+    "Find and select search result"
+  ],
+  "traj_id": "GENERAL-9519264040524322355"
+}

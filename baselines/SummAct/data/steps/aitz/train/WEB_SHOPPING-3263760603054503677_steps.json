@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Switch context to search bar",
+    "Enter query 'best 4K TV'"
+  ],
+  "traj_id": "WEB_SHOPPING-3263760603054503677"
+}

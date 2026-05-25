@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "Scroll to top",
+    "Select 'Sign In'",
+    "Enter credentials",
+    "Log in",
+    "Search 'jbl flip 4'",
+    "Select search result",
+    "Add item to cart",
+    "Set delivery location to Netherlands",
+    "Filter results by category",
+    "Choose 'Portable Cell Phone & MP3 Player Speakers & Audio Docks'",
+    "Sort results by price",
+    "Apply filter '$4599'",
+    "Save 10% offer",
+    "Schedule delivery for Monday, November 14",
+    "Ensure shipping to Netherlands"
+  ],
+  "traj_id": "WEB_SHOPPING-2071316069666952050"
+}

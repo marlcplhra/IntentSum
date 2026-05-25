@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Focus on 'usb-c hub' text",
+    "Select 'usb-c hub'",
+    "Navigate back to home screen",
+    "Find Google app",
+    "Open Google app",
+    "Focus on search bar",
+    "Type in 'usb-c hub'"
+  ],
+  "traj_id": "SINGLE-16733137090126842771.1300-1364.1213"
+}

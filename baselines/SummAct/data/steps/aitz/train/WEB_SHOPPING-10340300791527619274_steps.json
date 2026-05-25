@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Removing first item from cart",
+    "Removing second item from cart",
+    "Removing third item from cart",
+    "Removing fourth item from cart"
+  ],
+  "traj_id": "WEB_SHOPPING-10340300791527619274"
+}

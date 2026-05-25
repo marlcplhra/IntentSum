@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to NewEgg homepage",
+    "Select 'Desktops' category",
+    "Navigate away from 'Desktops' category",
+    "Select 'Laptops / Notebooks' category",
+    "Perform search operation with keyword 'MacBook Pro'"
+  ],
+  "traj_id": "SINGLE-14520935973789932460.471-471.0893"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate to Search Bar",
+    "Search 'pubg'",
+    "Select PUBG Mobile from search results",
+    "Navigate to Details Page",
+    "Find and click 'Install' button",
+    "Confirm installation",
+    "Share installation progress on LinkedIn"
+  ],
+  "traj_id": "INSTALL-333583703020317840"
+}

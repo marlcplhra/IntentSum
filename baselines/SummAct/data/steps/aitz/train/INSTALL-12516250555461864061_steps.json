@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'PlayWell'",
+    "Select 'PlayWell' from search results",
+    "Check if 'PlayWell' is not already installed",
+    "If not installed, initiate installation process",
+    "Wait for installation to complete",
+    "Launch 'PlayWell'"
+  ],
+  "traj_id": "INSTALL-12516250555461864061"
+}

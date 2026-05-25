@@ -1,0 +1,22 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open web browser",
+    "Search for 'time zone converter'",
+    "Enter New York City time",
+    "Click search button",
+    "Record New York City time",
+    "Type question about California time",
+    "Click search button again",
+    "Record California time",
+    "Type question about US time",
+    "Click search button once more",
+    "Record US time",
+    "Type question about Florida time",
+    "Click search button yet again",
+    "Record Florida time",
+    "Ask for current US time (AM/PM)",
+    "Attempt to find out who the Prime Minister of UK is"
+  ],
+  "traj_id": "GENERAL-14296682225672227021"
+}

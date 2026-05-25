@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Play Store'",
+    "Search for 'Adobe Acrobat Reader'",
+    "Select 'Uninstall' option",
+    "Confirm uninstallation"
+  ],
+  "traj_id": "INSTALL-6128723390582736383"
+}

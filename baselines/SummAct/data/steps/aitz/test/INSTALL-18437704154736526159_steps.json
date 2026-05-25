@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate to 'Download' Screen",
+    "Initiate Download Process",
+    "Enter Google Account Credentials for Authentication",
+    "Confirm Download and Installation",
+    "Navigate to Main/Home Screen",
+    "Select Walmart as Preferred Store for Rewards"
+  ],
+  "traj_id": "INSTALL-18437704154736526159"
+}

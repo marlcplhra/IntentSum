@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Apartments.com' homepage",
+    "Search for '3 bedroom apartments in Seattle'",
+    "Filter results based on location",
+    "Select first result from filtered list",
+    "Check pricing and availability information"
+  ],
+  "traj_id": "GENERAL-17813729837011096047"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Aliexpress App",
+    "Navigate to search bar",
+    "Search for 'ebay' in the search bar",
+    "Select 'Ebay' from search results",
+    "Download Ebay App"
+  ],
+  "traj_id": "INSTALL-5390324561237707601"
+}

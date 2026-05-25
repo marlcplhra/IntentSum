@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Search for 'Nike'",
+    "Open search results",
+    "Type 'Jordan' in search bar",
+    "Select 'new jordans'"
+  ],
+  "traj_id": "WEB_SHOPPING-9086687173868766319"
+}

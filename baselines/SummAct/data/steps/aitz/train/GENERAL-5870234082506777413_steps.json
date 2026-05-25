@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Google search page",
+    "Focus on search input field",
+    "Enter 'capital of Bolivia'",
+    "Search for 'capital of Bolivia'"
+  ],
+  "traj_id": "GENERAL-5870234082506777413"
+}

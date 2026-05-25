@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Airtel Thanks' app",
+    "Select 'Airtel Thanks' from search results",
+    "Check if 'Airtel Thanks' is already installed",
+    "If not installed, initiate installation process",
+    "Enter username 'acclaimed@inbox.com'",
+    "Enter password 'dichotomize'"
+  ],
+  "traj_id": "INSTALL-10957068111084053340"
+}

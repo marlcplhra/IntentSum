@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'New' model",
+    "Choose quantity for product",
+    "Confirm selection and proceed to checkout",
+    "Open shopping cart after adding item"
+  ],
+  "traj_id": "WEB_SHOPPING-16401780355138684639"
+}

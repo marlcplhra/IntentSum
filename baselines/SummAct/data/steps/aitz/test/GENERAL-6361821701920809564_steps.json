@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Scroll through settings options",
+    "Find notifications setting",
+    "Toggle notifications status"
+  ],
+  "traj_id": "GENERAL-6361821701920809564"
+}

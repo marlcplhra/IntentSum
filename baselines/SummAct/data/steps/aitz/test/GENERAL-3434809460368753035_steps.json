@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open 'Video' section",
+    "Browse latest videos",
+    "Select 'Latest Videos - The Wall Street Journal'",
+    "Play selected video",
+    "Accept terms and conditions"
+  ],
+  "traj_id": "GENERAL-3434809460368753035"
+}

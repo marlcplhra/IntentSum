@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate back to home screen",
+    "Find and select 'Camera' from the app drawer",
+    "Launch the Camera application"
+  ],
+  "traj_id": "GENERAL-17004189981135187602"
+}

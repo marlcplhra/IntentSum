@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open URL 'https://www.cheapflights.com/flights-to-tok'\" ",
+    "Navigate to search bar",
+    "Type 'new eyeshadow on Sephora' in the search bar",
+    "Perform search query"
+  ],
+  "traj_id": "GENERAL-5980721719261686102"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'walmart' in search bar",
+    "Navigate to results page",
+    "Select item from search results",
+    "Add selected item to cart",
+    "Go to cart section",
+    "Find the recently added item in the cart",
+    "Initiate removal process of the item from cart"
+  ],
+  "traj_id": "SINGLE-5022690937765733020.955-1317.0149"
+}

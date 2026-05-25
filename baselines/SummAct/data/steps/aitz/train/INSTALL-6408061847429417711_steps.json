@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'skype' in app store",
+    "Select 'skype' from search results",
+    "Check if 'skype' is already installed",
+    "If not installed, initiate installation process",
+    "Wait for download and installation to complete",
+    "Launch newly installed 'skype'"
+  ],
+  "traj_id": "INSTALL-6408061847429417711"
+}

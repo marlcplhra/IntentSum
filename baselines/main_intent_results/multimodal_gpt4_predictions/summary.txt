@@ -1,0 +1,12 @@
+========================================
+   Main Intent 评测全部结束！
+========================================
+实验备注 (Note) : None
+预测文件 (Pred) : WWW25_IUFUT/multimodal_gpt4_predictions.json
+保存目录 (Path) : ./main_intent_results/multimodal_gpt4_predictions
+评测模型 (Eval) : gpt-4o-2024-11-20
+总样本数 (Total): 496
+有效样本 (Valid): 496
+----------------------------------------
+  Accuracy (Main Intent Match): 0.5262
+========================================

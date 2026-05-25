@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Search' option",
+    "Scroll through search results",
+    "Select 'Vitamin C' category",
+    "Select 'Vitamin C Serum'",
+    "Add selected product to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-125775171364744926"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open preferences",
+    "Select 'United States'",
+    "Close cookie consent popup",
+    "Complete task"
+  ],
+  "traj_id": "SINGLE-14135805026864477587.671-719.0170"
+}

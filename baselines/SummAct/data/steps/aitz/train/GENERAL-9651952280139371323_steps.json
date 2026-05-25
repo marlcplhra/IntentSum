@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Search for good restaurants in San Jose",
+    "Navigate to search results page",
+    "Refine search to 'restaurants in San Jose'",
+    "Explore additional options such as 'Cuisine Today', 'Discover a Restaurant that Satisfies'",
+    "Ignore advertisement link",
+    "Find phone number of restaurant",
+    "Consider calling the restaurant",
+    "Decide against calling the restaurant",
+    "Search for other restaurants in San Jose",
+    "Filter results based on criteria 'fun places to eat in San Jose'",
+    "Filter results based on criteria 'best restaurants near me'",
+    "Filter results based on criteria 'san jose restaurants with a view'"
+  ],
+  "traj_id": "GENERAL-9651952280139371323"
+}

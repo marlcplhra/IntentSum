@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'weather'",
+    "Select 'weather' from suggestions",
+    "Perform new search",
+    "Ask about moon size"
+  ],
+  "traj_id": "GENERAL-1325321148214493899"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Maps app",
+    "Search for 'What is the speed of light'",
+    "View search results",
+    "Select result with answer '299 792 458 m / s'",
+    "Read the information about the speed of light"
+  ],
+  "traj_id": "GENERAL-3312850887434656874"
+}

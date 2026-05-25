@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to American Airlines booking page",
+    "Select 'Passenger 1' option",
+    "Enter required fields for passenger details",
+    "Focus on 'First Name' input field",
+    "Input test data in 'First Name' field"
+  ],
+  "traj_id": "SINGLE-8908803387257033039.165-233.1517"
+}

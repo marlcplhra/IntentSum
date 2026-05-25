@@ -1,0 +1,30 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to 'Photos'",
+    "Return from 'Photos' to main screen",
+    "Navigate to 'Gmail'",
+    "Return from 'Gmail' to main screen",
+    "Navigate to 'Clock'",
+    "Return from 'Clock' to main screen",
+    "Navigate to 'Settings'",
+    "Scroll through settings menu",
+    "Navigate to 'Accounts'",
+    "Click on 'Google Account'",
+    "View details of 'Android Auto', 'Bootstrap', etc.",
+    "Close details view of 'Android Auto', 'Bootstrap', etc.",
+    "Navigate to 'Camera'",
+    "Perform action in 'Camera'",
+    "Return from 'Camera' to main screen",
+    "Navigate to 'Chrome'",
+    "Check time displayed as '12:04'",
+    "Toggle 'Do Not Disturb'",
+    "Navigate to 'Storage'",
+    "View storage usage information",
+    "Navigate back to previous screen",
+    "Navigate to 'Privacy'",
+    "Navigate to 'Permissions'",
+    "Review permissions for various apps and grant/deny accordingly"
+  ],
+  "traj_id": "GOOGLE_APPS-340564616296555611"
+}

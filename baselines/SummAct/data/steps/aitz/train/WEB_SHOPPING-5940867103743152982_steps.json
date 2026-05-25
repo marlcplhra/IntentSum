@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Navigate back to home screen",
+    "Select 'Shop' option from main menu",
+    "Search for 'target.com'",
+    "Enter URL in browser",
+    "Navigate to '/cart' page",
+    "Clear all items in shopping cart",
+    "Go back to search bar",
+    "Type 'usb-c' as search term",
+    "Press enter or go button",
+    "Scroll until finding the product 'usbc adapter'",
+    "Tap on the product title or image",
+    "Click 'Add to Cart'"
+  ],
+  "traj_id": "WEB_SHOPPING-5940867103743152982"
+}

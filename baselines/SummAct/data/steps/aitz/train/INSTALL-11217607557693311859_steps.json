@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'Google Play services'",
+    "Select search result",
+    "Open selected app"
+  ],
+  "traj_id": "INSTALL-11217607557693311859"
+}

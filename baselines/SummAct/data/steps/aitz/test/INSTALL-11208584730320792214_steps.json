@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and open Google Play Store app",
+    "Search for 'reddit' in Google Play Store",
+    "Select 'Install' button for reddit app",
+    "Wait for installation process to complete"
+  ],
+  "traj_id": "INSTALL-11208584730320792214"
+}

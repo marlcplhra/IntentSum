@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'How much does the LG TV cost'",
+    "Open new search tab",
+    "Search for 'ABT Electronics & Appliances'",
+    "Browse Instagram posts related to 'LG TV prices'"
+  ],
+  "traj_id": "GENERAL-9043187963130600085"
+}

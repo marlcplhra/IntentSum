@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to App Store",
+    "Search for 'Google Keep'",
+    "Select 'Google Keep' from search results",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-2595815868963409921"
+}

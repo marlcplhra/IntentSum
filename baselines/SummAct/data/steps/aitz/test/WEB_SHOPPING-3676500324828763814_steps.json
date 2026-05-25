@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open a new browser tab",
+    "Navigate to search engine",
+    "Enter query 'the new ikea dresser'",
+    "Perform search for 'the new ikea dresser'"
+  ],
+  "traj_id": "WEB_SHOPPING-3676500324828763814"
+}

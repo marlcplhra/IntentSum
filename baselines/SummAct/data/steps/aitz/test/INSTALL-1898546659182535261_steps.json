@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'LinkedIn'",
+    "Select 'LinkedIn' from search results",
+    "Navigate to 'Installs' section",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-1898546659182535261"
+}

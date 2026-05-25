@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Search for '3d printer' in displayed items",
+    "Scroll through search results"
+  ],
+  "traj_id": "WEB_SHOPPING-3514284140534135715"
+}

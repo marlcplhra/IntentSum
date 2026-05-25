@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Select alarm time",
+    "Confirm selected alarm time",
+    "Mark task as complete"
+  ],
+  "traj_id": "GENERAL-9410141523664212867"
+}

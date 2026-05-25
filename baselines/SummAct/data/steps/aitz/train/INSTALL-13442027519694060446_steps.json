@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'YouTube Kids' in App Store",
+    "Install 'YouTube Kids'",
+    "Enter username 'atmospheric@gmail.com' in login screen",
+    "Enter password 'raze' in login screen",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-13442027519694060446"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'Energizer Triple A'",
+    "Select search result from Target.com",
+    "Navigate to product page for Energizer Triple A",
+    "Verify correct product is displayed",
+    "Choose quantity as 1",
+    "Add selected item to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-17896139176033135905"
+}

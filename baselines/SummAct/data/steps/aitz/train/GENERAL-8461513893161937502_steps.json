@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open search bar",
+    "Enter destination 'Mexico City'",
+    "Enter destination 'Zurich'",
+    "Select travel option 'Flights'"
+  ],
+  "traj_id": "GENERAL-8461513893161937502"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Remove item from cart",
+    "Navigate to cart page",
+    "Select item to remove",
+    "Confirm removal action"
+  ],
+  "traj_id": "SINGLE-7555010586401126158.369-434.0938"
+}

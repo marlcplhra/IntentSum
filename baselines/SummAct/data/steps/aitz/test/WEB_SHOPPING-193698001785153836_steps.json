@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate Home Screen",
+    "Search for 'Newegg'",
+    "Select Result 'Newegg'"
+  ],
+  "traj_id": "WEB_SHOPPING-193698001785153836"
+}

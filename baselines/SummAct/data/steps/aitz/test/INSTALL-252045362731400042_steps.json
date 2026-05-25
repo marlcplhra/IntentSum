@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select 'Install' button",
+    "Enter app name in search bar",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-252045362731400042"
+}

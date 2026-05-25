@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Facebook Lite'",
+    "Select 'Facebook Lite' from search results",
+    "Initiate installation process for 'Facebook Lite'",
+    "Wait for installation to complete",
+    "Launch 'Facebook Lite'"
+  ],
+  "traj_id": "INSTALL-15567199338479480297"
+}

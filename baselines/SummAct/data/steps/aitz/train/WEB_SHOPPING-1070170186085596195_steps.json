@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Scroll through sponsored products",
+    "Select 'USB-C' product from sponsored products",
+    "Add selected product to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-1070170186085596195"
+}

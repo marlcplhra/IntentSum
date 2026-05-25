@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'NewsBreak' in App Store",
+    "Select 'NewsBreak: Local News & Alerts'",
+    "Navigate to 'Details' page of 'NewsBreak: Local News & Alerts'",
+    "Click 'Install' button",
+    "Wait for installation process to complete"
+  ],
+  "traj_id": "INSTALL-5915661523358511826"
+}

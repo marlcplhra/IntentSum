@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Search for apps & games' screen",
+    "Enter 'Mercado Libre' in search bar",
+    "Select 'Mercado Libre' from search results",
+    "Install 'Mercado Libre'"
+  ],
+  "traj_id": "INSTALL-7486886155857699366"
+}

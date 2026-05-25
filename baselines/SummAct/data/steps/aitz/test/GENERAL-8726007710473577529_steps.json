@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open YouTube",
+    "Navigate to home screen",
+    "Create new tab",
+    "Create new incognito tab",
+    "Perform search 'capital of norway'",
+    "Select suggested search result 'Canada'"
+  ],
+  "traj_id": "GENERAL-8726007710473577529"
+}

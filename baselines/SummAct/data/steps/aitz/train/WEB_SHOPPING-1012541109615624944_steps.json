@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll up",
+    "Navigate to product details page for 'Bose SoundLink Mini II Speaker'",
+    "Add item 'Bose SoundLink Mini II Speaker' to shopping cart",
+    "Navigate from shopping cart to checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-1012541109615624944"
+}

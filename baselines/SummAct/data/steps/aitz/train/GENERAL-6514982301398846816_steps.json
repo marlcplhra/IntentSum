@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'nearest jcpenney'",
+    "Select search result",
+    "Get directions to selected location",
+    "Open Google Maps app",
+    "Find current location",
+    "Calculate route from current location to JCPenney",
+    "Display navigation instructions"
+  ],
+  "traj_id": "GENERAL-6514982301398846816"
+}

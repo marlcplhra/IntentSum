@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Start search",
+    "Enter 'garbage disposal cleaner'",
+    "Clear previous search term",
+    "Enter 'heinz ketchup'",
+    "Submit search query",
+    "Navigate back to previous screen"
+  ],
+  "traj_id": "WEB_SHOPPING-4200147904745024632"
+}

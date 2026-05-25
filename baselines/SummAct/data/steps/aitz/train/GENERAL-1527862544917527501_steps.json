@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to search page",
+    "Enter query 'What's a good restaurant in Miami?'",
+    "Submit search query"
+  ],
+  "traj_id": "GENERAL-1527862544917527501"
+}

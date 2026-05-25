@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open URL",
+    "Search for 'speed of a tiger'",
+    "Navigate to next search result",
+    "Search for 'how far is the moon from earth'"
+  ],
+  "traj_id": "GENERAL-9947354949821978837"
+}

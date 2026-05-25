@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open application",
+    "Navigate to search/type web address screen",
+    "Focus input field",
+    "Enter 'London, UK'",
+    "Search for 'weather in London'"
+  ],
+  "traj_id": "GENERAL-7693726725224142667"
+}

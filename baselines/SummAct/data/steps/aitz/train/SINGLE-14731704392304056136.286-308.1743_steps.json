@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate homepage",
+    "Perform search for 'Expert Service'",
+    "Select first search result",
+    "Proceed to checkout"
+  ],
+  "traj_id": "SINGLE-14731704392304056136.286-308.1743"
+}

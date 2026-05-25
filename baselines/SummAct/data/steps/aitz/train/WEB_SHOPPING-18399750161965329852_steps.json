@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to account sign-in page",
+    "Enter login credentials",
+    "Log in to account",
+    "Go back to product details page",
+    "Remove all items from cart",
+    "Search for 'Razer BlackWidow' again",
+    "Add Razer BlackWidow to cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-18399750161965329852"
+}

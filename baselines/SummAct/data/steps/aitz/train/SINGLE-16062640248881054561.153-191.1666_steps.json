@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Walmart'",
+    "Navigate to Walmart's page",
+    "Check if Walmart is available for selection",
+    "Confirm selection of Walmart"
+  ],
+  "traj_id": "SINGLE-16062640248881054561.153-191.1666"
+}

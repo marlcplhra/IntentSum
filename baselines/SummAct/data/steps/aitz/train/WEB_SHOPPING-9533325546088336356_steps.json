@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select product 'Intel Core i5-1240P'",
+    "Navigate back to top of page",
+    "Scroll through products until reaching 'Dell XPS7390 13''",
+    "Click 'Add to Cart'"
+  ],
+  "traj_id": "WEB_SHOPPING-9533325546088336356"
+}

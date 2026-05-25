@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Empty shopping cart",
+    "Search 'Energizer Triple A'",
+    "Select first search result",
+    "Add selected item to cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-8479960632881334565"
+}

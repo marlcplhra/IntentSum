@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to search bar",
+    "Enter query 'firefox browser'",
+    "Select search result 'Firefox Browser'"
+  ],
+  "traj_id": "GOOGLE_APPS-4575582145398309123"
+}

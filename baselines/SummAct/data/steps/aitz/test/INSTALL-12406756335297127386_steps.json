@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find launcher app",
+    "Select Nova Launcher from available options",
+    "Launch Nova Launcher",
+    "Search for 'Flipkart' in app drawer",
+    "Locate and select Flipkart app",
+    "Perform installation process",
+    "Confirm installation completion"
+  ],
+  "traj_id": "INSTALL-12406756335297127386"
+}

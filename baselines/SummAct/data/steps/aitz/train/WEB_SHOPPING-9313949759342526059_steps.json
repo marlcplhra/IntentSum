@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter eBay website",
+    "Sign in to eBay account",
+    "Navigate to Newegg website",
+    "Locate and clear shopping cart on Newegg"
+  ],
+  "traj_id": "WEB_SHOPPING-9313949759342526059"
+}

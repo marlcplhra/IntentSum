@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select '24 Count (Pack of 1)' option",
+    "Scroll down",
+    "Select 'Add to Cart' button"
+  ],
+  "traj_id": "WEB_SHOPPING-16436802508463594137"
+}

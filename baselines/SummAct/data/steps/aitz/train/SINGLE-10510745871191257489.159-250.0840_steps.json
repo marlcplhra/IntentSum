@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open URL 'http://www.newegg.com'",
+    "Navigate to homepage",
+    "Find and click link 'Newegg.com'"
+  ],
+  "traj_id": "SINGLE-10510745871191257489.159-250.0840"
+}

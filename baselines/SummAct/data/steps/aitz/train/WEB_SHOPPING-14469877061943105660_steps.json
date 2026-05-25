@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Select 'Razer HyperSense' product",
+    "Navigate back to shopping page after viewing item in cart",
+    "Check if there is any item in the cart",
+    "Remove all items from the cart",
+    "Search for 'razer nari ultimate wireless pc gaming headset' on the shopping page",
+    "Add selected search result ('Razer Nari Ultimate Wireless PC Gaming Headset') to the cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-14469877061943105660"
+}

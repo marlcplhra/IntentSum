@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open Roku - Official Remote Control App",
+    "Check for existing installation",
+    "Install Roku - Official Remote Control App (if necessary)",
+    "Navigate to sign in/create account screen",
+    "Enter email address 'autumnal@gmail.com'",
+    "Navigate to password entry field",
+    "Enter password 'stuffing'"
+  ],
+  "traj_id": "INSTALL-1531318517194472591"
+}

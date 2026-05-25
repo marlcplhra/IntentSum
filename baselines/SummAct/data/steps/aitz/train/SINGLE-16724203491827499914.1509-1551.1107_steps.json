@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to Checkout page",
+    "Confirm selection of one item for purchase",
+    "Specify delivery address as Netherlands",
+    "Set shipping destination",
+    "Enter subtotal amount ($1,049.99)",
+    "Select 'Send as a gift' option",
+    "Input custom message",
+    "Choose product: Dell XPS7390 13\\\" InfinityEdge Touch Screen Laptop",
+    "Verify product price ($1,049.99)"
+  ],
+  "traj_id": "SINGLE-16724203491827499914.1509-1551.1107"
+}

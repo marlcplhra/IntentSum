@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Return to previous screen",
+    "Navigate through screens until 'Google' is reached",
+    "Find and select 'Maps'",
+    "Complete task"
+  ],
+  "traj_id": "GOOGLE_APPS-9214704680428825844"
+}

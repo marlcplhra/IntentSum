@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Weather App",
+    "Enter location 'Paris'"
+  ],
+  "traj_id": "GENERAL-9968194668956469109"
+}

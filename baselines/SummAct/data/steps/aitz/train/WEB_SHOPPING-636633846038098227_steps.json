@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'coffee maker'",
+    "View search results",
+    "Perform survey",
+    "Return to homepage",
+    "Find and click on 'Shop Our Labor Day Savings'",
+    "Navigate to category page ('Patio')"
+  ],
+  "traj_id": "WEB_SHOPPING-636633846038098227"
+}

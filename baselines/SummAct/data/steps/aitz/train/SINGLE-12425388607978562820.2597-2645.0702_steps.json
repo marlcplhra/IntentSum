@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Walmart shopping cart",
+    "Identify the 'Remove Item' option",
+    "Select the 'Remove Item' option",
+    "Confirm removal of the selected item"
+  ],
+  "traj_id": "SINGLE-12425388607978562820.2597-2645.0702"
+}

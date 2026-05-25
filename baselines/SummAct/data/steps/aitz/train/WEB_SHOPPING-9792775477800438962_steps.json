@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Razer DeathAdder' from product list",
+    "Purchase protection plan for selected item",
+    "Navigate to shopping cart",
+    "Checkout from shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-9792775477800438962"
+}

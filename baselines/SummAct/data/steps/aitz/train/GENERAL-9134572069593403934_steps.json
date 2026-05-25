@@ -1,0 +1,27 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open browser",
+    "Search for 'capital o1'",
+    "Refine search query to 'capital of ecuador'",
+    "Select 'Images' tab",
+    "Browse through images related to 'capital of ecuador'",
+    "Return to search results",
+    "Select 'News' tab",
+    "Read news articles about 'capital of ecuador'",
+    "Return to search results",
+    "Select 'Videos' tab",
+    "Watch videos related to 'capital of ecuador'",
+    "Return to search results",
+    "Select 'Shopping' tab",
+    "Explore products related to 'capital of ecuador'",
+    "Return to search results",
+    "Select 'Books' tab",
+    "Browse books related to 'capital of ecuador'",
+    "Return to search results",
+    "Formulate question 'What is the speed of a jet?'",
+    "Enter question in search bar",
+    "Click on the first result"
+  ],
+  "traj_id": "GENERAL-9134572069593403934"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Select category 'Electronics'",
+    "Navigate to subcategory 'Parts'",
+    "Enter search term 'lenovo thinkpad'"
+  ],
+  "traj_id": "SINGLE-8646428217645955188.211-507.1204"
+}

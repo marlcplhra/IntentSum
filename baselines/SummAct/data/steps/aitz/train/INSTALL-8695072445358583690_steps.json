@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "open 'Adobe Acrobat Reader' app",
+    "navigate to login page",
+    "select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-8695072445358583690"
+}

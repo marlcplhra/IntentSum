@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select product 'Alkaline Batteries 1 PACK(4 Count)'",
+    "Navigate back to top of screen",
+    "Add selected item to shopping cart",
+    "Proceed to checkout process"
+  ],
+  "traj_id": "WEB_SHOPPING-644003603026943253"
+}

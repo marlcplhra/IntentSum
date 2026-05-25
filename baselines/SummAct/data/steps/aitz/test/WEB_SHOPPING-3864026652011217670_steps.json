@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'Crate and Barrel'",
+    "Enter search term 'best rated phone case for the iPhone 8'",
+    "Filter results by 'In Stock & Ready to Deliver' in zip code '60540'",
+    "Select category 'Rug Runner'",
+    "Sort results by price",
+    "View details of product 'Runner', priced at '$199.00'"
+  ],
+  "traj_id": "WEB_SHOPPING-3864026652011217670"
+}

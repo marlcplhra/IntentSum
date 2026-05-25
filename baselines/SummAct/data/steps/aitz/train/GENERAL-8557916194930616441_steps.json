@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'How much does a 2 bedroom apartment rent'",
+    "Navigate to search results page",
+    "Filter search results for 'Atlanta'"
+  ],
+  "traj_id": "GENERAL-8557916194930616441"
+}

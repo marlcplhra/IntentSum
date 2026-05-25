@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "View product details",
+    "Navigate to warehouses section",
+    "Navigate back",
+    "Navigate to account section",
+    "Add item to cart",
+    "Navigate back",
+    "Search for wholesale option",
+    "Set delivery location",
+    "Confirm delivery address",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-6870962934587099734"
+}

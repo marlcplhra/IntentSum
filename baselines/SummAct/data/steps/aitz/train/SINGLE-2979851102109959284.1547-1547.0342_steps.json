@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open 'ebay' app",
+    "Navigate to 'Cables & Connectors' category",
+    "Search for 'USB Cables'",
+    "Select '6 Ft USB 2.0 A-Male to B-Male'",
+    "Scroll up/down to reach first search result",
+    "Tap on first search result"
+  ],
+  "traj_id": "SINGLE-2979851102109959284.1547-1547.0342"
+}

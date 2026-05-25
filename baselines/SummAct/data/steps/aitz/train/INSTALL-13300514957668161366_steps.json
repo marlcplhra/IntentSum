@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Find 'LinkedIn' app icon",
+    "Tap 'LinkedIn' app icon",
+    "Enter credentials for authentication",
+    "Authenticate and access LinkedIn account"
+  ],
+  "traj_id": "INSTALL-13300514957668161366"
+}

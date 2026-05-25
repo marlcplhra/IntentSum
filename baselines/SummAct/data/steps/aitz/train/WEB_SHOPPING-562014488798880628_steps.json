@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search 'Razer Blade' on Walmart",
+    "Select the first search result",
+    "Add selected product to cart",
+    "Navigate to cart page"
+  ],
+  "traj_id": "WEB_SHOPPING-562014488798880628"
+}

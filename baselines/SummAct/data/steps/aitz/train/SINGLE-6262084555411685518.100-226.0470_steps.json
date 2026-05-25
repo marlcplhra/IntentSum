@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Scroll through the list of applications",
+    "Select the 'Google' app from the list",
+    "Allow permissions for the 'Google' app",
+    "Navigate to the settings page within the 'Google' app",
+    "Toggle the switch to enable the 'Turn On' feature in the 'Google' app",
+    "Decline the invitation to sign up for additional services during the setup process"
+  ],
+  "traj_id": "SINGLE-6262084555411685518.100-226.0470"
+}

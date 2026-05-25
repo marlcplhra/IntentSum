@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open browser\", \"Navigate to search engine\", \"Enter 'weather Toronto'\", \"Perform SEARCH"
+  ],
+  "traj_id": "GENERAL-9280122541007885656"
+}

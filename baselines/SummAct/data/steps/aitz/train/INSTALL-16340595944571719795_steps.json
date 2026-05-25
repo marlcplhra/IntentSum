@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Etsy: Buy & Sell Unique Items' in app store",
+    "Select 'Etsy: Buy & Sell Unique Items'",
+    "Check if app is already installed",
+    "If not installed, initiate installation process",
+    "Navigate back to home screen after installation completes"
+  ],
+  "traj_id": "INSTALL-16340595944571719795"
+}

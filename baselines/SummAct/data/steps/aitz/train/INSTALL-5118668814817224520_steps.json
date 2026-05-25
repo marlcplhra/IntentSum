@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "open app 'Facebook'",
+    "check if app is installed",
+    "if not installed, install 'Facebook'",
+    "navigate to login screen",
+    "select option 'Forgot Password?'"
+  ],
+  "traj_id": "INSTALL-5118668814817224520"
+}

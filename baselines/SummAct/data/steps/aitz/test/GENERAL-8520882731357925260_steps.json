@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Select 'Allow Google to record audio'",
+    "Deny permission for Google to record audio",
+    "Return to main screen",
+    "Search for the latest video from The Washington Post",
+    "Play selected video",
+    "Perform calculation: Speed of a jet plane traveling at 528 miles per hour",
+    "Search for the capital of Argentina",
+    "Change search location to Thailand",
+    "View news results in Thailand",
+    "Open Photos app",
+    "Open Gmail app",
+    "Open Clock app"
+  ],
+  "traj_id": "GENERAL-8520882731357925260"
+}

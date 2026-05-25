@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Navigate to 'bestbuy.com'",
+    "Sign In",
+    "Access Electronic category",
+    "Search for 'Top Deals' or similar term",
+    "Explore 'Deal of the Day'",
+    "Find and access 'Totaltech' offer",
+    "Locate 'Great Deals.' section",
+    "Identify Cart icon",
+    "Open Cart",
+    "Clear all items from Cart"
+  ],
+  "traj_id": "WEB_SHOPPING-16819853820779310295"
+}

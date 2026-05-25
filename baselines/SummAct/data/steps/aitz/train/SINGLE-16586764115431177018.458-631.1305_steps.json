@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to eBay homepage",
+    "Select 'Sell' option",
+    "Choose 'All categories'",
+    "View recent searches",
+    "Search for 'lome'",
+    "Save the current search",
+    "Return to all categories",
+    "Search for 'macbook pro'"
+  ],
+  "traj_id": "SINGLE-16586764115431177018.458-631.1305"
+}

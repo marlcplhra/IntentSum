@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Close current screen",
+    "Dismiss alert dialog",
+    "Pause interaction",
+    "Navigate home screen",
+    "Search for applications",
+    "Select 'Restaurant' app",
+    "Open Restaurant app",
+    "Perform search query",
+    "Find suitable restaurant options",
+    "Choose a specific restaurant",
+    "Get restaurant details",
+    "Resume interaction",
+    "Report vehicle breakdown incident"
+  ],
+  "traj_id": "GENERAL-7977393849450659866"
+}

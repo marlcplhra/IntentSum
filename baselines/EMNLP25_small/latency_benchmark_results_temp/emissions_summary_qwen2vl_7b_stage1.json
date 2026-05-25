@@ -1,0 +1,26 @@
+{
+  "stage": 1,
+  "description": "7B 视觉编码器处理截图，每个 step 推理 3 张图像",
+  "total_energy_kwh": 0.01128598,
+  "corrected_emissions_kg_co2eq": 0.0053495568,
+  "corrected_emissions_g_co2eq": 5.3496,
+  "carbon_intensity_used_g_per_kwh": 474,
+  "num_trajectories": 23,
+  "num_steps": 161,
+  "per_1k_steps_g_co2eq": 33.23,
+  "model_id": "/data/zhanyirui/LLM/Qwen2-VL-7B-Instruct",
+  "dataset_root": "/data/zhanyirui/gui/android_in_the_zoo/train",
+  "output_file": "./latency_benchmark_results/stage1_results_benchmark_train.json",
+  "latency": {
+    "num_steps_measured": 45,
+    "prep_time_mean_s": 0.0421,
+    "prep_time_median_s": 0.0424,
+    "prep_time_std_s": 0.0166,
+    "forward_time_mean_s": 1.685,
+    "forward_time_median_s": 1.8665,
+    "forward_time_std_s": 0.8112,
+    "total_step_time_mean_s": 1.7271,
+    "total_step_time_median_s": 1.908,
+    "total_step_time_std_s": 0.8196
+  }
+}

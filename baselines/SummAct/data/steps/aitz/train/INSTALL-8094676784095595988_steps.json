@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Search for apps & games' screen",
+    "Type 'adobe acrobat reader' in search bar",
+    "Select 'Adobe Acrobat Reader' from search results",
+    "Perform installation process (if necessary)"
+  ],
+  "traj_id": "INSTALL-8094676784095595988"
+}

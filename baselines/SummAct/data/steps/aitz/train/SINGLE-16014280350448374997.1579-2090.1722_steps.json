@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll up",
+    "Select 'There was a temporary issue'",
+    "Click 'Add to cart'",
+    "Choose 'Decline coverage'"
+  ],
+  "traj_id": "SINGLE-16014280350448374997.1579-2090.1722"
+}

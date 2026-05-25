@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to home page",
+    "Enter 'costco.com' as search query",
+    "Open Costco website",
+    "Sign out from current session if any",
+    "Access Cart page",
+    "Clear all items from Cart"
+  ],
+  "traj_id": "WEB_SHOPPING-12335865234455763363"
+}

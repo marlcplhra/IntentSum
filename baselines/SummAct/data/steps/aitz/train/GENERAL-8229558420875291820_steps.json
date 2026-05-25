@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open home screen",
+    "Navigate to applications menu",
+    "Find and select Amazon Shopping app",
+    "Enter application"
+  ],
+  "traj_id": "GENERAL-8229558420875291820"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Google Play Store",
+    "Search for 'Google Play Games'",
+    "Select search result for 'Google Play Games'"
+  ],
+  "traj_id": "INSTALL-16817754261079701812"
+}

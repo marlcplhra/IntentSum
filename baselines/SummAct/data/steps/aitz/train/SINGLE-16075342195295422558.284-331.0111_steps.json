@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Best Buy homepage",
+    "Find Search Bar",
+    "Focus on Search Bar",
+    "Type 'acer nitro' in the Search Bar"
+  ],
+  "traj_id": "SINGLE-16075342195295422558.284-331.0111"
+}

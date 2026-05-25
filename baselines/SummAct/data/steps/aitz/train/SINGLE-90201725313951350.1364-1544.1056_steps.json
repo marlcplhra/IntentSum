@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Close 'Added to cart' page",
+    "Show cart on Target",
+    "Scroll to top of the screen",
+    "Scroll to top of the screen again",
+    "Navigate to the Sign In to Checkout button"
+  ],
+  "traj_id": "SINGLE-90201725313951350.1364-1544.1056"
+}

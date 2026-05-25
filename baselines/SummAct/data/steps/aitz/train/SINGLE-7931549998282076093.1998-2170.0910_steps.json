@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to Cart",
+    "Find 'Sign in to checkout' button",
+    "Tap 'Sign in to checkout' button"
+  ],
+  "traj_id": "SINGLE-7931549998282076093.1998-2170.0910"
+}

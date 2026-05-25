@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Download and install the Reddit app",
+    "Navigate to the main screen of the installed Reddit app",
+    "Dismiss any introductory screens or tutorials",
+    "Perform initial setup if required"
+  ],
+  "traj_id": "GENERAL-9323140803866448432"
+}

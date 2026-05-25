@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter contact first name",
+    "Enter contact last name",
+    "Enter phone number",
+    "Enter email address",
+    "Select home as contact type",
+    "Save contact details"
+  ],
+  "traj_id": "INSTALL-15917617019253719759"
+}

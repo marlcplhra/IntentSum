@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query 'What's on the menu at Five Guys?'",
+    "Navigate to the search results page for 'What's on the menu at Five Guys?'",
+    "View images related to 'What's on the menu at Five Guys?'",
+    "Perform task completion after viewing relevant information about 'What's on the menu at Five Guys?'"
+  ],
+  "traj_id": "GENERAL-5894322627953878896"
+}

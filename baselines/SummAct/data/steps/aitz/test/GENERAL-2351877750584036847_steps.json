@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Apple iPads'",
+    "Filter results by category 'Tablets & eReaders'",
+    "Scroll through search results",
+    "Accept all filters applied",
+    "View detailed information about Apple iPads"
+  ],
+  "traj_id": "GENERAL-2351877750584036847"
+}

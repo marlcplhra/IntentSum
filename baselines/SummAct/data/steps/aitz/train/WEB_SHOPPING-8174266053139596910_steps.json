@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Perform search for 'target.com'",
+    "Access Target's website",
+    "Navigate to shopping cart page",
+    "Prepare to clear items in cart"
+  ],
+  "traj_id": "WEB_SHOPPING-8174266053139596910"
+}

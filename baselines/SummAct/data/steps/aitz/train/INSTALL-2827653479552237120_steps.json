@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Skype'",
+    "Select 'Skype'",
+    "Click 'Open'",
+    "Agree to terms & conditions",
+    "Install the app if not present",
+    "Navigate to login screen"
+  ],
+  "traj_id": "INSTALL-2827653479552237120"
+}

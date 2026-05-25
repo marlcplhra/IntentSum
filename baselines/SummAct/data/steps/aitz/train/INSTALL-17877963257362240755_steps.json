@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find 'DoorDash - Dasher' app icon",
+    "Select 'DoorDash - Dasher' app icon",
+    "Initiate uninstallation process",
+    "Confirm uninstallation"
+  ],
+  "traj_id": "INSTALL-17877963257362240755"
+}

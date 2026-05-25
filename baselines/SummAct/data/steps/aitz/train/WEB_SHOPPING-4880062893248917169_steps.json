@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to shopping cart",
+    "Verify shopping cart contents",
+    "Clear shopping cart items",
+    "Search 'lenovo thinkpad' on bestbuy.com",
+    "Select the first search result",
+    "Add selected item to cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-4880062893248917169"
+}

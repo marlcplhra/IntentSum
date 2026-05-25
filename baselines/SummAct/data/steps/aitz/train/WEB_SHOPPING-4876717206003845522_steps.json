@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Cart",
+    "Check Cart Contents",
+    "Remove All Items From Cart",
+    "Search for 'usb-b' product",
+    "Add 'usb-b' Product To Cart",
+    "Proceed to Checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-4876717206003845522"
+}

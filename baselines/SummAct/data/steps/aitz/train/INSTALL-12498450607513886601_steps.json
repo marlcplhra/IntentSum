@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Find 'Life360: Find Family & Friends' app",
+    "Install 'Life360: Find Family & Friends' app (if not already installed)",
+    "Open 'Life360: Find Family & Friends' app",
+    "Navigate to Login screen",
+    "Select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-12498450607513886601"
+}

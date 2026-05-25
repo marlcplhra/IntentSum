@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Check time",
+    "Open Weather App",
+    "Search for 'Moscow, Idaho'",
+    "View weather details for Moscow, Idaho",
+    "Explore different weather periods (year round, 14 days, monthly)",
+    "View hourly weather data",
+    "View 15 day forecast",
+    "Search for weather in another location (Lewiston, Idaho)",
+    "Switch to News App",
+    "Search for 'news in Vietnam'"
+  ],
+  "traj_id": "GENERAL-1365057080660724073"
+}

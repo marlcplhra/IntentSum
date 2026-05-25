@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'V'",
+    "View search results",
+    "Select product 'Bose QuietComfort Earbuds' from search results",
+    "Add selected product to cart",
+    "Navigate to cart page",
+    "Verify presence of added item in cart",
+    "Initiate removal process of item from cart",
+    "Confirm removal of item from cart"
+  ],
+  "traj_id": "WEB_SHOPPING-9977214872099189407"
+}

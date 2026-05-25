@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll through the app drawer",
+    "Select 'Calendar' from the app drawer",
+    "Navigate to the calendar view",
+    "Find and select an existing event",
+    "Mark the selected event as complete"
+  ],
+  "traj_id": "GOOGLE_APPS-985503466327824105"
+}

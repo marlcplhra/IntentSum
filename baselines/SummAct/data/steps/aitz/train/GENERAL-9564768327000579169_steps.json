@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Gmail",
+    "Navigate to 'Photos'",
+    "Search for 'GameSpot News'",
+    "Navigate back to Inbox"
+  ],
+  "traj_id": "GENERAL-9564768327000579169"
+}

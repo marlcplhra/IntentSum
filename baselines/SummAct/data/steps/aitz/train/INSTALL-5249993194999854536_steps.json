@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Grob' in App Drawer",
+    "Open 'Grab'",
+    "Confirm Uninstallation",
+    "Uninstall 'Grab'"
+  ],
+  "traj_id": "INSTALL-5249993194999854536"
+}

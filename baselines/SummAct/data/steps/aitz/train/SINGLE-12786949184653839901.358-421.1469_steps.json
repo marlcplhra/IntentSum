@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Find search bar",
+    "Focus search bar",
+    "Type 'amazon basics triple a'"
+  ],
+  "traj_id": "SINGLE-12786949184653839901.358-421.1469"
+}

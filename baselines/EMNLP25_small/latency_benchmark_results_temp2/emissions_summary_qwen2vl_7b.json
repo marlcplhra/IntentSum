@@ -1,0 +1,24 @@
+{
+  "total_energy_kwh": 0.00030947,
+  "corrected_emissions_kg_co2eq": 0.000146689,
+  "corrected_emissions_g_co2eq": 0.1467,
+  "carbon_intensity_used_g_per_kwh": 474,
+  "num_inferences": 5,
+  "per_1k_inferences_g_co2eq": 29.34,
+  "base_model": "/data/zhanyirui/LLM/Qwen2-VL-7B-Instruct",
+  "adapter_path": "./qwen2-stage2-intent-final",
+  "input_file": "./latency_benchmark_results/stage1_results_benchmark_train.json",
+  "output_file": "./latency_benchmark_results/stage2_predictions_benchmark.json",
+  "latency": {
+    "num_trajectories_measured": 5,
+    "prep_time_mean_s": 0.0,
+    "prep_time_median_s": 0.0,
+    "prep_time_std_s": 0.0,
+    "forward_time_mean_s": 0.4043,
+    "forward_time_median_s": 0.4043,
+    "forward_time_std_s": 0.0,
+    "total_time_mean_s": 0.4043,
+    "total_time_median_s": 0.4043,
+    "total_time_std_s": 0.0
+  }
+}

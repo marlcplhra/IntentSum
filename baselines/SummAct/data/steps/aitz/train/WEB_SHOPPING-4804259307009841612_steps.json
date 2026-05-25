@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scrolling through product list",
+    "Reaching bottom of product list",
+    "Returning to top of product list",
+    "Clicking 'Shop Our Wide Variety'",
+    "Searching for 24-inch cordless drills"
+  ],
+  "traj_id": "WEB_SHOPPING-4804259307009841612"
+}

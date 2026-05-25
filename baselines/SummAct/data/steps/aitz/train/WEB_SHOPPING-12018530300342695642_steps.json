@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Open image",
+    "Copy image URL",
+    "Search image using Google Lens",
+    "Navigate back to home screen",
+    "Find and open Amazon app",
+    "Navigate to product category 'Wireless Headphones'",
+    "Filter products by feature 'Noise Cancelling'",
+    "Sort products by price (high to low)",
+    "Scroll through products until 'Bose QuietComfort 35' is found",
+    "Select color variant 'Black/White'",
+    "Check availability and add item 'Bose QuietComfort 35' to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-12018530300342695642"
+}

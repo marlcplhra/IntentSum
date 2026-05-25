@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Perform search",
+    "Look for 'drill'",
+    "Find the best rated drill"
+  ],
+  "traj_id": "WEB_SHOPPING-15560535688367703597"
+}

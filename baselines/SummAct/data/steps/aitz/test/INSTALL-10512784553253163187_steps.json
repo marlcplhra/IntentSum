@@ -1,0 +1,7 @@
+{
+  "steps": [
+    "Navigate to app installation screen",
+    "Confirm intent to install"
+  ],
+  "traj_id": "INSTALL-10512784553253163187"
+}

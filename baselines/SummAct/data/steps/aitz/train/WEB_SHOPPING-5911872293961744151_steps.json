@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select brand 'Razer'",
+    "Navigate to product details page",
+    "Add item 'Razer Kraken' to cart",
+    "Go to cart page",
+    "Prepare for checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-5911872293961744151"
+}

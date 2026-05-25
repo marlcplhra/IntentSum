@@ -1,0 +1,27 @@
+{
+  "steps": [
+    "Open search page",
+    "Enter 'speed of a skateboard' as query",
+    "Search for results related to 'speed of a skateboard'",
+    "Navigate to 'Videos' tab",
+    "Explore videos about skateboard speed",
+    "Navigate back to main search results",
+    "Perform another search with query 'Shop speed of a skateboard'",
+    "Navigate to 'Shopping' tab",
+    "Browse products related to skateboard speed",
+    "Return to main search results",
+    "Perform another search with query 'skateboard speed km/h'",
+    "Navigate to 'News' tab",
+    "Read news articles about skateboard speeds",
+    "Return to main search results",
+    "Perform another search with query 'how fast can you go on a skateboard'",
+    "Navigate to 'Books' tab",
+    "Look for books about skateboard speed limits",
+    "Return to main search results",
+    "Perform another search with query 'downhill', 'fastest skateboard speed'",
+    "Navigate to 'Videos' tab again",
+    "Watch videos about downhill skateboard racing and fastest speeds",
+    "Compare skateboarding speeds"
+  ],
+  "traj_id": "GENERAL-2270184011156842216"
+}

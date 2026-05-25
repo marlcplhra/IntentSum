@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Open web shopping app",
+    "Navigate to search page",
+    "Enter 'crate' as search query",
+    "Select 'Crate & Barrel' from search results",
+    "Sort products by most relevant",
+    "Filter products by collections",
+    "Filter products by type",
+    "Filter products by color",
+    "Sort products by price (low to high)",
+    "Sort products by price (high to low)",
+    "Filter products by top rated",
+    "Filter products by new",
+    "Add shortcut for Crate & Barrel homepage to home screen"
+  ],
+  "traj_id": "WEB_SHOPPING-10320207674226984446"
+}

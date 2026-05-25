@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Enter 'ebay.com' in search bar",
+    "Press Enter key",
+    "Access eBay website",
+    "Sign out from Newegg account",
+    "View shopping cart on eBay"
+  ],
+  "traj_id": "WEB_SHOPPING-9864090101008372697"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select email login method",
+    "Enter email address 'stoke@yahoo.com'",
+    "Navigate to next input field",
+    "Enter password 'prompted'"
+  ],
+  "traj_id": "INSTALL-7297442725924488936"
+}

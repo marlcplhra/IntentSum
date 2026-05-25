@@ -1,0 +1,27 @@
+{
+  "steps": [
+    "Open Google Apps",
+    "Navigate to Home Screen",
+    "Find and select 'Google' app",
+    "Navigate within 'Google' app",
+    "Select 'Maps'",
+    "Navigate back from 'Maps'",
+    "Select 'Messages'",
+    "Navigate back from 'Messages'",
+    "Select 'Phone'",
+    "Navigate back from 'Phone'",
+    "Select 'Photos'",
+    "Navigate back from 'Photos'",
+    "Select 'Play Store'",
+    "Navigate back from 'Play Store'",
+    "Select 'Settings'",
+    "Navigate within 'Settings'",
+    "Select 'Network & Internet'",
+    "Navigate within 'Network & Internet'",
+    "Select 'Mobile network'",
+    "Scroll down",
+    "Read information about 'Mobile network'",
+    "Perform action 'Task Complete'"
+  ],
+  "traj_id": "GOOGLE_APPS-4881351081336959096"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search term",
+    "Search for 'razer'",
+    "Navigate to Razer product page",
+    "Add 'Razer Blade' to cart",
+    "View cart contents"
+  ],
+  "traj_id": "WEB_SHOPPING-478307652695650326"
+}

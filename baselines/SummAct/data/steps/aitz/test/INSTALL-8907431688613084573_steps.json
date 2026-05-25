@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Accept license agreement",
+    "Decline sharing usage statistics",
+    "Grant location access only during use",
+    "Proceed to next screen",
+    "Complete installation process"
+  ],
+  "traj_id": "INSTALL-8907431688613084573"
+}

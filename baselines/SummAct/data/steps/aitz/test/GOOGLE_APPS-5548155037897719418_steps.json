@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select high priority notifications",
+    "Scroll back to 'High priority only'",
+    "Deselect 'High priority only'",
+    "Select 'None'"
+  ],
+  "traj_id": "GOOGLE_APPS-5548155037897719418"
+}

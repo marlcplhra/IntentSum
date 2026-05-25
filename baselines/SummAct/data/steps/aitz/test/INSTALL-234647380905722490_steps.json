@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Search for 'VLC'",
+    "Select 'VLC for Android'",
+    "Navigate to installation page",
+    "Initiate download of VLC for Android",
+    "Wait for download completion",
+    "Begin installation process",
+    "Complete installation of VLC for Android",
+    "Launch VLC for Android"
+  ],
+  "traj_id": "INSTALL-234647380905722490"
+}

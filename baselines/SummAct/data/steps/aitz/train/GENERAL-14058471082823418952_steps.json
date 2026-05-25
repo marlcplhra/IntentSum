@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Lowes'",
+    "Navigate to search results page",
+    "Filter search results for 'Lowes' store locator",
+    "Select nearest 'Lowes' location",
+    "Navigate to product section in 'Lowes' website",
+    "Search for '2x4x8 board'"
+  ],
+  "traj_id": "GENERAL-14058471082823418952"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Scroll down to 'Fall's Biggest YA Books'",
+    "Tap on 'Fall's Biggest YA Books'",
+    "Search for 'best rated books'"
+  ],
+  "traj_id": "WEB_SHOPPING-15805874611709978414"
+}

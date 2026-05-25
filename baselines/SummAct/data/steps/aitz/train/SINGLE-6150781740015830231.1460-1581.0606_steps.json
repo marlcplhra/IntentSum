@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to shopping cart",
+    "Locate the second item in the cart",
+    "Initiate removal process for the second item"
+  ],
+  "traj_id": "SINGLE-6150781740015830231.1460-1581.0606"
+}

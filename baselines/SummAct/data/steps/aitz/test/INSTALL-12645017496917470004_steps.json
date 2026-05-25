@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search bar",
+    "Type 'Calculator'",
+    "Select 'Calculator' from search results",
+    "Check details of selected app"
+  ],
+  "traj_id": "INSTALL-12645017496917470004"
+}

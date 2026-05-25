@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Select first item in cart",
+    "Remove selected item",
+    "Select second item in cart",
+    "Remove selected item",
+    "Select third item in cart",
+    "Remove selected item",
+    "Select fourth item in cart",
+    "Remove selected item"
+  ],
+  "traj_id": "SINGLE-6298255628748460726.246-388.1471"
+}

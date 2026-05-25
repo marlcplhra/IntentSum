@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Select Settings option",
+    "Access device settings",
+    "Find and select time settings",
+    "Change time format to digital"
+  ],
+  "traj_id": "GOOGLE_APPS-6494160643292856991"
+}

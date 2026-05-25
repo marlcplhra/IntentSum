@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Scroll Up",
+    "Select Location Option",
+    "Turn Off Location History"
+  ],
+  "traj_id": "INSTALL-2652797179271180679"
+}

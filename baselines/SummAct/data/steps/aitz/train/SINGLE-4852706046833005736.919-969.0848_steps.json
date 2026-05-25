@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open Mail App",
+    "Navigate to Inbox",
+    "Check if there is no new message",
+    "Go back to main screen",
+    "Start composing a new email",
+    "Set sender address to 'tau.amandabrenna.1654798856750@gmail.com'",
+    "Enter subject for the email",
+    "Specify recipient as 'dbwrtest2@gmail.com'"
+  ],
+  "traj_id": "SINGLE-4852706046833005736.919-969.0848"
+}

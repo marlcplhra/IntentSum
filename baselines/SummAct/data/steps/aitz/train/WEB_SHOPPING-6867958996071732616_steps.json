@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Deny permission for location",
+    "Navigate to homepage",
+    "Find 'Shop the Deals' section",
+    "Navigate to 'Black Friday Deals' page",
+    "Search for 'Deal of the Day'"
+  ],
+  "traj_id": "WEB_SHOPPING-6867958996071732616"
+}

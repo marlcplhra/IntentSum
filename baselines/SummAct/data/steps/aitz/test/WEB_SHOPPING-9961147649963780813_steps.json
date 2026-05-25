@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll through product list",
+    "Select 'Logitech G Pro'",
+    "Move to 'Remove Save for Later' option",
+    "Remove item from save for later",
+    "Mark task as complete"
+  ],
+  "traj_id": "WEB_SHOPPING-9961147649963780813"
+}

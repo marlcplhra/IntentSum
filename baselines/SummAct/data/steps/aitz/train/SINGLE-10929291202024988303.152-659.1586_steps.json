@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Open Newegg app",
+    "Search for 'newegg near me'",
+    "Navigate to map results",
+    "Zoom in on California region",
+    "Close Newegg app",
+    "Open browser",
+    "Go to Google homepage",
+    "Clear search bar",
+    "Type text 'ebay.com'"
+  ],
+  "traj_id": "SINGLE-10929291202024988303.152-659.1586"
+}

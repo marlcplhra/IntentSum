@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Zoom Cloud Meeting App",
+    "Navigate to settings",
+    "Find 'Google Duo'",
+    "Select 'Google Duo'",
+    "Perform uninstall action"
+  ],
+  "traj_id": "INSTALL-2518258308973848515"
+}

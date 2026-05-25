@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open 'Booking.com' App",
+    "Navigate to installation page for 'Booking.com'",
+    "Install 'Booking.com' App",
+    "Return to home screen",
+    "Open 'Fetch Rewards' App",
+    "Go to Login Screen",
+    "Select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-12566550298776960388"
+}

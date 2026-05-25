@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "View top of screen",
+    "Scroll through product page",
+    "Focus on 'Add to Cart' button",
+    "Initiate action to add item to cart",
+    "Complete task of adding item to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-3638076087114297956"
+}

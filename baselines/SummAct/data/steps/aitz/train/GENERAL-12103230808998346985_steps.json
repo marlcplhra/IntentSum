@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to 'Search apps, web, and more...' screen",
+    "Find and select 'calculator' app from search results",
+    "Open 'calculator' app"
+  ],
+  "traj_id": "GENERAL-12103230808998346985"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open URL",
+    "Navigate to homepage",
+    "Perform search",
+    "Enter 'best 1080p monitor' as query"
+  ],
+  "traj_id": "WEB_SHOPPING-11953502535361930643"
+}

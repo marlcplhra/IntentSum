@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Expedia: Hotels, Flights & Car'",
+    "Navigate to installation page",
+    "Confirm installation",
+    "Grant necessary permissions"
+  ],
+  "traj_id": "INSTALL-16232731189726556013"
+}

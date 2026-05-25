@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'news in the Dominican Republic'",
+    "Close current search query",
+    "Prepare to enter new search query",
+    "Enter 'new blush' as search term"
+  ],
+  "traj_id": "GENERAL-2699129992752357427"
+}

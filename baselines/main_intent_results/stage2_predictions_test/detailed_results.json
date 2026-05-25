@@ -1,0 +1,2532 @@
+[
+  {
+    "sample_idx": "GENERAL-8203367189052432370",
+    "gold": "Show me some nice wallpapers for my tablet",
+    "pred": "Show me some nice wallpapers for my tablet"
+  },
+  {
+    "sample_idx": "GENERAL-8295372351382044347",
+    "gold": "What is the capital of England?",
+    "pred": "Search for the capital of England and view information about London."
+  },
+  {
+    "sample_idx": "GENERAL-5134750696481861366",
+    "gold": "What's the news in Cambodia?",
+    "pred": "What's the news in Cambodia?"
+  },
+  {
+    "sample_idx": "GENERAL-13275403377856264238",
+    "gold": "What's the news in Taiwan?",
+    "pred": "What's the news in Taiwan?"
+  },
+  {
+    "sample_idx": "GENERAL-7784556902850337380",
+    "gold": "How much does a 2 bedroom apartment rent for in Boston?",
+    "pred": "Search for '2 bedroom apartment rent for in Boston' on Google and explore options for furnished apartments in Boston."
+  },
+  {
+    "sample_idx": "GENERAL-3501029519769019503",
+    "gold": "Search for a new eyeshadow",
+    "pred": "Search for new eyeshadow."
+  },
+  {
+    "sample_idx": "GENERAL-7390298700072728875",
+    "gold": "Search for flights from Tokyo to Seoul",
+    "pred": "Search for flights from Tokyo to Seoul."
+  },
+  {
+    "sample_idx": "GENERAL-9184932406942979132",
+    "gold": "What's the latest video from GameSpot Trailers?",
+    "pred": "What's the latest video from GameSpot Trailers?"
+  },
+  {
+    "sample_idx": "GENERAL-8535588826548165213",
+    "gold": "What's the news this afternoon?",
+    "pred": "Find news updates."
+  },
+  {
+    "sample_idx": "GENERAL-5468842274982337274",
+    "gold": "How do I get to the nearest Burger King?",
+    "pred": "Find the nearest Burger King."
+  },
+  {
+    "sample_idx": "GENERAL-6147757242260494432",
+    "gold": "Set an alarm for 6pm",
+    "pred": "Set alarms for 8:30 AM on weekdays and 9:00 AM on weekends."
+  },
+  {
+    "sample_idx": "GENERAL-16394414445221991674",
+    "gold": "Google the capital of Mexico",
+    "pred": "Search for the capital of Mexico."
+  },
+  {
+    "sample_idx": "GENERAL-8107383055418434144",
+    "gold": "What's the news in Thailand?",
+    "pred": "Find news about a nursery attack in Thailand."
+  },
+  {
+    "sample_idx": "GENERAL-15501551115644294898",
+    "gold": "Search for top rated sushi restaurants on Maps",
+    "pred": "Search for top-rated sushi restaurants."
+  },
+  {
+    "sample_idx": "GENERAL-5558296286080678075",
+    "gold": "Check my email inbox",
+    "pred": "Open the Gmail app and interact with emails."
+  },
+  {
+    "sample_idx": "GENERAL-9379326642542864026",
+    "gold": "What's the weather like in Chicago?",
+    "pred": "Search for the weather in Chicago."
+  },
+  {
+    "sample_idx": "GENERAL-7016024295854816951",
+    "gold": "Search for flights from NYC to Barcelona",
+    "pred": "Search for flights from NYC to Barcelona."
+  },
+  {
+    "sample_idx": "GENERAL-8411755396491963444",
+    "gold": "What's US dollar exchange rate against the Indian Rupee?",
+    "pred": "Find the current exchange rate of USD to INR."
+  },
+  {
+    "sample_idx": "GENERAL-7433253124316178489",
+    "gold": "Check the settings for the Google Photos app",
+    "pred": "open the Google Photos app"
+  },
+  {
+    "sample_idx": "GENERAL-9410141523664212867",
+    "gold": "Set an alarm for 2pm",
+    "pred": "Set an alarm for 2:00 PM on Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday."
+  },
+  {
+    "sample_idx": "GENERAL-9968592088971365655",
+    "gold": "Play the latest video from the BBC",
+    "pred": "Play the latest video from the BBC."
+  },
+  {
+    "sample_idx": "GENERAL-8312833624461778660",
+    "gold": "What's on the menu at Cheesecake Factory?",
+    "pred": "Search for 'cheesecake factory menu' and view the menu on The Cheesecake Factory's website or mobile app."
+  },
+  {
+    "sample_idx": "GENERAL-6783172429403354557",
+    "gold": "Search for good Japanese restaurants",
+    "pred": "Search for good Japanese restaurants."
+  },
+  {
+    "sample_idx": "GENERAL-6361821701920809564",
+    "gold": "Toggle notifications for the Google Maps app",
+    "pred": "view notifications settings in Google Maps"
+  },
+  {
+    "sample_idx": "GENERAL-6464216300188327318",
+    "gold": "How much does a 3 bedroom apartment rent for in Miami?",
+    "pred": "Search for 3 bedroom apartments for rent in Miami."
+  },
+  {
+    "sample_idx": "GENERAL-2993458588896445102",
+    "gold": "What's the news in Colombia?",
+    "pred": "Find the latest news in Colombia."
+  },
+  {
+    "sample_idx": "GENERAL-14074740133260658786",
+    "gold": "Search for hotels in Atlanta",
+    "pred": "Search for hotels in Atlanta."
+  },
+  {
+    "sample_idx": "GENERAL-2450256010000222611",
+    "gold": "Check the settings for the Google Play Store app",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "GENERAL-9282078012944762126",
+    "gold": "What's a good restaurant in San Jose?",
+    "pred": "Search for a good restaurant in San Jose."
+  },
+  {
+    "sample_idx": "GENERAL-8826954572677017142",
+    "gold": "How do I get to the nearest Target?",
+    "pred": "How do I get to the nearest Target store?"
+  },
+  {
+    "sample_idx": "GENERAL-9323140803866448432",
+    "gold": "Install the Reddit app",
+    "pred": "Install the Reddit app and open it."
+  },
+  {
+    "sample_idx": "GENERAL-9772618227290090704",
+    "gold": "Search for hotels in London",
+    "pred": "Search for hotels in London."
+  },
+  {
+    "sample_idx": "GENERAL-8212582876824462904",
+    "gold": "What's the price of the Samsung TV?",
+    "pred": "What's the price of the Samsung TV?"
+  },
+  {
+    "sample_idx": "GENERAL-8353462066287083850",
+    "gold": "Open a new Chrome private tab",
+    "pred": "Open a new tab in the browser."
+  },
+  {
+    "sample_idx": "GENERAL-8837030552129850843",
+    "gold": "What is the capital of China?",
+    "pred": "What is the capital of China?"
+  },
+  {
+    "sample_idx": "GENERAL-18232600995028321897",
+    "gold": "What's the latest news in cosmology?",
+    "pred": "What's the latest news in cosmology?"
+  },
+  {
+    "sample_idx": "GENERAL-9122268776311347592",
+    "gold": "What's the news in Laos?",
+    "pred": "What's the new in Laos?"
+  },
+  {
+    "sample_idx": "GENERAL-3872775240244109137",
+    "gold": "Search for flights from Buenos aires to Helsinki",
+    "pred": "Search for flights from Buenos Aires to Helsinki."
+  },
+  {
+    "sample_idx": "GENERAL-7710306920803871584",
+    "gold": "What's on my calendar for the rest of the month?",
+    "pred": "Open the Google Calendar app and view the calendar for October."
+  },
+  {
+    "sample_idx": "GENERAL-8758333902828812963",
+    "gold": "What is the speed of a skateboard?",
+    "pred": "Find information about the speed of a skateboard."
+  },
+  {
+    "sample_idx": "GENERAL-2084197017341481814",
+    "gold": "What's the latest news in space science?",
+    "pred": "Search for space science news."
+  },
+  {
+    "sample_idx": "GENERAL-6322597600485309646",
+    "gold": "Find a nice sofa on eBay",
+    "pred": "Search for 'sofa' on eBay."
+  },
+  {
+    "sample_idx": "GENERAL-4089612363240260475",
+    "gold": "What's the news in Singapore?",
+    "pred": "What's the latest news in Singapore?"
+  },
+  {
+    "sample_idx": "GENERAL-5499638506226604051",
+    "gold": "What's the price of the Hisense TV?",
+    "pred": "Find the price of a Hisense TV."
+  },
+  {
+    "sample_idx": "GENERAL-15935295928449288057",
+    "gold": "What's the news in Brunei?",
+    "pred": "Search for news in Brunei and view news articles."
+  },
+  {
+    "sample_idx": "GENERAL-6953063474466478281",
+    "gold": "What is the speed of a train?",
+    "pred": "What is the speed of a train?"
+  },
+  {
+    "sample_idx": "GENERAL-8940572086304133444",
+    "gold": "Search for flights from San Diego to Seattle",
+    "pred": "Search for flights from San Diego to Seattle."
+  },
+  {
+    "sample_idx": "GENERAL-5927867599063427766",
+    "gold": "Search for a new eyeliner",
+    "pred": "Search for new eyeliner trends."
+  },
+  {
+    "sample_idx": "GENERAL-4136195378079202758",
+    "gold": "Open a new Chrome incognito window",
+    "pred": "Open a new incognito tab in Chrome"
+  },
+  {
+    "sample_idx": "GENERAL-6639184397609695597",
+    "gold": "What's the latest news in tech?",
+    "pred": "What is the latest news in technology?"
+  },
+  {
+    "sample_idx": "GENERAL-8756369346888309919",
+    "gold": "Search for top rated pizza restaurants on Maps",
+    "pred": "Search for top rated pizza restaurants and view them on the map."
+  },
+  {
+    "sample_idx": "GENERAL-9509091008485671400",
+    "gold": "What's the news in Puerto Rico?",
+    "pred": "Find news about Puerto Rico."
+  },
+  {
+    "sample_idx": "GENERAL-9799658679016973344",
+    "gold": "Search for flights from NYC to San Diego",
+    "pred": "Search for flights from NYC to San Diego."
+  },
+  {
+    "sample_idx": "GENERAL-3312850887434656874",
+    "gold": "Open a new window in the chrome app",
+    "pred": "What is the speed of light?"
+  },
+  {
+    "sample_idx": "GENERAL-2996631925941433987",
+    "gold": "Search for flights from Mexico city to Boston",
+    "pred": "Search for flights from Mexico City to Boston."
+  },
+  {
+    "sample_idx": "GENERAL-15781082644229178607",
+    "gold": "Search for flights from NYC to Sydney",
+    "pred": "Search for flights from New York to Sydney."
+  },
+  {
+    "sample_idx": "GENERAL-8513887153338807495",
+    "gold": "Search for flights from London to Paris",
+    "pred": "Search for flights from London to Paris."
+  },
+  {
+    "sample_idx": "GENERAL-4788713254142666806",
+    "gold": "What's the weather like in Seoul?",
+    "pred": "Search for the weather in Seoul, South Korea."
+  },
+  {
+    "sample_idx": "GENERAL-14036996728730452771",
+    "gold": "What's the weather like in Moscow?",
+    "pred": "Find the weather in Moscow, Russia."
+  },
+  {
+    "sample_idx": "GENERAL-5894322627953878896",
+    "gold": "How much does a 2 bedroom apartment rent for in Denver?",
+    "pred": "How much does a 2 bedroom apartment rent for in Denver?"
+  },
+  {
+    "sample_idx": "GENERAL-7649043795765274546",
+    "gold": "How do I get to the nearest McDonalds?",
+    "pred": "How do I get to the nearest McDonald's?"
+  },
+  {
+    "sample_idx": "GENERAL-16433514941746719689",
+    "gold": "How much does a 2 bedroom apartment rent for in Chicago?",
+    "pred": "How much does a 2 bedroom apartment rent for in Chicago?"
+  },
+  {
+    "sample_idx": "GENERAL-6966887848144517455",
+    "gold": "Search for good Indian restaurants",
+    "pred": "Search for good Indian restaurants in Mountain View, CA."
+  },
+  {
+    "sample_idx": "GENERAL-16988675410028111720",
+    "gold": "How much does a 3 bedroom apartment rent for in Boston?",
+    "pred": "How much does a 3 bedroom apartment rent for in Boston?"
+  },
+  {
+    "sample_idx": "GENERAL-9947354949821978837",
+    "gold": "How far is the moon?",
+    "pred": "How far is the moon from earth?"
+  },
+  {
+    "sample_idx": "GENERAL-4682447358303018972",
+    "gold": "What's the news in Barbados?",
+    "pred": "What's the news in Barbados?"
+  },
+  {
+    "sample_idx": "GENERAL-5801646544972044257",
+    "gold": "Search for flights from NYC to Tokyo",
+    "pred": "Search for flights from NYC to Tokyo."
+  },
+  {
+    "sample_idx": "GENERAL-4844123303659561597",
+    "gold": "Search for flights from Mexico city to Sydney",
+    "pred": "Search for flights from Mexico City to Sydney."
+  },
+  {
+    "sample_idx": "GENERAL-9938303143194379000",
+    "gold": "What's a good restaurant in Denver?",
+    "pred": "Search for a good restaurant in Denver."
+  },
+  {
+    "sample_idx": "GENERAL-9043187963130600085",
+    "gold": "Where can I buy a nice beach tent?",
+    "pred": "Where can I buy a nice beach tent?"
+  },
+  {
+    "sample_idx": "GENERAL-8051721593422707141",
+    "gold": "What's US dollar exchange rateagainst the Mexican Peso?",
+    "pred": "Find the US dollar exchange rate against the Mexican Peso, including current and historical data."
+  },
+  {
+    "sample_idx": "GENERAL-6456252662470590836",
+    "gold": "How do I get to the nearest Lowe's?",
+    "pred": "How do I get to the nearest Lowe's?"
+  },
+  {
+    "sample_idx": "GENERAL-9805997630204070728",
+    "gold": "How do I get to the nearest T-Mobile Store?",
+    "pred": "How do I get to the nearest T-Mobile Store?"
+  },
+  {
+    "sample_idx": "GENERAL-3434809460368753035",
+    "gold": "Play the latest video from the Wall Street Journal",
+    "pred": "Play the latest video from the Wall Street Journal."
+  },
+  {
+    "sample_idx": "GENERAL-4615975746078612365",
+    "gold": "What's a good restaurant in Boston?",
+    "pred": "Search for good restaurants in Boston."
+  },
+  {
+    "sample_idx": "GENERAL-16892847827043803886",
+    "gold": "Search for flights from NYC to Buenos aires",
+    "pred": "Search for flights from New York to Buenos Aires."
+  },
+  {
+    "sample_idx": "GENERAL-7161871602469273696",
+    "gold": "Google the capital of Paraguay",
+    "pred": "Search for the capital of Paraguay."
+  },
+  {
+    "sample_idx": "GENERAL-6661568436839310846",
+    "gold": "How big is a tiger?",
+    "pred": "How big is a tiger?"
+  },
+  {
+    "sample_idx": "GENERAL-9085596310054259059",
+    "gold": "Who is the president of France?",
+    "pred": "Search for the president of France."
+  },
+  {
+    "sample_idx": "GENERAL-4876917601767350111",
+    "gold": "How much does the Sony TV cost?",
+    "pred": "Search for the cost of a Sony TV."
+  },
+  {
+    "sample_idx": "GENERAL-8682955434771643838",
+    "gold": "How much does a 2 bedroom apartment rent for in Washington DC?",
+    "pred": "What is the rent for a 2 bedroom apartment in Washington DC?"
+  },
+  {
+    "sample_idx": "GENERAL-8176444828643152618",
+    "gold": "Who is the president of the United States?",
+    "pred": "Search for information related to the president of the United States."
+  },
+  {
+    "sample_idx": "GENERAL-15708710013811954553",
+    "gold": "Search for a new skincare product",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "GENERAL-8170934274871828157",
+    "gold": "What's the news in the Dominican Republic?",
+    "pred": "What's the news in the Dominican Republic?"
+  },
+  {
+    "sample_idx": "GENERAL-5362596403888733582",
+    "gold": "How do I get to the nearest IKEA?",
+    "pred": "Find directions and estimated travel time to the nearest IKEA store."
+  },
+  {
+    "sample_idx": "GENERAL-7793064798849055148",
+    "gold": "What's the news?",
+    "pred": "What's the news?"
+  },
+  {
+    "sample_idx": "GENERAL-8520882731357925260",
+    "gold": "What's a good restaurant in Philadelphia?",
+    "pred": "What's a good restaurant in Philadelphia?"
+  },
+  {
+    "sample_idx": "GENERAL-2676179865804109033",
+    "gold": "What's on my calendar for the rest of the week?",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "GENERAL-16267193539551825313",
+    "gold": "What is the capital of Japan?",
+    "pred": "Search for the capital of Japan."
+  },
+  {
+    "sample_idx": "GENERAL-2351877750584036847",
+    "gold": "How much does the new iPad cost on eBay?",
+    "pred": "Search for the new iPad cost on eBay."
+  },
+  {
+    "sample_idx": "GENERAL-11766568685759442903",
+    "gold": "What's on the menu at Panera?",
+    "pred": "Search for 'Panera' and view the menu on the Panera Bread mobile app."
+  },
+  {
+    "sample_idx": "GENERAL-2270184011156842216",
+    "gold": "What's a good restaurant in San Diego?",
+    "pred": "What's a good restaurant in San Diego?"
+  },
+  {
+    "sample_idx": "GENERAL-1667825619522223154",
+    "gold": "How much does a 3 bedroom apartment rent for in Dallas?",
+    "pred": "How much does a 3 bedroom apartment rent for in Dallas?"
+  },
+  {
+    "sample_idx": "GENERAL-2359573010570542717",
+    "gold": "Open a new tab in Chrome",
+    "pred": "Open a new tab in the Chrome browser."
+  },
+  {
+    "sample_idx": "GENERAL-8726007710473577529",
+    "gold": "Open a new tab in the chrome app",
+    "pred": "Search for information about the capital of Norway."
+  },
+  {
+    "sample_idx": "GENERAL-17121032820377420829",
+    "gold": "Search for good Korean restaurants",
+    "pred": "Search for good Korean restaurants near me"
+  },
+  {
+    "sample_idx": "GENERAL-7707080192567484021",
+    "gold": "Install the Yahoo app",
+    "pred": "install the 'Yahoo Mail' app"
+  },
+  {
+    "sample_idx": "GENERAL-7108632685150976934",
+    "gold": "What's the news in Pakistan?",
+    "pred": "Find news about Pakistan."
+  },
+  {
+    "sample_idx": "GENERAL-8474874405295327971",
+    "gold": "Play the new Justin Bieber video on YouTube",
+    "pred": "Play the video titled 'Justin Bieber - Honest ft. Don Toliver' on YouTube."
+  },
+  {
+    "sample_idx": "GENERAL-8802504303950773213",
+    "gold": "How much does a 2 bedroom apartment rent for in Seattle?",
+    "pred": "Find information about the cost of a 2-bedroom apartment in Seattle."
+  },
+  {
+    "sample_idx": "GENERAL-6217946352642230540",
+    "gold": "What's on the menu at In-N-Out?",
+    "pred": "What's on the menu at In-N-Out?"
+  },
+  {
+    "sample_idx": "GENERAL-1365057080660724073",
+    "gold": "What's the news in Vietnam?",
+    "pred": "What's the news in Vietnam?"
+  },
+  {
+    "sample_idx": "GENERAL-5513422705303119211",
+    "gold": "What's the news this month?",
+    "pred": "What's the news this month?"
+  },
+  {
+    "sample_idx": "GENERAL-9863698158448692461",
+    "gold": "Play the new Katy Perry video on YouTube",
+    "pred": "Search for 'youtube 2018' in the search bar."
+  },
+  {
+    "sample_idx": "GENERAL-6717373691271324207",
+    "gold": "What's the weather like in Beijing?",
+    "pred": "What's the weather like in Beijing?"
+  },
+  {
+    "sample_idx": "GENERAL-6458194457574888611",
+    "gold": "What's the news this evening?",
+    "pred": "Find news articles."
+  },
+  {
+    "sample_idx": "GENERAL-3960232949658016058",
+    "gold": "What is the capital of Mexico?",
+    "pred": "Search for information related to the capital of Mexico."
+  },
+  {
+    "sample_idx": "GENERAL-8629281849319689246",
+    "gold": "What's the latest technology news?",
+    "pred": "What's the latest technology news?"
+  },
+  {
+    "sample_idx": "GENERAL-9196160714099412736",
+    "gold": "What is the speed of a rocket?",
+    "pred": "What is the speed of a rocket?"
+  },
+  {
+    "sample_idx": "GENERAL-9532638838594693992",
+    "gold": "Search for hotels in Paris",
+    "pred": "Search for hotels in Paris."
+  },
+  {
+    "sample_idx": "GENERAL-9732224495174652940",
+    "gold": "What's the news in Jamaica?",
+    "pred": "Search for news in Jamaica and interact with the Jamaica Observer website and app."
+  },
+  {
+    "sample_idx": "GENERAL-8483176786914864439",
+    "gold": "What is the capital of Germany?",
+    "pred": "Search for the capital of Germany."
+  },
+  {
+    "sample_idx": "GENERAL-7977393849450659866",
+    "gold": "Who is the prime minister of Canada?",
+    "pred": "Who is the prime minister of Canada?"
+  },
+  {
+    "sample_idx": "GENERAL-1359994677477286277",
+    "gold": "Install the Spotify app",
+    "pred": "open the Spotify app"
+  },
+  {
+    "sample_idx": "GENERAL-8784750786268907059",
+    "gold": "Search for a new bronzer",
+    "pred": "Search for a new bronzer"
+  },
+  {
+    "sample_idx": "GENERAL-8636728807716256403",
+    "gold": "What is the speed of light?",
+    "pred": "What is the speed of light?"
+  },
+  {
+    "sample_idx": "GENERAL-4796150115256817663",
+    "gold": "Where can I buy a nice beach cooler?",
+    "pred": "Where can I buy a nice beach cooler?"
+  },
+  {
+    "sample_idx": "GENERAL-7345754301220841927",
+    "gold": "Open a new incognito tab in the chrome app",
+    "pred": "Open a new tab in the Chrome browser."
+  },
+  {
+    "sample_idx": "GENERAL-9580808470521992755",
+    "gold": "Search for good pizza restaurants on Maps",
+    "pred": "Search for good pizza restaurants near me and view details of De Pizzabakers."
+  },
+  {
+    "sample_idx": "GENERAL-5172662297122639397",
+    "gold": "What is the speed of sound?",
+    "pred": "Find the speed of sound in miles per hour."
+  },
+  {
+    "sample_idx": "GENERAL-3194493911651021375",
+    "gold": "What's the US dollar exchange rateagainst the Swiss Franc?",
+    "pred": "What's the US dollar exchange rate against the Swiss Franc today?"
+  },
+  {
+    "sample_idx": "GENERAL-9520022273462708925",
+    "gold": "What is the capital of France?",
+    "pred": "Search for the capital of France."
+  },
+  {
+    "sample_idx": "GENERAL-6374887514281706005",
+    "gold": "How do I get to the nearest AT&T Store?",
+    "pred": "How do I get to the nearest AT&T Store?"
+  },
+  {
+    "sample_idx": "GENERAL-2600579975237150011",
+    "gold": "What's the news in Guyana?",
+    "pred": "What's the news in Guyana?"
+  },
+  {
+    "sample_idx": "GENERAL-9145276664646414191",
+    "gold": "What's on the menu at Denny's?",
+    "pred": "What's on the menu at Denny's?"
+  },
+  {
+    "sample_idx": "GENERAL-6446259449401586102",
+    "gold": "Open the SMS app",
+    "pred": "install the 'SMS text messaging app' from the app store"
+  },
+  {
+    "sample_idx": "GENERAL-11634661049784322652",
+    "gold": "Google the capital of Canada",
+    "pred": "What's on the menu at Denny's?"
+  },
+  {
+    "sample_idx": "GENERAL-8102386936883276879",
+    "gold": "How much does a 3 bedroom apartment rent for in Atlanta?",
+    "pred": "Search for 3 bedroom apartments for rent in Atlanta, GA."
+  },
+  {
+    "sample_idx": "GENERAL-8360289425895329789",
+    "gold": "Search for flights from NYC to San Francisco",
+    "pred": "Search for flights from NYC to San Francisco."
+  },
+  {
+    "sample_idx": "GENERAL-2974588788917939605",
+    "gold": "Play the latest video from the New York Times",
+    "pred": "Play the latest video from The New York Times."
+  },
+  {
+    "sample_idx": "GENERAL-8325909703942951644",
+    "gold": "Where can I buy a nice beach hat?",
+    "pred": "Where can I buy a nice beach hat?"
+  },
+  {
+    "sample_idx": "GENERAL-6657539783044995075",
+    "gold": "Play the latest video from the Washington Post",
+    "pred": "Search for 'Washington Post' and view the YouTube page for the Washington Post."
+  },
+  {
+    "sample_idx": "GENERAL-3771736101539401001",
+    "gold": "What's the top post on reddit today?",
+    "pred": "What are the top posts on Reddit?"
+  },
+  {
+    "sample_idx": "GENERAL-9041115775852525585",
+    "gold": "Open the clock app",
+    "pred": "Set the time to 10:35 AM."
+  },
+  {
+    "sample_idx": "GENERAL-8871668449363181905",
+    "gold": "What's the news in Venezuela?",
+    "pred": "Find news articles about landslides in Venezuela."
+  },
+  {
+    "sample_idx": "GENERAL-2533600131998012661",
+    "gold": "Install the Weather app",
+    "pred": "Install the 'AccuWeather: Weather Radar' app."
+  },
+  {
+    "sample_idx": "GENERAL-16994606192454723967",
+    "gold": "How much does a 2 bedroom apartment rent for in Austin?",
+    "pred": "Search for 2 bedroom apartments for rent in Austin, TX."
+  },
+  {
+    "sample_idx": "GENERAL-6766962344019029355",
+    "gold": "Search for flights from Seoul to Mexico city",
+    "pred": "Search for flights from Seoul to Mexico City."
+  },
+  {
+    "sample_idx": "GENERAL-5771879303309557099",
+    "gold": "Search for flights from NYC to Mexico city",
+    "pred": "Search for flights from New York to Mexico City."
+  },
+  {
+    "sample_idx": "GENERAL-6430861158240369948",
+    "gold": "What's the weather like in Johannesburg?",
+    "pred": "Search for the weather in Johannesburg, South Africa."
+  },
+  {
+    "sample_idx": "GENERAL-7160719863817266355",
+    "gold": "What's a good restaurant in Seattle?",
+    "pred": "What's a good restaurant in Seattle?"
+  },
+  {
+    "sample_idx": "GENERAL-3869450783729450983",
+    "gold": "What is the price of a 12' ladder at Lowes?",
+    "pred": "Find the price of a 12' ladder at Lowe's."
+  },
+  {
+    "sample_idx": "GENERAL-3946492607416340004",
+    "gold": "What's a good restaurant in Sacramento?",
+    "pred": "What's a good restaurant in Sacramento?"
+  },
+  {
+    "sample_idx": "GENERAL-8568815420163658447",
+    "gold": "What's on the menu at Papa John's?",
+    "pred": "Search for 'papa john's' and visit the official website of Papa John's."
+  },
+  {
+    "sample_idx": "GENERAL-9712575407540046877",
+    "gold": "How do I get to the nearest Macy's?",
+    "pred": "How do I get to the nearest Macy's?"
+  },
+  {
+    "sample_idx": "GENERAL-9562065746066992207",
+    "gold": "What's on the menu at Starbucks?",
+    "pred": "View the menu for Starbucks, including specific details about hot teas and hot drinks."
+  },
+  {
+    "sample_idx": "GENERAL-5687255095075850909",
+    "gold": "Search for a new lipstick on Sephora",
+    "pred": "Search for new lipsticks on Sephora and view product details for NARS Powermatte Long-Lasting Lipstick and Sephora Favorites Holiday Lip Set."
+  },
+  {
+    "sample_idx": "GENERAL-5953175124304746178",
+    "gold": "How much does a 3 bedroom apartment rent for in Denver?",
+    "pred": "How much does a 3 bedroom apartment rent for in Denver?"
+  },
+  {
+    "sample_idx": "GENERAL-8820490129873406545",
+    "gold": "What's the latest video from GameSpot eSports?",
+    "pred": "Search for 'gamesports esports' on YouTube."
+  },
+  {
+    "sample_idx": "GENERAL-9309131248275489831",
+    "gold": "How much does a 2 bedroom apartment rent for in Portland?",
+    "pred": "Search for 2 bedroom apartment rent for in Portland."
+  },
+  {
+    "sample_idx": "GENERAL-5067382241474512234",
+    "gold": "What's the latest news in space?",
+    "pred": "What's the latest news in space?"
+  },
+  {
+    "sample_idx": "GENERAL-5983184233547744963",
+    "gold": "Open a new Chrome window",
+    "pred": "Open a new tab in the browser"
+  },
+  {
+    "sample_idx": "GENERAL-9183677100039728650",
+    "gold": "Search for good Thai restaurants",
+    "pred": "Search for good Thai restaurants near Mountain View, CA 94043."
+  },
+  {
+    "sample_idx": "GENERAL-16243122596498646643",
+    "gold": "Toggle notifications for the Google Photos app",
+    "pred": "toggle off 'All Photos notifications' in the Google Photos app"
+  },
+  {
+    "sample_idx": "GENERAL-4689086049738521714",
+    "gold": "How much does a 3 bedroom apartment rent for in Houston?",
+    "pred": "Search for 3 bedroom apartments for rent in Houston, Texas."
+  },
+  {
+    "sample_idx": "GENERAL-9696614220163329601",
+    "gold": "What's the weather like in Mumbai?",
+    "pred": "Find information about the weather in Mumbai."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-10849002165525287548",
+    "gold": "turn off picture-in-picture",
+    "pred": "toggle picture-in-picture settings for specific apps"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-16161924256605686533",
+    "gold": "Find the most recent email from 'tau.peterbrennan.1654798856749@gmail.com'",
+    "pred": "Search for emails from tau.peterbrennan.1654798856749@gmail.com."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9065030376250973847",
+    "gold": "uninstall \"Mercado Libre\"",
+    "pred": "install the Mercado Libre app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4535061593066467604",
+    "gold": "Open the web browser",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7849525127538298269",
+    "gold": "change the clock display to analog",
+    "pred": "change the clock style to Analog"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6469376536887552990",
+    "gold": "turn notification dots off",
+    "pred": "enable notification dots"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7864760567652774336",
+    "gold": "Go to location settings",
+    "pred": "view and access location settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-14779059772558408394",
+    "gold": "open app \"Nova Launcher\" (install if not already installed) and enter user name: \"haggard@gmail.com\" and password: \"sadder\"",
+    "pred": "open the Nova Launcher app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-12981311628033822025",
+    "gold": "open wifi settings",
+    "pred": "turn on Wi-Fi"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6461930545539757911",
+    "gold": "Go to Reddit.com",
+    "pred": "Search for 'Reddit.com' in the search bar and proceed to the Reddit website."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9736658826261941065",
+    "gold": "Open network settings",
+    "pred": "view network settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9425133801427829912",
+    "gold": "Set the phone to \"Do not disturb\".",
+    "pred": "Turn on Do Not Disturb"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5224063476342152218",
+    "gold": "Show me the alarms in the clock app",
+    "pred": "Set an alarm for 09:31."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-1015348860251146607",
+    "gold": "delete the emails in spam in the gmail app",
+    "pred": "view the spam folder in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-952070709423216035",
+    "gold": "open app \"HBO Max: Stream TV & Movies\" (install if not already installed) and enter user name: \"faring@outlook.com\" and password: \"appropriately\"",
+    "pred": "open the app 'HBO Max: Stream TV & Movies'"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-8798555966616994150",
+    "gold": "Go to ESPN.com",
+    "pred": "Accept the privacy policy on www.espn.nl."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-11396121899805242672",
+    "gold": "check out phone information",
+    "pred": "view device information"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-2822488529438317743",
+    "gold": "choose inbox layout in the gmail app",
+    "pred": "change the inbox type to 'Priority Inbox' in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-8850673728231398776",
+    "gold": "Go to calendar. Show me events next week",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-2842687003503532173",
+    "gold": "set the timer",
+    "pred": "Set an alarm for 12:21 AM."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-10086173093800763419",
+    "gold": "turn pop-ups off in chrome",
+    "pred": "view and interact with site settings in the Chrome app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7288631054604679099",
+    "gold": "Go to network settings",
+    "pred": "check mobile data settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7289286413092065284",
+    "gold": "Turn on the flashlight",
+    "pred": "adjust display settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-8784193561191080493",
+    "gold": "Search for seafood restaurants on Google Maps",
+    "pred": "Search for seafood restaurants."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-18411689186937465438",
+    "gold": "turn off priority inbox in the gmail app",
+    "pred": "adjust inbox type in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-3326326343793840231",
+    "gold": "Search for pizza restaurants on Maps",
+    "pred": "Search for pizza restaurants."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-985503466327824105",
+    "gold": "Do I have any events today?",
+    "pred": "Open the calendar app and view the calendar for August 16."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-17342810138914971717",
+    "gold": "delete browsing data in the chrome app",
+    "pred": "Clear browsing data in Google Chrome."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5783256858590773324",
+    "gold": "What's the weather today?",
+    "pred": "Check the weather forecast for today."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-16473683532326420499",
+    "gold": "Go to internet settings",
+    "pred": "view mobile data usage statistics and access network settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6929086051619699581",
+    "gold": "turn on javascript in the chrome app",
+    "pred": "set JavaScript to 'Allowed'"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7641183342730148427",
+    "gold": "Go to Android settings",
+    "pred": "open the settings app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-875088084081748757",
+    "gold": "Go to Maps",
+    "pred": "turn on location history"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-819854873112974892",
+    "gold": "install app \"Pandora - Music & Podcasts\"",
+    "pred": "open the app 'Pandora - Music & Podcasts'"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-13390364321626371819",
+    "gold": "snooze an email in the gmail app",
+    "pred": "view the 'Nothing in Snoozed' section in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9022581208834019343",
+    "gold": "open app \"Booking.com: Hotels and more\" (install if not already installed) and go to login screen",
+    "pred": "open the Booking.com app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9759557751975545490",
+    "gold": "find photos in the google photos app",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5735852264379562188",
+    "gold": "Turn off the flashlight",
+    "pred": "adjust display settings, including brightness, lock screen, screen timeout, appearance, and font size"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6011928736074602844",
+    "gold": "see creations saved in the google photos",
+    "pred": "search for 'Creations' in the Photos app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-17389441031472803925",
+    "gold": "toggle improve location accuracy",
+    "pred": "turn off the 'Google Location Accuracy' option"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4881351081336959096",
+    "gold": "show emergency info",
+    "pred": "view device details"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-340564616296555611",
+    "gold": "Open notification settings",
+    "pred": "view recently opened apps"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-10205111997834109219",
+    "gold": "turn on translation in the chrome app",
+    "pred": "enable the 'Offer to translate pages in other languages' feature"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4774359198349418467",
+    "gold": "empty trash in the gmail app",
+    "pred": "view the trash folder in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-8439104780814646576",
+    "gold": "Do I have any events this weekend?",
+    "pred": "View the calendar for April and select the date April 23."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5967932455245057774",
+    "gold": "turn on notifications settings in the gmail app",
+    "pred": "toggle the 'Show notifications' switch to on"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4575582145398309123",
+    "gold": "open app \"Firefox Browser\"",
+    "pred": "search for 'Firefox browser' in the app store and consider installing the Firefox Fast & Private Browser app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5930240523083682677",
+    "gold": "Open accessibility settings",
+    "pred": "view the 'Accessibility' settings"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6594429447477234399",
+    "gold": "Delete all emails from tau.franklinbren.1654798856749@gmail.com",
+    "pred": "search for 'tau.franklinbren.1654798856749@gmail.com' in the mail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9547392155176059971",
+    "gold": "Show me recent news",
+    "pred": "Search for recent news."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5049316764732326983",
+    "gold": "turn on priority inbox in the gmail app",
+    "pred": "adjust settings in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9869625163639934199",
+    "gold": "install app \"Pinterest\"",
+    "pred": "open the app 'Pinterest Lite'"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5584184678335848394",
+    "gold": "toggle show notifications on the lock screen",
+    "pred": "change the lock screen notification settings to show only alerting notifications"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-426015787823532587",
+    "gold": "change keyboard looks",
+    "pred": "adjust theme settings in the 'Languages & input' section"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9582275896553451202",
+    "gold": "Open Google Chrome",
+    "pred": "Open the Reddit app and go to the Reddit homepage."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9299750004889793172",
+    "gold": "Search for Mexican restaurants on Maps",
+    "pred": "Search for Mexican restaurants."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-3932432307002833565",
+    "gold": "toggle notification dots",
+    "pred": "toggle off notification dots"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-13107877588899448203",
+    "gold": "turn off improve location accuracy",
+    "pred": "turn off Google Location Accuracy"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4699162247400217688",
+    "gold": "Open maps",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9889348671269555383",
+    "gold": "Show me popular videos on Youtube",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-4566409119471934152",
+    "gold": "Open CNN.com",
+    "pred": "Search for 'cnn' and navigate to the CNN International website."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-15672334048416601838",
+    "gold": "open sync settings in chrome",
+    "pred": "Check the sync settings on the mobile device."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9354280079987960168",
+    "gold": "Open Reddit.com",
+    "pred": "Navigate to Reddit.com."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-2106653819789973224",
+    "gold": "Go to Wikipedia",
+    "pred": "Open the Wikipedia website."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-2493391181184768992",
+    "gold": "Open eBay",
+    "pred": "Search for 'Snapchat Plus' on eBay."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-13229395627432180294",
+    "gold": "change timer sound",
+    "pred": "adjust the alarm volume and select a timer sound"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-16912831769718946099",
+    "gold": "open device folders in google photos",
+    "pred": "view the 'Photos on device' section"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-3922330774297343758",
+    "gold": "visit the assistant section in the google photos",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5368848241146114510",
+    "gold": "Search for Italian restaurants on Maps",
+    "pred": "Search for Italian restaurants in the Google Maps app."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-12200915455197838432",
+    "gold": "turn notification dots on",
+    "pred": "toggle notification dots on"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-5548155037897719418",
+    "gold": "change notification settings in the gmail app",
+    "pred": "change notification settings to 'None' in the Gmail app"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-7394863205040213112",
+    "gold": "Open calendar and show me the first week of next month",
+    "pred": "View the calendar for August 2022 and select the date August 4th."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-6713126778751114381",
+    "gold": "uninstall \"Fetch Rewards\"",
+    "pred": "open the app 'Messenger'"
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-9446155161089156917",
+    "gold": "Open calendar and show me the second week of next month",
+    "pred": "Select the 7th of August on the calendar."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-3539321720496309900",
+    "gold": "What's on my calendar tomorrow?",
+    "pred": "View the calendar for June and select the '2' day."
+  },
+  {
+    "sample_idx": "GOOGLE_APPS-10766421026453478849",
+    "gold": "open app \"Upside-Cash back on gas & food\" (install if not already installed)",
+    "pred": "open the app 'Upside-Cash back on gas & food'"
+  },
+  {
+    "sample_idx": "INSTALL-8150510984792686220",
+    "gold": "open app \"Gmail\"",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "INSTALL-17514116754510762552",
+    "gold": "uninstall \"Yahoo Mail\"",
+    "pred": "search for 'Yahoo Mail' in the app store and view related search results."
+  },
+  {
+    "sample_idx": "INSTALL-4541177595586510922",
+    "gold": "uninstall \"Google Translate\"",
+    "pred": "install the app 'Google Translate'"
+  },
+  {
+    "sample_idx": "INSTALL-11265794288761574677",
+    "gold": "open app \"Paramount+ | Peak Streaming\" (install if not already installed)",
+    "pred": "search for 'Paramount+ Peak Streaming' in the app store and select the search suggestion 'paramount+ peak streaming'"
+  },
+  {
+    "sample_idx": "INSTALL-9638558030813106349",
+    "gold": "open app \"Spotify: Music and Podcasts\" (install if not already installed) and go to login screen",
+    "pred": "open the app 'Spotify: Music and Podcasts'"
+  },
+  {
+    "sample_idx": "INSTALL-257201956077998893",
+    "gold": "install app \"LiveIn - Share Your Moment\"",
+    "pred": "search for 'live - share your moment' in the app LiveIn - Share Your Moment"
+  },
+  {
+    "sample_idx": "INSTALL-2349912057224617600",
+    "gold": "delete location history",
+    "pred": "Delete Location History"
+  },
+  {
+    "sample_idx": "INSTALL-6064455606469719396",
+    "gold": "open app \"NewsBreak: Local News & Alerts\" (install if not already installed)",
+    "pred": "open the NewsBreak app"
+  },
+  {
+    "sample_idx": "INSTALL-12442852585405715588",
+    "gold": "install app \"Google Play Music\"",
+    "pred": "search for and select the 'YouTube Music' app in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-7469494698957820737",
+    "gold": "open app \"Grab\"",
+    "pred": "open the 'Grab - Airport Mobile Ordering' app"
+  },
+  {
+    "sample_idx": "INSTALL-11057173322597312407",
+    "gold": "open app \"Microsoft Excel\"",
+    "pred": "install the Microsoft Excel app"
+  },
+  {
+    "sample_idx": "INSTALL-14081684120805638342",
+    "gold": "install app \"Nova Launcher\"",
+    "pred": "install the Nova Launcher app"
+  },
+  {
+    "sample_idx": "INSTALL-15320863492598458003",
+    "gold": "open app \"Google Photos\"",
+    "pred": "open the Google Photos app"
+  },
+  {
+    "sample_idx": "INSTALL-4854443263772093992",
+    "gold": "open app \"Cash App\" (install if not already installed)",
+    "pred": "open the Cash App"
+  },
+  {
+    "sample_idx": "INSTALL-13493746947143001643",
+    "gold": "open app \"Reddit\" (install if not already installed) and go to login screen",
+    "pred": "search for and view the 'Reddit JARC' app in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-9468374771932300406",
+    "gold": "install app \"Facebook Messenger\"",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "INSTALL-16119316179291692184",
+    "gold": "open app \"Google Home\" (install if not already installed)",
+    "pred": "install the Google Home app"
+  },
+  {
+    "sample_idx": "INSTALL-9526698042163712313",
+    "gold": "open app \"Adobe Express: Graphic Design\" (install if not already installed) and go to login screen",
+    "pred": "search for and open the 'TextNow: Call + Text Unlimited' app in the Play Store"
+  },
+  {
+    "sample_idx": "INSTALL-544319578801727628",
+    "gold": "open app \"Spotify\" (install if not already installed), go to login, and select forgot password",
+    "pred": "open the Spotify app and go to the login screen"
+  },
+  {
+    "sample_idx": "INSTALL-5630546985865327462",
+    "gold": "open app \"Life360: Find Family & Friends\" (install if not already installed) and enter user name: \"gusts@gmail.com\" and password: \"assurers\"",
+    "pred": "open the app 'Life360: Find Family & Friends' (install if not already installed) and go to the login screen"
+  },
+  {
+    "sample_idx": "INSTALL-18137610303431299218",
+    "gold": "open app \"PlayWell\"",
+    "pred": "open the app 'PlayWell - Play & Earn Rewards'"
+  },
+  {
+    "sample_idx": "INSTALL-12953443805108929757",
+    "gold": "open app \"Paramount+ | Peak Streaming\"",
+    "pred": "search for 'Paramount+ Peak Streaming' in the app store and view the app details page for 'Paramount+ | Peak Streaming'"
+  },
+  {
+    "sample_idx": "INSTALL-12455787169497336622",
+    "gold": "open app \"Mercado Libre\" (install if not already installed) and enter user name: \"tolerating@yahoo.com\" and password: \"Kepler\"",
+    "pred": "search for 'mercado libre' in the app store and app"
+  },
+  {
+    "sample_idx": "INSTALL-9947204498198593028",
+    "gold": "open app \"Adobe Acrobat Reader\"",
+    "pred": "open the app 'Adobe Acrobat Reader'"
+  },
+  {
+    "sample_idx": "INSTALL-9164133634697433293",
+    "gold": "open app \"Messenger Lite\" (install if not already installed), go to login, and select forgot password",
+    "pred": "open the app 'Messenger Lite' (install if not already installed) and go to login"
+  },
+  {
+    "sample_idx": "INSTALL-9189344988061956495",
+    "gold": "uninstall \"Spotify\"",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "INSTALL-9591135160320257123",
+    "gold": "open app \"DuckDuckGo Privacy Browser\" (install if not already installed)",
+    "pred": "open the DuckDuckGo Privacy Browser app"
+  },
+  {
+    "sample_idx": "INSTALL-9994995806068172446",
+    "gold": "install app \"Lyft - Rideshare, Bikes, Scooters & Transit\"",
+    "pred": "install the Lyft app"
+  },
+  {
+    "sample_idx": "INSTALL-3648785421067459822",
+    "gold": "open app \"Google Find My Device\"",
+    "pred": "open the 'Google Find My Device' app"
+  },
+  {
+    "sample_idx": "INSTALL-10386500612131598902",
+    "gold": "open app \"Messages\" (install if not already installed), go to login, and select forgot password",
+    "pred": "search for and select the 'Messages' app in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-9426416148071397400",
+    "gold": "install app \"Expedia: Hotels, Flights & Car\"",
+    "pred": "open the app 'Expedia: Hotels, Flights & Car'"
+  },
+  {
+    "sample_idx": "INSTALL-10764744034939721359",
+    "gold": "open app \"Skype\"",
+    "pred": "search for apps and games"
+  },
+  {
+    "sample_idx": "INSTALL-354297960143424210",
+    "gold": "uninstall \"Google News\"",
+    "pred": "search for and install the Google News app"
+  },
+  {
+    "sample_idx": "INSTALL-17868608927930853982",
+    "gold": "open app \"Contacts\" (install if not already installed)",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "INSTALL-901599013799397212",
+    "gold": "open app \"eBay: The shopping marketplace\" (install if not already installed)",
+    "pred": "Install the eBay app and complete the account setup by adding a payment option."
+  },
+  {
+    "sample_idx": "INSTALL-923971713258769600",
+    "gold": "open app \"Paramount+ | Peak Streaming\" (install if not already installed) and go to login screen",
+    "pred": "install the 'Paramount+ | Peak Streaming' app"
+  },
+  {
+    "sample_idx": "INSTALL-880352066746424804",
+    "gold": "open app \"Messages\" (install if not already installed)",
+    "pred": "open the Google Messages app"
+  },
+  {
+    "sample_idx": "INSTALL-15324008147922148296",
+    "gold": "open app \"AliExpress\"",
+    "pred": "search for 'aliexpress' in the app"
+  },
+  {
+    "sample_idx": "INSTALL-17541361898717189401",
+    "gold": "uninstall \"Pluto TV - Live TV and Movies\"",
+    "pred": "search for and select the Pluto TV app"
+  },
+  {
+    "sample_idx": "INSTALL-4199994905948180554",
+    "gold": "install app \"Contacts\"",
+    "pred": "open the app 'Contacts'"
+  },
+  {
+    "sample_idx": "INSTALL-6500668177806369935",
+    "gold": "open app \"Microsoft Outlook\" (install if not already installed) and go to login screen",
+    "pred": "open the Microsoft Outlook app and go to the 'ADD ACCOUNT' screen"
+  },
+  {
+    "sample_idx": "INSTALL-9267374795875826811",
+    "gold": "uninstall \"Google Pay: Save, Pay, Manage\"",
+    "pred": "install the Google Pay app"
+  },
+  {
+    "sample_idx": "INSTALL-8889826283228703025",
+    "gold": "uninstall \"Microsoft Excel\"",
+    "pred": "search for 'Google Find My Device' in the app"
+  },
+  {
+    "sample_idx": "INSTALL-8781729660387063293",
+    "gold": "open app \"Upside-Cash back on gas & food\" (install if not already installed) and go to login screen",
+    "pred": "open the 'Upside-Cash back on gas & food' app"
+  },
+  {
+    "sample_idx": "INSTALL-11678661461519720066",
+    "gold": "open app \"YouTube Kids\"",
+    "pred": "search for 'YouTube Kids for Android TV' in the YouTube Kids app"
+  },
+  {
+    "sample_idx": "INSTALL-3488747369680236135",
+    "gold": "open app \"Duolingo: language lessons\" (install if not already installed), go to login, and select forgot password",
+    "pred": "open the app 'Duolingo: language lessons'"
+  },
+  {
+    "sample_idx": "INSTALL-266086908697038534",
+    "gold": "uninstall \"Messages\"",
+    "pred": "search for 'messages' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-6475505960826321074",
+    "gold": "open app \"Adobe Acrobat Reader: Edit PDF\" (install if not already installed)",
+    "pred": "The user interacted with the screen by tapping on the red bounding box."
+  },
+  {
+    "sample_idx": "INSTALL-10763395581316281093",
+    "gold": "open app \"Gmail\" (install if not already installed) and go to login screen",
+    "pred": "User is setting up an email account."
+  },
+  {
+    "sample_idx": "INSTALL-6878804769074032534",
+    "gold": "open app \"Lyft - Rideshare, Bikes, Scooters & Transit\"",
+    "pred": "open the 'Lyft' app and enter a phone number"
+  },
+  {
+    "sample_idx": "INSTALL-647802812509630548",
+    "gold": "install app \"Google Sheets\"",
+    "pred": "install the 'Google Sheets' app"
+  },
+  {
+    "sample_idx": "INSTALL-596003724761190023",
+    "gold": "open app \"DuckDuckGo Privacy Browser\" (install if not already installed), go to login, and select forgot password",
+    "pred": "open the app 'DuckDuckGo Privacy...'"
+  },
+  {
+    "sample_idx": "INSTALL-8996496208928031323",
+    "gold": "uninstall \"DoorDash - Food Delivery\"",
+    "pred": "install the DoorDash - Food Delivery app"
+  },
+  {
+    "sample_idx": "INSTALL-5200160975549087230",
+    "gold": "uninstall \"Microsoft Authenticator\"",
+    "pred": "search for 'Microsoft Authenticator' in the app store and click on the first search suggestion 'microsoft authenticator'"
+  },
+  {
+    "sample_idx": "INSTALL-234647380905722490",
+    "gold": "open app \"VLC for Android\" (install if not already installed)",
+    "pred": "open the VLC app"
+  },
+  {
+    "sample_idx": "INSTALL-15410698233279368038",
+    "gold": "open app \"Indeed Job Search\"",
+    "pred": "search for 'indeed job search' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-2538004945340413928",
+    "gold": "open app \"Chime – Mobile Banking\"",
+    "pred": "open the 'Chime - Mobile Banking' app"
+  },
+  {
+    "sample_idx": "INSTALL-5915661523358511826",
+    "gold": "install app \"NewsBreak: Local News & Alerts\"",
+    "pred": "open the app 'NewsBreak: Local News & Alert'"
+  },
+  {
+    "sample_idx": "INSTALL-5415219407236984919",
+    "gold": "open app \"Google Duo\"",
+    "pred": "open the Google Duo app"
+  },
+  {
+    "sample_idx": "INSTALL-279497090625395588",
+    "gold": "open app \"TextNow: Call + Text Unlimited\"",
+    "pred": "install the 'TextNow: Call + Text Unlimited' app"
+  },
+  {
+    "sample_idx": "INSTALL-10171312509430177331",
+    "gold": "change the clock display to show seconds",
+    "pred": "open the clock app and go to settings"
+  },
+  {
+    "sample_idx": "INSTALL-4204661978609011540",
+    "gold": "uninstall \"Truecaller\"",
+    "pred": "search for 'truecaller' in the app store and view related apps."
+  },
+  {
+    "sample_idx": "INSTALL-9912909410067572476",
+    "gold": "open app \"Google Docs\" (install if not already installed)",
+    "pred": "open the Google Docs app"
+  },
+  {
+    "sample_idx": "INSTALL-4308961071684332924",
+    "gold": "uninstall \"Venmo\"",
+    "pred": "search for 'Venmo' in the app and select the first search result 'venmo'"
+  },
+  {
+    "sample_idx": "INSTALL-6406431600059782615",
+    "gold": "open app \"PUBG MOBILE\" (install if not already installed)",
+    "pred": "search for 'PUBG MOBILE' in the Play Store and app"
+  },
+  {
+    "sample_idx": "INSTALL-9361834057466357717",
+    "gold": "open app \"Gboard\"",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "INSTALL-1898546659182535261",
+    "gold": "open app \"LinkedIn\" (install if not already installed) and go to login screen",
+    "pred": "open the LinkedIn app"
+  },
+  {
+    "sample_idx": "INSTALL-7676884642645883099",
+    "gold": "uninstall \"File Manager\"",
+    "pred": "install the File Manager app"
+  },
+  {
+    "sample_idx": "INSTALL-13606261550512076948",
+    "gold": "open app \"Facebook\" (install if not already installed) and enter user name: \"resultants@gmail.com\" and password: \"earned\"",
+    "pred": "Open the Facebook app (install if not already installed), enter 'resultants@gmail.com' into the email field, and click the 'Log In' button."
+  },
+  {
+    "sample_idx": "INSTALL-12416408353507042602",
+    "gold": "open app \"Pluto TV - Live TV and Movies\" (install if not already installed) and go to login screen",
+    "pred": "install the LinkedIn Learning app"
+  },
+  {
+    "sample_idx": "INSTALL-5916541874131281062",
+    "gold": "install app \"Clock\"",
+    "pred": "open the Clock app"
+  },
+  {
+    "sample_idx": "INSTALL-2650997938884685570",
+    "gold": "open app \"Spotify\"",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "INSTALL-6922595809167670042",
+    "gold": "install app \"Google Duo\"",
+    "pred": "open the app 'Google Duo'"
+  },
+  {
+    "sample_idx": "INSTALL-12645017496917470004",
+    "gold": "open app \"Calculator\"",
+    "pred": "install the 'Calculator' app by Google LLC"
+  },
+  {
+    "sample_idx": "INSTALL-5982867695510013704",
+    "gold": "uninstall \"Reddit\"",
+    "pred": "install the Microsoft Authenticator app"
+  },
+  {
+    "sample_idx": "INSTALL-13003405398637427825",
+    "gold": "open app \"Microsoft Authenticator\"",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "INSTALL-6170404419625456487",
+    "gold": "open app \"Yahoo Mail\" (install if not already installed) and go to login screen",
+    "pred": "open the Yahoo Mail app"
+  },
+  {
+    "sample_idx": "INSTALL-7643629721277352726",
+    "gold": "open app \"Adobe Acrobat Reader: Edit PDF\" (install if not already installed) and enter user name: \"arthritis@inbox.com\" and password: \"scythes\"",
+    "pred": "open the app 'Adobe Acrobat Reader: Edit PDF' (install if not already installed) and go to the login screen"
+  },
+  {
+    "sample_idx": "INSTALL-10512784553253163187",
+    "gold": "open app \"Messages\" (install if not already installed) and go to login screen",
+    "pred": "Open the Google Chrome app"
+  },
+  {
+    "sample_idx": "INSTALL-8907431688613084573",
+    "gold": "open app \"Move to iOS\" (install if not already installed) and go to login screen",
+    "pred": "open the 'Move to iOS' app (install if not already installed) and proceed to the login screen."
+  },
+  {
+    "sample_idx": "INSTALL-6161241627562727366",
+    "gold": "open app \"Gmail\" (install if not already installed)",
+    "pred": "Compose an email"
+  },
+  {
+    "sample_idx": "INSTALL-15618789097845313407",
+    "gold": "open app \"Indeed Job Search\" (install if not already installed) and go to login screen",
+    "pred": "search for 'Indeed Job Search' in the app store and app"
+  },
+  {
+    "sample_idx": "INSTALL-682954891285646245",
+    "gold": "open app \"Life360: Find Family & Friends\" (install if not already installed)",
+    "pred": "open the Life360 app"
+  },
+  {
+    "sample_idx": "INSTALL-12545658563441621937",
+    "gold": "install app \"Booking.com: Hotels and more\"",
+    "pred": "search for 'Booking.com: Hotels and more' in the app store and view its app details"
+  },
+  {
+    "sample_idx": "INSTALL-18445993735074905542",
+    "gold": "open app \"LinkedIn\" (install if not already installed)",
+    "pred": "share the VLC for Android app link"
+  },
+  {
+    "sample_idx": "INSTALL-520175044037813493",
+    "gold": "uninstall \"Google Find My Device\"",
+    "pred": "open the app 'Google Find My Device'"
+  },
+  {
+    "sample_idx": "INSTALL-6279626420543012706",
+    "gold": "change the clock style",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "INSTALL-689623307793919007",
+    "gold": "uninstall \"Lyft - Rideshare, Bikes, Scooters & Transit\"",
+    "pred": "install the Lyft app"
+  },
+  {
+    "sample_idx": "INSTALL-1739269482195640730",
+    "gold": "install app \"Google Photos\"",
+    "pred": "open the Google Photos app"
+  },
+  {
+    "sample_idx": "INSTALL-9283066153138091155",
+    "gold": "install app \"Venmo\"",
+    "pred": "open the app 'Truecaller'"
+  },
+  {
+    "sample_idx": "INSTALL-333583703020317840",
+    "gold": "uninstall \"LinkedIn\"",
+    "pred": "consider installing the LinkedIn app"
+  },
+  {
+    "sample_idx": "INSTALL-735829263224797964",
+    "gold": "uninstall \"Duolingo: language lessons\"",
+    "pred": "install the app 'Duolingo: language lessons'"
+  },
+  {
+    "sample_idx": "INSTALL-252045362731400042",
+    "gold": "open app \"Viber Messenger\" (install if not already installed), go to login, and select forgot password",
+    "pred": "search for 'Viber Messenger' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-428406164580319418",
+    "gold": "open app \"Lyft - Rideshare, Bikes, Scooters & Transit\" (install if not already installed), go to login, and select forgot password",
+    "pred": "open the Lyft app (install if not already installed) and proceed to the sign-in screen"
+  },
+  {
+    "sample_idx": "INSTALL-11613898207161401207",
+    "gold": "open app \"Venmo\" (install if not already installed)",
+    "pred": "open the Venmo app"
+  },
+  {
+    "sample_idx": "INSTALL-2478729436282195823",
+    "gold": "open app \"Venmo\" (install if not already installed) and go to login screen",
+    "pred": "search for 'Venmo' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-13163689113273447240",
+    "gold": "open app \"Microsoft Outlook\" (install if not already installed), go to login, and select forgot password",
+    "pred": "search for 'microsoft' in the app store and view results for 'microsoft authenticator', 'microsoft teams', 'microsoft word', and 'microsoft outlook'"
+  },
+  {
+    "sample_idx": "INSTALL-78105722648565738",
+    "gold": "uninstall \"Skype\"",
+    "pred": "open the 'Skype' app"
+  },
+  {
+    "sample_idx": "INSTALL-8080495682184277943",
+    "gold": "uninstall \"Facebook Lite\"",
+    "pred": "consider installing the 'facebook lite' app"
+  },
+  {
+    "sample_idx": "INSTALL-5390324561237707601",
+    "gold": "install app \"eBay: The shopping marketplace\"",
+    "pred": "open the eBay app"
+  },
+  {
+    "sample_idx": "INSTALL-8946913345852411217",
+    "gold": "open app \"Spotify\" (install if not already installed) and go to login screen",
+    "pred": "open the Spotify app"
+  },
+  {
+    "sample_idx": "INSTALL-9599019463025364254",
+    "gold": "open app \"eBay: The shopping marketplace\" (install if not already installed) and go to login screen",
+    "pred": "search for 'microsoft excel' on eBay"
+  },
+  {
+    "sample_idx": "INSTALL-4366048924777415058",
+    "gold": "open app \"Google News\" (install if not already installed)",
+    "pred": "install the Google News app"
+  },
+  {
+    "sample_idx": "INSTALL-5431206659187656494",
+    "gold": "open app \"PUBG MOBILE\" (install if not already installed) and go to login screen",
+    "pred": "open the app 'PUBG Mobile: weapons name quiz'"
+  },
+  {
+    "sample_idx": "INSTALL-9087041576287226522",
+    "gold": "install app \"Move to iOS\"",
+    "pred": "install the 'Move to iOS' app"
+  },
+  {
+    "sample_idx": "INSTALL-9056270309656927972",
+    "gold": "install app \"Messages\"",
+    "pred": "The goal cannot be inferred from the summaries provided."
+  },
+  {
+    "sample_idx": "INSTALL-9402816294914112590",
+    "gold": "open app \"NewsBreak: Local News & Alerts\" (install if not already installed) and go to login screen",
+    "pred": "open the NewsBreak app"
+  },
+  {
+    "sample_idx": "INSTALL-6658243005229241089",
+    "gold": "uninstall \"Airtel Thanks\"",
+    "pred": "install the 'Airtel Thanks' app"
+  },
+  {
+    "sample_idx": "INSTALL-588884335184124350",
+    "gold": "open app \"VLC for Android\"",
+    "pred": "install the VLC app"
+  },
+  {
+    "sample_idx": "INSTALL-7486886155857699366",
+    "gold": "install app \"Mercado Libre\"",
+    "pred": "install the Mercado Libre app"
+  },
+  {
+    "sample_idx": "INSTALL-7678669072827826473",
+    "gold": "open app \"DoorDash - Food Delivery\" (install if not already installed) and enter user name: \"Richard@outlook.com\" and password: \"informally\"",
+    "pred": "open the DoorDash app"
+  },
+  {
+    "sample_idx": "INSTALL-13405998915668651406",
+    "gold": "open app \"PlayWell\" (install if not already installed) and enter user name: \"metric@gmail.com\" and password: \"bumblebee\"",
+    "pred": "open the app 'PlayWell - Play & Earn Rewards'"
+  },
+  {
+    "sample_idx": "INSTALL-8405213186184101180",
+    "gold": "install app \"Life360: Find Family & Friends\"",
+    "pred": "search for 'Life360: Find Family & Friends' in the app store or app."
+  },
+  {
+    "sample_idx": "INSTALL-93760255374664400",
+    "gold": "open app \"Firefox Browser\" (install if not already installed) and go to login screen",
+    "pred": "install the Firefox Fast & Private Browser app"
+  },
+  {
+    "sample_idx": "INSTALL-12817944957841634542",
+    "gold": "open app \"Pinterest\" (install if not already installed), go to login, and select forgot password",
+    "pred": "search for 'Pinterest' in the app store and app"
+  },
+  {
+    "sample_idx": "INSTALL-12214430558057519819",
+    "gold": "turn off location",
+    "pred": "turn off location services"
+  },
+  {
+    "sample_idx": "INSTALL-18437704154736526159",
+    "gold": "uninstall \"Walmart Shopping & Grocery\"",
+    "pred": "search for 'PlayWell' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-2208560720309775627",
+    "gold": "uninstall \"Calculator\"",
+    "pred": "search for and select the 'Calculator' app from the app store"
+  },
+  {
+    "sample_idx": "INSTALL-15415269497590450950",
+    "gold": "install app \"Roku - Official Remote Control\"",
+    "pred": "open the app 'Roku' (install if not already installed)"
+  },
+  {
+    "sample_idx": "INSTALL-8993895027508907631",
+    "gold": "open app \"Microsoft Excel\" (install if not already installed)",
+    "pred": "open the Microsoft Excel app"
+  },
+  {
+    "sample_idx": "INSTALL-11288269998041996603",
+    "gold": "open app \"Flipkart Online Shopping App\" (install if not already installed), go to login, and select forgot password",
+    "pred": "install the 'Flipkart Online Shopping App'"
+  },
+  {
+    "sample_idx": "INSTALL-10074829501798795754",
+    "gold": "open app \"ColorNote Notepad Notes\"",
+    "pred": "search for 'ColorNote Notepad Notes' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-12406756335297127386",
+    "gold": "open app \"Nova Launcher\" (install if not already installed) and go to login screen",
+    "pred": "search for 'Flipkart Online Shopping App' in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-17872855346437366019",
+    "gold": "open app \"Google Play Games\"",
+    "pred": "install the app 'Google Play Games'"
+  },
+  {
+    "sample_idx": "INSTALL-5668343297649934129",
+    "gold": "install app \"DoorDash - Dasher\"",
+    "pred": "open the DoorDash - Food Delivery app"
+  },
+  {
+    "sample_idx": "INSTALL-15468356502511852116",
+    "gold": "open app \"Roku - Official Remote Control\" (install if not already installed)",
+    "pred": "install the 'Roku - Official Remote Control' app"
+  },
+  {
+    "sample_idx": "INSTALL-4601538729180342670",
+    "gold": "open app \"Google Drive\"",
+    "pred": "open the Google Drive app"
+  },
+  {
+    "sample_idx": "INSTALL-11208584730320792214",
+    "gold": "open app \"Reddit\"",
+    "pred": "install the HBO Max app"
+  },
+  {
+    "sample_idx": "INSTALL-7758814263107906333",
+    "gold": "open app \"Cash App\" (install if not already installed) and enter user name: \"submodules@gmail.com\" and password: \"heavenly\"",
+    "pred": "search for 'Cash App' in the app store and select the 'Cash App' search suggestion"
+  },
+  {
+    "sample_idx": "INSTALL-9001404388767657129",
+    "gold": "open app \"Viber Messenger\" (install if not already installed) and go to login screen",
+    "pred": "open the Viber app"
+  },
+  {
+    "sample_idx": "INSTALL-11039870109555348192",
+    "gold": "open app \"Fetch Rewards\"",
+    "pred": "search for and select the 'Fetch Rewards' app in the app store"
+  },
+  {
+    "sample_idx": "INSTALL-6897979219573105355",
+    "gold": "install app \"HBO Max: Stream TV & Movies\"",
+    "pred": "install the HBO Max app"
+  },
+  {
+    "sample_idx": "INSTALL-6281098942811036617",
+    "gold": "install app \"Indeed Job Search\"",
+    "pred": "open the app 'Indeed Job Search'"
+  },
+  {
+    "sample_idx": "INSTALL-16295844229477070643",
+    "gold": "uninstall \"Google Maps\"",
+    "pred": "install the app 'Google Maps Go' if not already installed and needs an update"
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11800967173075177244",
+    "gold": "Add lenovo thinkpad to the cart on target",
+    "pred": "Add Lenovo ThinkPad T570 Laptop to the cart on Target, then go to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-13819694725348842109",
+    "gold": "Empty the shopping cart on ebay.com. Add \"macbook pro\" to the cart on ebay.com, then select checkout.",
+    "pred": "Remove the Logitech G910 keyboard from the shopping cart on eBay, search for 'macbook pro' on eBay, select a sponsored listing for an Apple MacBook Pro 15\" 1TB SSD 16GB i7, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14362462825671054097",
+    "gold": "Search for the best rated wireless headphones on Amazon.",
+    "pred": "Search for 'best rated wireless headphones' on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17652331229444122008",
+    "gold": "Show the shopping cart on amazon.com. Add apple airpods to the cart on amazon.com, then select checkout.",
+    "pred": "Add Apple AirPods Wireless Bluetooth In-Ear Headset with Charging Case to the shopping cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9669019245083427090",
+    "gold": "Look up the best gaming headphones on Best Buy",
+    "pred": "Search for 'gaming headphones' on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-97155151805722576",
+    "gold": "Search for macbook pro 13 inch on bestbuy, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Add MacBook Pro 13 inch to the cart on Best Buy and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8790342581597647165",
+    "gold": "Clear all items from cart on newegg.com. Search for bose soundlink on newegg.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Remove the Bose QuietComfort QC 35 from the cart on Newegg, search for 'bose soundlink' on Newegg, select the first product in the search results, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-15830493172015744126",
+    "gold": "Add \"logitech g933\" to the cart on amazon, then select checkout.",
+    "pred": "Add Logitech G933 Artemis Spectrum to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-12592416072546949304",
+    "gold": "Empty the shopping cart on newegg.com. Add logitech g pro to the cart on newegg.com, then select checkout.",
+    "pred": "Remove an item from the cart on Newegg, search for 'logitech g pro' on Newegg, select a Logitech Pro Wireless Gaming Mouse, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2996204938721388728",
+    "gold": "Empty the shopping cart on ebay.com. Search for duracell triple a on ebay.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Remove items from the shopping cart on eBay, search for 'duracell triple a' on eBay, select a 28-count pack of Duracell Coppertop AAA batteries, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-23620196327565168",
+    "gold": "Clear the shopping cart on ebay. Search for \"usb-a\" on ebay, select the first entry, and add it to the cart.",
+    "pred": "Search for 'usb-a' on eBay, view the product details for a USB Host Adapter Cable, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-593829932582364511",
+    "gold": "View the shopping cart on bestbuy.com. Add logitech g pro to the cart on bestbuy.com, then select checkout.",
+    "pred": "Add Logitech G PRO X Wireless DTS Headphone:X 2.0 Over-the-Ear Gaming Headset to the cart on Best Buy and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-561881491639862246",
+    "gold": "Search for razer blackwidow on bestbuy.com, select the first entry, and add it to the cart.",
+    "pred": "Search for 'razer blackwidow' on Best Buy, view the product details for Razer BlackWidow V3 Full Size Wired Mechanical Green Clicky Tactile Switch Gaming Keyboard with Chroma RGB Backlighting, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9961147649963780813",
+    "gold": "Clear the cart on walmart.com.",
+    "pred": "Remove a mouse from the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10766021089372175090",
+    "gold": "Add \"bose soundlink\" to the cart on costco.com",
+    "pred": "Add Bose Smart Soundbar 700 to the cart on Costco."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5427530554462879619",
+    "gold": "Clear all items from cart on target.com. Search for \"acer predator\" on target.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Add the Acer Predator XB3 - 27\" Monitor to the cart on Target's website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10507496166250233032",
+    "gold": "Clear the shopping cart on ebay. Search for alienware area 51 on ebay, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Add Alienware Area 51 X58 Wartime Edition PC to the shopping cart on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3786972650337133188",
+    "gold": "Show the shopping cart on walmart.com. Search for \"razer thresher\" on walmart.com, select the first entry, and add it to the cart.",
+    "pred": "Add 'razer thresher' to the cart on Walmart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10320207674226984446",
+    "gold": "Check the best rated table lamp on Crate and Barrel",
+    "pred": "Search for 'table lamp' on the Crate&Barrel website, select 'Most Relevant' sorting option, and apply filters."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9517454353552679337",
+    "gold": "View the shopping cart on amazon.com.",
+    "pred": "Add products to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4673421656994636322",
+    "gold": "Clear the cart on target.com.",
+    "pred": "View the cart page on target.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-7213442752518958925",
+    "gold": "Empty the shopping cart on newegg. Add \"dell xps\" to the cart on newegg",
+    "pred": "Remove items from the cart on Newegg, search for 'dell xps' on Newegg, select the Dell XPS 8940 Desktop from the search results, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9092277660956306570",
+    "gold": "View the shopping cart on bestbuy.",
+    "pred": "View the shopping cart on bestbuy.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6870962934587099734",
+    "gold": "Empty the shopping cart on costco. Search for asus rog on costco, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Add ASUS ROG Gaming Desktop to the cart on Costco, then select the 'Checkout' button."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-644289421722812627",
+    "gold": "Empty the shopping cart on amazon. Search for panasonic triple a on amazon, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Remove items from the shopping cart on Amazon, search for 'panasonic triple a' on Amazon, and add a product to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-18028821156150644498",
+    "gold": "Look up the best rated video games on bestbuy.com",
+    "pred": "Search for 'best rated games' on Best Buy's website and view the search results."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-193698001785153836",
+    "gold": "Show the shopping cart on newegg.",
+    "pred": "View the cart page and click on the 'CONTINUE SHOPPING' button."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5817985441571691018",
+    "gold": "Show the shopping cart on ebay.com. Search for \"usb-c to usb-a\" on ebay.com, select the first entry, and add it to the cart.",
+    "pred": "Add a USB-C to USB-A cable to the shopping cart on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6103848521248123387",
+    "gold": "Clear the cart on walmart. Add usb-b to the cart on walmart",
+    "pred": "Remove an item from the cart on Walmart, search for 'usb-b' on Walmart, select a sponsored product, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11821150203489618741",
+    "gold": "Search for \"razer blackwidow\" on ebay, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'razer blackwidow' on eBay, view the product details for Razer BlackWidow V3 Pro Wireless Mechanical Gaming Keyboard (Green Switches), and select the 'Buy It Now' option."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5761853340912376457",
+    "gold": "Clear the cart on amazon. Add \"razer blade\" to the cart on amazon, then select checkout.",
+    "pred": "Remove the Dell XPS 17 9720 Laptop from the shopping cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11796837407529726987",
+    "gold": "Clear the shopping cart on target. Add \"usb-c\" to the cart on target",
+    "pred": "Add 'usb-c' to the cart on Target."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-644003603026943253",
+    "gold": "Show the shopping cart on ebay. Search for amazon basics triple a on ebay, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for items on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14681010350348759595",
+    "gold": "Clear all items from cart on amazon. Search for \"dell xps\" on amazon, select the first entry, and add it to the cart.",
+    "pred": "Add 'dell xps' to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4145211344608823920",
+    "gold": "Search for \"acer nitro\" on target.com, select the first entry, and add it to the cart.",
+    "pred": "Add 'acer nitro' to the cart on Target."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-12642363500149661701",
+    "gold": "Empty the shopping cart on newegg. Search for usb-a on newegg, select the first entry, and add it to the cart.",
+    "pred": "Search for 'usb-a' on Newegg.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3415759859034183184",
+    "gold": "Search for handmade jewelry on Etsy.",
+    "pred": "Search for 'handmade jewelry' on Etsy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17814963555342763983",
+    "gold": "Add duracell triple a to the cart on target.com",
+    "pred": "Add Duracell Coppertop AA Batteries to the cart on Target's website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2107528982055356275",
+    "gold": "Show the shopping cart on walmart. Add \"logitech g pro\" to the cart on walmart",
+    "pred": "Add Logitech G Pro Wireless Mouse to the cart on Walmart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3739687963777993668",
+    "gold": "Clear all items from cart on bestbuy. Add bose soundlink mini to the cart on bestbuy, then select checkout.",
+    "pred": "Remove AirPods Pro from the cart and add the MacBook Pro 14\" Laptop to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-15445416013994287031",
+    "gold": "Add \"razer deathadder\" to the cart on bestbuy.com",
+    "pred": "Add 'razer deathadder' to the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5059289023568848609",
+    "gold": "Clear the cart on ebay. Search for \"macbook\" on ebay, select the first entry, and add it to the cart.",
+    "pred": "Remove an item from the shopping cart on eBay, search for 'macbook' on eBay, and view product details for an Apple MacBook Pro 13\" 1TB SSD 16GB."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6224665269611481578",
+    "gold": "Add bose soundsport free to the cart on ebay, then select checkout.",
+    "pred": "Search for 'bose soundsport free' on eBay, select the Bose SoundSport Free Wireless Headphones Charging Case, add it to the cart, and select the 'Blue' color option."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3638076087114297956",
+    "gold": "Search for razer kraken on bestbuy, select the first entry, and add it to the cart.",
+    "pred": "Add Razer Kraken Wired 7.1 Surround Sound Gaming Headset to the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6012701798536405490",
+    "gold": "Clear all items from cart on newegg.",
+    "pred": "View the cart page on Newegg and click on the 'CONTINUE SHOPPING' button."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11499383808492583883",
+    "gold": "Clear the cart on bestbuy.",
+    "pred": "Remove an item from the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-13513254309709401638",
+    "gold": "Search for the best rated Bluetooth earbuds on Ali express",
+    "pred": "Search for 'bluetooth earbuds' on AliExpress."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8615366289541382225",
+    "gold": "Clear all items from cart on ebay.com. Search for \"lenovo thinkpad\" on ebay.com, select the first entry, and add it to the cart.",
+    "pred": "Remove the Logitech G502 mouse from the shopping cart on eBay, search for 'lenovo thinkpad' on eBay, select the Lenovo ThinkPad X1 Carbon 6th Gen i5 8th gen 256GB SSD Webcam 8GB, and attempt to add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2491198335508232527",
+    "gold": "Search for the new nike air max shoes on Nike.",
+    "pred": "Search for 'new Nike Air Max shoes' on Nike."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8578649594924308002",
+    "gold": "Add razer nari to the cart on amazon.com",
+    "pred": "Add Razer Nari Ultimate Wireless 7.1 Surround Sound Gaming Headset to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-15719228649434567837",
+    "gold": "search for outdoor chairs on article.com",
+    "pred": "Search for outdoor chairs and view products."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4421088579902543240",
+    "gold": "Clear all items from cart on ebay.com. Add bose soundlink to the cart on ebay.com",
+    "pred": "Remove an item from the cart on eBay, search for 'bose soundlin' on eBay, and view the product details for the Bose SoundLink Color Portable Bluetooth Wireless Speaker II."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10104687558657827860",
+    "gold": "Clear all items from cart on newegg.com. Add \"acer predator\" to the cart on newegg.com, then select checkout.",
+    "pred": "Search for 'acer predator' on Newegg, select the Acer Predator Triton 300 PT315-53-75XX 15.6\" 144Hz Gaming Laptop, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8859092545076730800",
+    "gold": "View the shopping cart on amazon. Add bose soundlink mini to the cart on amazon",
+    "pred": "Add 'bose soundlink mini' to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8208572071774959988",
+    "gold": "View the shopping cart on costco.",
+    "pred": "The inferred goal cannot be rewritten as it is not supported by the facts in the summaries."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5764157367743652351",
+    "gold": "Empty the shopping cart on costco. Add lg ultragear to the cart on costco, then select checkout.",
+    "pred": "Search for 'lg ultragear' on Costco's website, select the first product, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16421082226180912625",
+    "gold": "Show the shopping cart on target.",
+    "pred": "View the cart page on Target's website or mobile app."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17777050384677106997",
+    "gold": "Add \"apple airpods\" to the cart on target",
+    "pred": "Add Apple AirPods True Wireless Bluetooth Headphones to the cart on target.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5870276419127226819",
+    "gold": "Look up \"custom art\" on Etsy",
+    "pred": "Search for 'custom art' on Etsy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16478777505303981138",
+    "gold": "View the shopping cart on newegg. Add \"usb-b\" to the cart on newegg, then select checkout.",
+    "pred": "Search for 'usb-b' on Newegg, select a USB-B cable, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16325736198811743747",
+    "gold": "Add energizer triple a to the cart on bestbuy.com, then select checkout.",
+    "pred": "Add Energizer MAX AAA Batteries (8 Pack) to the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-7143336936900802584",
+    "gold": "Add \"razer blade\" to the cart on costco",
+    "pred": "Search for 'razer blade' on Costco's website and view the product details for the Razer Blade 17.3\" Laptop."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-15273354053408164631",
+    "gold": "Show the shopping cart on amazon. Add \"asus rog\" to the cart on amazon",
+    "pred": "Add ASUS ROG Strix G15 Gaming Laptop to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5749030468163908004",
+    "gold": "Clear the shopping cart on amazon.com. Search for \"macbook pro\" on amazon.com, select the first entry, and add it to the cart.",
+    "pred": "Add MacBook Pro 15\" Retina Core i7 with 16GB RAM, 256GB SSD, and 'Space Gray' color to the shopping cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10013065061772250083",
+    "gold": "Empty the shopping cart on bestbuy.com. Search for \"macbook air\" on bestbuy.com, select the first entry, and add it to the cart.",
+    "pred": "Add MacBook Air 13.3\" to the cart on bestbuy.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2715654841840046053",
+    "gold": "Search for the new lego star wars 2021 on Target",
+    "pred": "Search for 'new lego star wars 2021' on Target's website and view the search results."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16804590470490485502",
+    "gold": "Empty the shopping cart on newegg.",
+    "pred": "Search for 'newegg' on Google and view product details for IPASON Gaming desktop."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9514041075399173084",
+    "gold": "Check out the new nike air max 2020.",
+    "pred": "Search for new Nike Air Max 2020 shoes."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5863790519588217815",
+    "gold": "Show the shopping cart on amazon.com. Add bose soundlink mini to the cart on amazon.com, then select checkout.",
+    "pred": "Add Bose Soundlink Mini II Limited Edition Bluetooth Speaker to the cart on Amazon and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2337849608088430534",
+    "gold": "View the shopping cart on walmart. Add acer predator to the cart on walmart",
+    "pred": "Add 'acer predator' to the cart on walmart.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8604730963352742356",
+    "gold": "View the shopping cart on target.com.",
+    "pred": "View the cart page on target.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6140046534643651908",
+    "gold": "Clear the shopping cart on bestbuy.com. Add \"logitech g502\" to the cart on bestbuy.com",
+    "pred": "Add Logitech G502 Lightspeed Wireless Optical Gaming Mouse to the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8260462398445716194",
+    "gold": "Add \"usb-c to usb-b\" to the cart on costco",
+    "pred": "User declined the protection plan coverage."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3845977908078036382",
+    "gold": "Empty the shopping cart on newegg.com.",
+    "pred": "View the shopping cart on Newegg and add a Bluetooth speaker to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8168772272013819349",
+    "gold": "Empty the shopping cart on costco.",
+    "pred": "View the cart page on the Costco website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16414754794586587164",
+    "gold": "View the shopping cart on target.com. Add bose soundlink to the cart on target.com",
+    "pred": "Add Bose SoundLink Flex Portable Bluetooth Speaker to the cart on Target, select shipping and protection plan options, and sign in to check out."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9787183529085962013",
+    "gold": "Search for \"acer predator\" on ebay.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'acer predator' on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8266489635168856346",
+    "gold": "Clear all items from cart on bestbuy.",
+    "pred": "Remove items from the shopping cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-657530008419873846",
+    "gold": "Search for the best rated headphones on Amazon",
+    "pred": "Search for 'best rated headphones' on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4244262189651045799",
+    "gold": "Show the shopping cart on ebay.com.",
+    "pred": "User is about to sign in or continue as a guest on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10213150919568317082",
+    "gold": "Empty the shopping cart on bestbuy.com. Search for razer kraken on bestbuy.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Add 'razer kraken' to the cart on Best Buy, then proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2028990472769765113",
+    "gold": "Empty the shopping cart on bestbuy. Search for \"asus zenbook\" on bestbuy, select the first entry, and add it to the cart.",
+    "pred": "Remove items from the cart on Best Buy, search for 'asus zenbook' on Best Buy, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5178620367018956195",
+    "gold": "Clear the cart on costco.com.",
+    "pred": "View the cart page on Costco's mobile app and website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11026833039532746129",
+    "gold": "View the shopping cart on newegg. Add razer blade to the cart on newegg",
+    "pred": "Search for 'razer blade' on Newegg, select the 'Razer Blade 14 (2022) RZ09-' product, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2455676095620292238",
+    "gold": "View the shopping cart on bestbuy. Add macbook air to the cart on bestbuy, then select checkout.",
+    "pred": "Add MacBook Air and Magic Mouse to the cart on Best Buy, then proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5672140979980532722",
+    "gold": "Empty the shopping cart on ebay. Search for \"macbook pro 15 inch\" on ebay, select the first entry, and add it to the cart.",
+    "pred": "Search for 'macbook pro 15 inch' on eBay, select a MacBook Pro 15-inch laptop with 16GB RAM and 512GB SSD, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8869448148964613563",
+    "gold": "Search for custom t-shirts on Etsy.",
+    "pred": "Search for 'custom t shirts' on Etsy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9304025526243857710",
+    "gold": "Search for \"apple airpods pro\" on bestbuy.com, select the first entry, and add it to the cart.",
+    "pred": "Add Apple AirPods Pro (2nd generation) to the cart on Best Buy."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17902027228854919922",
+    "gold": "Search for the best way to make a resume.",
+    "pred": "Search for the best way to make a resume."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4345248539966626444",
+    "gold": "Add usb-c to usb-b to the cart on newegg",
+    "pred": "Search for 'usb-c to usb-b' on Newegg, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17796481077361181452",
+    "gold": "Search for \"jbl flip 4\" on target, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'jbl flip 4' on Target's website, select the 'JBL Clip 4 Portable Bluetooth Waterproof Speaker' product, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8864213053747792967",
+    "gold": "Clear the cart on amazon.com.",
+    "pred": "Delete the Razer Blade 14 Gaming Laptop from the shopping cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3522796661964580",
+    "gold": "Search for the best value 4K TV on Best Buy",
+    "pred": "Search for 'best value 4K TV' on Best Buy's website and view search results."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3027312962342791655",
+    "gold": "Clear the cart on amazon.com. Search for razer thresher on amazon.com, select the first entry, and add it to the cart.",
+    "pred": "Delete the AAA Batteries from the shopping cart on Amazon, search for 'razer thresher' on Amazon, select the 'Razer Thresher For Xbox One' product, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-13458035472639360794",
+    "gold": "Add lenovo thinkpad to the cart on amazon.com, then select checkout.",
+    "pred": "Add 'lenovo thinkpad' to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14487322529806383634",
+    "gold": "Look up the best rated 3d printer on Ali Express",
+    "pred": "Search for 'best rated 3d printer' on AliExpress."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3676500324828763814",
+    "gold": "Search for the new ikea dresser",
+    "pred": "Search for 'the new ikea dresser' on Google and explore options for new dressers."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-7063787018283993196",
+    "gold": "Search for 3d printer on AliExpress",
+    "pred": "Search for 'men genuine leather jacket' on AliExpress."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-6054376062392724414",
+    "gold": "Add \"razer nari\" to the cart on bestbuy.com",
+    "pred": "Add the Razer Nari Essential Wireless THX Spatial Audio Gaming Headset to the cart on bestbuy.com."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11572735521966943299",
+    "gold": "Empty the shopping cart on ebay.com. Add \"macbook pro 13 inch\" to the cart on ebay.com, then select checkout.",
+    "pred": "Remove items from the shopping cart on eBay, search for 'macbook pro 13 inch' on eBay, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-287037116739283180",
+    "gold": "Show the shopping cart on ebay.com. Add \"razer blade\" to the cart on ebay.com",
+    "pred": "Add a Razer Blade 14 laptop to the shopping cart on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-1532441832866569315",
+    "gold": "Clear the shopping cart on ebay.com. Search for bose soundsport free on ebay.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Remove items from the shopping cart on eBay, search for 'bose soundsport free' on eBay, select the 'Bose SoundSport Free Wireless Headphones Charging Case' from the search results, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14640559031231493138",
+    "gold": "View the shopping cart on amazon. Search for razer nari on amazon, select the first entry, and add it to the cart.",
+    "pred": "Add Razer Nari Essential Wireless 7.1 Surround Sound Gaming Headset to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10894798596747794996",
+    "gold": "Look up the best gaming chair on Best Buy.",
+    "pred": "Search for 'best gaming chair' on Best Buy, view product details for the AKRacing Core Gaming Chair, select the 'Black' color option, and add it to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-10494837067852545801",
+    "gold": "View the shopping cart on ebay.com. Add \"macbook pro\" to the cart on ebay.com, then select checkout.",
+    "pred": "View the shopping cart on eBay, search for 'macbook pro' on eBay, and add a MacBook Pro to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4322512483700480252",
+    "gold": "Clear all items from cart on walmart.com. Search for \"asus zenbook\" on walmart.com, select the first entry, and add it to the cart.",
+    "pred": "Add 'asus zenbook' to the cart on Walmart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3864026652011217670",
+    "gold": "Search for the best rated phone case for the iPhone 8.",
+    "pred": "Search for a high-rated phone case for the iPhone 8."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-13307463425069362361",
+    "gold": "Search for razer nari on newegg, select the first entry, and add it to the cart.",
+    "pred": "Search for 'razer nari' on Newegg, view the search results, select the 'Razer Nari Essential Wireless Gaming Headset' from the search results, and add it to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5460768153873175219",
+    "gold": "Add \"razer huntsman\" to the cart on newegg.com",
+    "pred": "Search for 'razer huntsman' on Newegg.com and add the Razer Huntsman Elite: Opto-Mechanical Switch - Black product to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-125775171364744926",
+    "gold": "Clear the shopping cart on newegg.com. Search for \"usb-c to usb-a\" on newegg.com, select the first entry, and add it to the cart.",
+    "pred": "Search for 'usb-c to usb-a' on Costco, select the first product in the search results, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-1539472843711050156",
+    "gold": "Clear all items from cart on ebay.com.",
+    "pred": "View the shopping cart on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-15771128312365055860",
+    "gold": "Empty the shopping cart on amazon. Add \"jbl charge 4\" to the cart on amazon",
+    "pred": "Search for 'jbl charge 4' on Amazon, select the JBL Charge 4 product, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11153656296814999647",
+    "gold": "Clear all items from cart on ebay. Add duracell triple a to the cart on ebay, then select checkout.",
+    "pred": "Search for 'duracell triple' on eBay, view product details for Duracell Coppertop AAA batteries, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14049486492653572779",
+    "gold": "View the shopping cart on costco. Search for acer predator on costco, select the first entry, and add it to the cart.",
+    "pred": "Add Acer Predator Triton 16\" Gaming Laptop to the cart on Costco."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16360454025911505462",
+    "gold": "Look up the best rated gaming chair on Best Buy",
+    "pred": "Search for 'best rated gaming chair' on Best Buy and add the Highmore - Avatar Gaming Chair to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5469829984489802689",
+    "gold": "Search for the best selling vase on Crate & Barrel",
+    "pred": "Search for 'best selling vase' on the Crate&Barrel website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5997683007138813059",
+    "gold": "View the shopping cart on walmart. Add dell alienware to the cart on walmart, then select checkout.",
+    "pred": "Add 'dell alienware' to the cart on Walmart, then proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14626903285808840832",
+    "gold": "Empty the shopping cart on ebay. Add \"corsair k70\" to the cart on ebay, then select checkout.",
+    "pred": "Search for 'corsair k70' on eBay, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9638904229521601737",
+    "gold": "Empty the shopping cart on target.com.",
+    "pred": "View the shopping cart on Target's website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-17179916946689562640",
+    "gold": "Clear the cart on ebay.com. Search for \"amazon basics triple a\" on ebay.com, select the first entry, and add it to the cart.",
+    "pred": "Add Amazon Basics AAA Batteries to the cart on eBay."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11079564248410248953",
+    "gold": "View the shopping cart on ebay. Add usb-c to usb-a to the cart on ebay, then select checkout.",
+    "pred": "Search for 'usb-c to usb-a' on eBay, select a 3-pack of USB C to USB A cables, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-12151637386076723345",
+    "gold": "Search for macbook pro 15 inch on walmart, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'macbook pro 15 inch' on Walmart.com, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3572009480102797822",
+    "gold": "Show the shopping cart on amazon. Add \"macbook air\" to the cart on amazon",
+    "pred": "Add MacBook Air to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3546384003053935309",
+    "gold": "Search for acer predator on amazon.com, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'acer predator' on Amazon, select the Acer Predator Helios 300 Gaming Laptop, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8645488647650021349",
+    "gold": "Clear the shopping cart on target.com. Add \"usb-c to usb-a\" to the cart on target.com",
+    "pred": "Search for 'usb-c to usb-a' on Target's website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-3406660368200443576",
+    "gold": "Show the shopping cart on amazon.",
+    "pred": "Search for 'macbook air' on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8567744844031201149",
+    "gold": "Check the price on the Dyson V11 Motorhead on Best Buy",
+    "pred": "Search for 'Dyson V11 Motorhead' on Best Buy, view the product details for the Dyson V11 Torque Drive Cordless Vacuum, and add it to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11975824045033466599",
+    "gold": "Show the shopping cart on costco. Search for \"lg ultragear\" on costco, select the first entry, add it to the cart, then select checkout.",
+    "pred": "Search for 'lg ultragear' on Costco's mobile app, select the first product from the search results, add it to the cart, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5093475432556535585",
+    "gold": "Empty the shopping cart on walmart.com. Add \"logitech g502\" to the cart on walmart.com",
+    "pred": "View the shopping cart on Walmart.com, search for 'logitech g502' on Walmart's website, select the first entry, and add it to the cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4200147904745024632",
+    "gold": "Show the shopping cart on walmart.",
+    "pred": "Remove the Razer Next Level Gaming Bundle - Kraken X Lite Wired Headset from the cart on Walmart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-4670523009029317672",
+    "gold": "Show the shopping cart on bestbuy. Add bose soundlink to the cart on bestbuy",
+    "pred": "Search for 'bose soundlink' in the Best Buy mobile app, select the Bose SoundLink Color Portable Bluetooth Speaker II, add it to the cart, and select the 'Aquatic Blue' color option."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-8128230646515853169",
+    "gold": "View the shopping cart on costco.com. Search for lg ultragear on costco.com, select the first entry, and add it to the cart.",
+    "pred": "Add LG UltraGear 32\" Class QHD Gaming Monitor to the cart on Costco's website."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-5291845822603345927",
+    "gold": "Search for the ikea sjalv lamp",
+    "pred": "Search for 'ikea sjalv lamp' and view product details for IKEA lamps."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-1842218923339355724",
+    "gold": "Show me the best rated 4K TV on Walmart.",
+    "pred": "Search for 'best rated 4k TVs' on Walmart.com and add a product to the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-14959943753074780141",
+    "gold": "Empty the shopping cart on amazon. Search for razer thresher on amazon, select the first entry, and add it to the cart.",
+    "pred": "Add Razer Thresher For Xbox One to the cart on Amazon."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-11469996842812617024",
+    "gold": "Clear all items from cart on walmart.com. Add \"usb-a\" to the cart on walmart.com, then select checkout.",
+    "pred": "Add 'usb-a' to the cart on Walmart, select a sponsored product, and proceed to checkout."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-9508941631197447764",
+    "gold": "View the shopping cart on amazon.",
+    "pred": "Remove Bose Soundlink Mini II Special Edition Bluetooth Speaker from the shopping cart."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-16891500427122062358",
+    "gold": "Show the shopping cart on ebay. Add asus zenbook to the cart on ebay",
+    "pred": "Search for 'asus zenbook' on eBay, select the 'ASUS Zenbook Flip Q526F' product, and view its details."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-2405798986483612832",
+    "gold": "Add macbook air to the cart on costco.com",
+    "pred": "Add MacBook Air to the cart on Costco."
+  },
+  {
+    "sample_idx": "WEB_SHOPPING-12028124159112331898",
+    "gold": "Clear all items from cart on walmart.com. Add macbook air to the cart on walmart.com",
+    "pred": "Remove items from the cart on Walmart, search for 'macbook air' on Walmart, and add the Apple MacBook Air to the cart."
+  }
+]

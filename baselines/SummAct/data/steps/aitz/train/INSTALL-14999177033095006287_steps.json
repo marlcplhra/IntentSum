@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Messenger Lite'",
+    "Initiate Uninstallation",
+    "Confirm Uninstallation",
+    "Complete Uninstallation"
+  ],
+  "traj_id": "INSTALL-14999177033095006287"
+}

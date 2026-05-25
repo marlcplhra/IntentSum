@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open App Store",
+    "Search for 'Etsy'",
+    "Select Etsy app from search results",
+    "Click 'Install' button for Etsy app"
+  ],
+  "traj_id": "INSTALL-13163689113273447240"
+}

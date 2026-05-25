@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate away from current product",
+    "Return to home screen",
+    "Access search functionality",
+    "Enter 'dell xps' as query",
+    "Select 'Dell XPS' from search results"
+  ],
+  "traj_id": "SINGLE-13278319851741098245.143-367.0186"
+}

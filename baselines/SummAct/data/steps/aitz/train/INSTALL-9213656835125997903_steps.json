@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Spotify: Music and Podcasts' app",
+    "Install Spotify: Music and Podcasts app (if not already installed)",
+    "Navigate to login screen",
+    "Enter email address: 'principled@inbox.com'",
+    "Select 'Log in'"
+  ],
+  "traj_id": "INSTALL-9213656835125997903"
+}

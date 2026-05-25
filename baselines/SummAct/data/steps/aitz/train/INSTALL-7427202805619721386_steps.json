@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "search for 'youtube kids'",
+    "navigate to search results",
+    "select 'YouTube Kids' from search results",
+    "click 'Install'"
+  ],
+  "traj_id": "INSTALL-7427202805619721386"
+}

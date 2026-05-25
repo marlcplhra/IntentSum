@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Explore top results",
+    "View first search result",
+    "Scroll through search results",
+    "Reach bottom of search results",
+    "Return to top of search results",
+    "Check final search result details",
+    "Complete task checkout"
+  ],
+  "traj_id": "SINGLE-15229280080373822724.270-459.1145"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open App Store",
+    "Search for 'Venmo'",
+    "Select 'Venmo' from search results",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-9283066153138091155"
+}

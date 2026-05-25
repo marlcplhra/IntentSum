@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Select product for purchase",
+    "Confirm quantity of selected product",
+    "Choose delivery method",
+    "Set delivery date",
+    "Proceed to sign in",
+    "Authenticate user account"
+  ],
+  "traj_id": "WEB_SHOPPING-17796481077361181452"
+}

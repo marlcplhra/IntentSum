@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open currency conversion app",
+    "Select USD as base currency",
+    "Select EUR as target currency",
+    "Get current exchange rate"
+  ],
+  "traj_id": "GENERAL-4466726822610252716"
+}

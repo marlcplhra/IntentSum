@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Select item for purchase",
+    "Add item to cart",
+    "Navigate to shopping cart",
+    "Verify item details in cart",
+    "Confirm quantity of item in cart",
+    "Prepare for checkout",
+    "Initiate checkout process"
+  ],
+  "traj_id": "SINGLE-7427747840861140893.729-757.1600"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Best Buy website",
+    "View sales and promotions section",
+    "Find Labor Day sale",
+    "Search for 'best selling tv'",
+    "Select 'TV' as category",
+    "Filter results for '65'"
+  ],
+  "traj_id": "WEB_SHOPPING-7314628775145236761"
+}

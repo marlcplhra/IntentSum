@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Find clock setting",
+    "Access Google Calendar from settings",
+    "Open side menu in Google Calendar",
+    "Select 'Day' view in Google Calendar"
+  ],
+  "traj_id": "GOOGLE_APPS-8401893647021572712"
+}

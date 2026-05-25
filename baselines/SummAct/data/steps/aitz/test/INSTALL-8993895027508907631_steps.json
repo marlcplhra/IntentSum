@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Microsoft Excel' in Google Play Store",
+    "Select 'Microsoft Excel App'",
+    "Click 'Install'",
+    "Wait for installation to complete",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-8993895027508907631"
+}

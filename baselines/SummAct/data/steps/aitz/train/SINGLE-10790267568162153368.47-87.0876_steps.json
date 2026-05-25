@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate back to homepage",
+    "Open browser app",
+    "Switch to Chrome browser",
+    "Type 'costco' in URL field",
+    "Press enter key"
+  ],
+  "traj_id": "SINGLE-10790267568162153368.47-87.0876"
+}

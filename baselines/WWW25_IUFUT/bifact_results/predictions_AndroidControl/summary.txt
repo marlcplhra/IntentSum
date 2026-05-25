@@ -1,0 +1,13 @@
+========================================
+🎉 Bi-Fact JSON 评测全部结束！
+========================================
+数据来源 (File) : predictions_AndroidControl.json
+实验方案 (Note) : None
+保存目录 (Path) : ./WWW25_IUFUT/bifact_results/predictions_AndroidControl
+总样本数 (Total): 497
+有效样本 (Valid): 497
+----------------------------------------
+🔥 Avg Precision: 0.6248
+🔥 Avg Recall   : 0.7089
+🔥 Avg F1 Score : 0.5971
+========================================

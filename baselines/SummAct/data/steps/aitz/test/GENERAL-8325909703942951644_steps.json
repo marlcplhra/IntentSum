@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Gmail app",
+    "Enter search query for 'latest video from game spat news '22'",
+    "Navigate to YouTube app",
+    "Perform search for 'game spat news '22'"
+  ],
+  "traj_id": "GENERAL-8325909703942951644"
+}

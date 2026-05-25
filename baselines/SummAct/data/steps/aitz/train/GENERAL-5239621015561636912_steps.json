@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Contacts App",
+    "Search for 'Abraham'",
+    "Select Contact 'Abraham'",
+    "Perform Call Action",
+    "End Call"
+  ],
+  "traj_id": "GENERAL-5239621015561636912"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to search results page",
+    "Search for 'Energizer Triple A'",
+    "View deal details",
+    "Select 'Deal of the Day'",
+    "Evaluate product price and delivery options",
+    "Decide to purchase",
+    "Add selected item to shopping cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-16325736198811743747"
+}

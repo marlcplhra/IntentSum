@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to search bar",
+    "Enter 'Google Drive' in search bar",
+    "Select Google LLC from search results",
+    "Initiate installation process"
+  ],
+  "traj_id": "INSTALL-2887887150846695568"
+}

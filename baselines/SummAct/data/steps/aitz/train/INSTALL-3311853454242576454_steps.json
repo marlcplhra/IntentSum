@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Microsoft Outlook'",
+    "Select 'Microsoft Outlook' from search results",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-3311853454242576454"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to main screen",
+    "Find search bar",
+    "Select search bar",
+    "Clear current input"
+  ],
+  "traj_id": "SINGLE-11341694333288966826.136-206.1083"
+}

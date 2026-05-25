@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Google Photos'",
+    "Select 'Google Photos' from search results",
+    "Check if 'Google Photos' is up-to-date",
+    "If not updated, initiate update process"
+  ],
+  "traj_id": "INSTALL-7631036767881690774"
+}

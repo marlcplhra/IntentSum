@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to main page",
+    "Search for 'Amazon.com'",
+    "Sign in to account",
+    "Access Cart",
+    "Select each item in the cart",
+    "Initiate delete action for each selected item"
+  ],
+  "traj_id": "WEB_SHOPPING-9617875957296484975"
+}

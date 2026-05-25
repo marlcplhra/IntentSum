@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to App Store",
+    "Search for 'NewsBreak: Local News & Alerts'",
+    "Select 'NewsBreak: Local News & Alerts' app",
+    "Perform Uninstall action"
+  ],
+  "traj_id": "INSTALL-3068242674524068938"
+}

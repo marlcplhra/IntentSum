@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open home screen",
+    "Navigate to browser app",
+    "Enter URL 'google.com'",
+    "Perform search",
+    "Clear search results",
+    "Type text 'amazon.com'"
+  ],
+  "traj_id": "SINGLE-10223637160670425525.363-669.0366"
+}

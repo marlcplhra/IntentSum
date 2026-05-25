@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open home screen",
+    "Navigate to browser app",
+    "Enter URL for search engine (Google)",
+    "Perform search 'Amazon'",
+    "Click first result link from search results"
+  ],
+  "traj_id": "GOOGLE_APPS-834208154820894354"
+}

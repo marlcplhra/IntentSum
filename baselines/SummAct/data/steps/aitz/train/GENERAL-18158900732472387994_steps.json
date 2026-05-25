@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for address",
+    "Might be from New York City to San Francisco",
+    "Open Google Maps app",
+    "Type 'weather'",
+    "Type 'like in Mexico City'",
+    "Press search button"
+  ],
+  "traj_id": "GENERAL-18158900732472387994"
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to google.com",
+    "Enter 'going to rain today' in search bar",
+    "Select 'Weather'"
+  ],
+  "traj_id": "GOOGLE_APPS-7129822688131153570"
+}

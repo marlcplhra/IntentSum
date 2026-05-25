@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and open search bar",
+    "Type 'Google Chrome' in search bar",
+    "Select Google Chrome from search results",
+    "Confirm update if prompted"
+  ],
+  "traj_id": "INSTALL-14592118403169573789"
+}

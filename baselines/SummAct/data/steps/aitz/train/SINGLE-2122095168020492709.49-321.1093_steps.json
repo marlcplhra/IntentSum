@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Chrome",
+    "Navigate to home screen",
+    "Find and tap 'Chrome' app icon",
+    "Enter URL for Amazon website in search bar"
+  ],
+  "traj_id": "SINGLE-2122095168020492709.49-321.1093"
+}

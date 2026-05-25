@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Enter URL in browser",
+    "Navigate to 'https://www.costco.com/'",
+    "Reach 'Welcome to Costco Wholesale'"
+  ],
+  "traj_id": "SINGLE-17717022997444418749.238-429.0968"
+}

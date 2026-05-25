@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Find 'Google Sheets' icon",
+    "Tap 'Google Sheets' icon",
+    "Enter credentials if prompted",
+    "Access Google Drive",
+    "Locate specific sheet",
+    "Focus on 'Open' button"
+  ],
+  "traj_id": "INSTALL-11884918184892526402"
+}

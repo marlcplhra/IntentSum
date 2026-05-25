@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Google Play Store app",
+    "Search for 'Expedia: Hotels, Flights & Car'",
+    "Select 'Expedia: Hotels, Flights & Car' from search results",
+    "Prepare to perform uninstall action"
+  ],
+  "traj_id": "INSTALL-7124262280066661469"
+}

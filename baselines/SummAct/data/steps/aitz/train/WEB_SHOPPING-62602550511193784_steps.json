@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open web browser",
+    "Navigate to 'https://www.crateandbarrel.com'",
+    "Search for 'coffee table'",
+    "Browse through search results"
+  ],
+  "traj_id": "WEB_SHOPPING-62602550511193784"
+}

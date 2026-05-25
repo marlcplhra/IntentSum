@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select 'Play Store'",
+    "Search for 'Flipkart Online Shopping App'",
+    "Install selected app"
+  ],
+  "traj_id": "INSTALL-6406431600059782615"
+}

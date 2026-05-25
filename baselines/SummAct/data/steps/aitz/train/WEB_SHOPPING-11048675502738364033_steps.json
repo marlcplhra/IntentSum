@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query 'macbook pro 13 inch'",
+    "Select the first result",
+    "Add selected item to cart",
+    "Navigate to cart page"
+  ],
+  "traj_id": "WEB_SHOPPING-11048675502738364033"
+}

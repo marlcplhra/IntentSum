@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Open Gmail",
+    "Navigate to photos app",
+    "Close photos app",
+    "Navigate to YouTube",
+    "Close YouTube",
+    "Navigate to Amazon website",
+    "Sign in to account",
+    "Go to best sellers section",
+    "Search for 'Nintendo Switch'",
+    "Filter results by handheld game consoles",
+    "Check task completion"
+  ],
+  "traj_id": "WEB_SHOPPING-9836516851299203975"
+}

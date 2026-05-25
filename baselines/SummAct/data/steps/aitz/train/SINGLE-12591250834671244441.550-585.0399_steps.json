@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Add to cart'",
+    "Confirm purchase",
+    "Wait for confirmation message",
+    "Dismiss/Close pop-up"
+  ],
+  "traj_id": "SINGLE-12591250834671244441.550-585.0399"
+}

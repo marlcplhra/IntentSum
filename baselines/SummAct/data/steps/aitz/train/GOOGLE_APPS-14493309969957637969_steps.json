@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to app launcher",
+    "Find and select 'Google' app",
+    "Type search query 'news'"
+  ],
+  "traj_id": "GOOGLE_APPS-14493309969957637969"
+}

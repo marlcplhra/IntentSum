@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search app",
+    "Enter 'capital of india'",
+    "Select 'What is the capital of India?' from search results",
+    "Click on link 'what is the capital of india answer'"
+  ],
+  "traj_id": "GENERAL-9871870763143576764"
+}

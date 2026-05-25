@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to Settings",
+    "Navigate to Apps & notifications",
+    "Navigate to Notifications",
+    "Toggle 'Notification access'",
+    "Navigate to Special app access",
+    "Select 'Gmail'",
+    "Configure notification settings for Gmail",
+    "Set 'Don't show notifications'"
+  ],
+  "traj_id": "GOOGLE_APPS-14361643984654144533"
+}

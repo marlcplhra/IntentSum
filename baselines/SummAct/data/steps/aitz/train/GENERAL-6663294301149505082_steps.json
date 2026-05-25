@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Google search",
+    "Enter query 'capital of Venezuela'",
+    "Navigate away from initial search results",
+    "Reenter search query 'Paraguay'",
+    "Click on 'News'"
+  ],
+  "traj_id": "GENERAL-6663294301149505082"
+}

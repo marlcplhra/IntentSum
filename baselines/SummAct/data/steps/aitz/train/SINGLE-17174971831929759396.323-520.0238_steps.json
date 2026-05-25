@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Locate 'Remove' button for first item in cart",
+    "Click 'Remove' button for first item in cart",
+    "Confirm removal of first item from cart"
+  ],
+  "traj_id": "SINGLE-17174971831929759396.323-520.0238"
+}

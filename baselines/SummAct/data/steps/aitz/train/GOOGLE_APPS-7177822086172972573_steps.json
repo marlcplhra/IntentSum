@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Google Maps' as default app",
+    "Focus on search bar",
+    "Type 'vegetarian restaurant'",
+    "Confirm search query",
+    "Scroll through results",
+    "Evaluate relevance and proximity of results",
+    "Select result 'Charleston Park'"
+  ],
+  "traj_id": "GOOGLE_APPS-7177822086172972573"
+}

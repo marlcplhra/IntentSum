@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Swipe left",
+    "Clear search query",
+    "Enter 'macbook air' as search query",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-1460568062063702279"
+}

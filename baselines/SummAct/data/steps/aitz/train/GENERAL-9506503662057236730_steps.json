@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Grant location permissions",
+    "Navigate to top of screen",
+    "Navigate to top of screen again",
+    "Select 'Chile Today'",
+    "Access news article",
+    "Mark task as complete"
+  ],
+  "traj_id": "GENERAL-9506503662057236730"
+}

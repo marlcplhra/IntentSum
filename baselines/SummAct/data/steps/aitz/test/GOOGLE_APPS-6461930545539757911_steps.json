@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Google App",
+    "Search for 'news today'",
+    "Navigate to 'Top stories'",
+    "Perform search action"
+  ],
+  "traj_id": "GOOGLE_APPS-6461930545539757911"
+}

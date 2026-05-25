@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'amazon.com' in browser",
+    "Navigate to homepage of 'Amazon.com'",
+    "Access shopping cart"
+  ],
+  "traj_id": "SINGLE-6640320562634601474.265-458.0646"
+}

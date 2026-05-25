@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Best Buy app",
+    "Enter deal of the day section",
+    "Check for nearby stores",
+    "Select 'El Camino Real'",
+    "Browse TVs and projectors",
+    "Narrow search results to Samsung Crystal UHD TVs",
+    "Allow access to device's location"
+  ],
+  "traj_id": "SINGLE-17689430548228061415.316-366.0273"
+}

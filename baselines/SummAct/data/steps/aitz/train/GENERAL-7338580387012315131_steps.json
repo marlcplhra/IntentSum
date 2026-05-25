@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open search app",
+    "Enter query 'nearest sprint'",
+    "Select 'Sprint'"
+  ],
+  "traj_id": "GENERAL-7338580387012315131"
+}

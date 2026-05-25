@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Start shopping",
+    "Navigate to search bar",
+    "Enter 'Bose SoundLink'",
+    "Select product 'SoundLink Flex'",
+    "Check reduced price",
+    "Confirm product color as black",
+    "Add item to cart",
+    "Verify discounted price",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-2107528982055356275"
+}

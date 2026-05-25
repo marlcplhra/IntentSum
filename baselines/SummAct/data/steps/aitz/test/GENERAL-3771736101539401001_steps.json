@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Contacts App",
+    "Search for contact 'aaaaaaa'",
+    "Select contact 'aacfjab'",
+    "View Contact Details",
+    "Perform Search Operation",
+    "Search for 'flights from tokyo to seoul'",
+    "Scroll Down",
+    "Perform Search Operation Again",
+    "Search for 'flights from nyc to barcelona'",
+    "Scroll Up",
+    "Perform Yelp Integration",
+    "Search for 'good restaurant in boston ma'"
+  ],
+  "traj_id": "GENERAL-3771736101539401001"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate back to main map view",
+    "Open search bar",
+    "Enter 'sushi' as query",
+    "Search for nearby sushi restaurants",
+    "Filter results based on rating (5 stars)"
+  ],
+  "traj_id": "GENERAL-8150388322602438718"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to search page",
+    "Enter query 'near Austin, TX'",
+    "Press Enter key",
+    "View search results"
+  ],
+  "traj_id": "GENERAL-3869450783729450983"
+}

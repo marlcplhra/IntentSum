@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to search page",
+    "Enter 'jbl flip 4' in search bar",
+    "Select the first result for 'jbl flip 4'",
+    "Add selected product to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-14153273680659310059"
+}

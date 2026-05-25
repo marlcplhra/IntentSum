@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter password",
+    "Type 'victoriously'",
+    "Log in using email/phone number",
+    "Select 'No thanks'"
+  ],
+  "traj_id": "INSTALL-4067493561224001345"
+}

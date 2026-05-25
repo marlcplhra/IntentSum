@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open shopping cart",
+    "Remove all items from shopping cart",
+    "Search 'usb-c to usb-b'",
+    "Select first search result",
+    "Add selected item to shopping cart",
+    "Navigate to checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-17555496644137792487"
+}

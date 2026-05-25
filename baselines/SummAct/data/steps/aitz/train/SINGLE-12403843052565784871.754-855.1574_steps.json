@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to sign in page",
+    "Enter email address",
+    "Enter password",
+    "Confirm password entry",
+    "Submit login credentials",
+    "Wait for successful authentication"
+  ],
+  "traj_id": "SINGLE-12403843052565784871.754-855.1574"
+}

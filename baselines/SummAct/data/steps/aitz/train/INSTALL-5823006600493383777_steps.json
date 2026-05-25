@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to the home screen",
+    "Scroll up",
+    "Select 'Settings'",
+    "Select 'Network & Internet'",
+    "Select 'Wi-Fi'",
+    "Turn on Wi-Fi"
+  ],
+  "traj_id": "INSTALL-5823006600493383777"
+}

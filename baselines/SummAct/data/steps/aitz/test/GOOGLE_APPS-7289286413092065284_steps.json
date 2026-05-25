@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Scroll through app menu",
+    "Select 'Clock' from app menu",
+    "Open 'Clock' app"
+  ],
+  "traj_id": "GOOGLE_APPS-7289286413092065284"
+}

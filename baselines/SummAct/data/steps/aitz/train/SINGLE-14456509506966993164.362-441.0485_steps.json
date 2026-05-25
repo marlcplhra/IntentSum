@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Perform search for 'walmart.com'",
+    "Enter search query 'cart'",
+    "Select result 'walmart.com/cart'"
+  ],
+  "traj_id": "SINGLE-14456509506966993164.362-441.0485"
+}

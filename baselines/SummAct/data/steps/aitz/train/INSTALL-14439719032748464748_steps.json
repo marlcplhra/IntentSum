@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to App Store",
+    "Search for 'Facebook'",
+    "Select Facebook app from search results",
+    "Read app details",
+    "Decide to uninstall",
+    "Perform Uninstall action"
+  ],
+  "traj_id": "INSTALL-14439719032748464748"
+}

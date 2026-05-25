@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Search for 'Maps'",
+    "Enter location details ('beer', 'billionaire mark cuban', 'water main break', 'montclair nj')",
+    "Submit search query",
+    "Check email (Gmail)",
+    "Navigate to YouTube",
+    "Open Photos app",
+    "Access calendar app",
+    "Inquire about weather conditions in Mumbai"
+  ],
+  "traj_id": "GENERAL-9696614220163329601"
+}

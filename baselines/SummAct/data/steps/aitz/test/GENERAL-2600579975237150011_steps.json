@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Open Google",
+    "Search 'flights from Zurich to Buenos Aires today'",
+    "Open Flight Search Results Page",
+    "Select Departure City as San Diego",
+    "Select Destination City as Seattle",
+    "Search 'flights from San Diego to Seattle'",
+    "Open Reddit",
+    "Search 'what is Reddit used for'",
+    "Read Information about Reddit",
+    "Open Ebay",
+    "Search 'new iPhone'",
+    "View New iPhone Prices",
+    "Search 'beach towel near me'"
+  ],
+  "traj_id": "GENERAL-2600579975237150011"
+}

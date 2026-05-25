@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Zoom' in App Store",
+    "Select 'Zoom Cloud Meetings'",
+    "Click 'Install'",
+    "Wait for installation to complete",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-8813645452304880240"
+}

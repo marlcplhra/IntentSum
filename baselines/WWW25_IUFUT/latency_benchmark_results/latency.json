@@ -1,0 +1,332 @@
+{
+  "summary": {
+    "num_trajectories_measured": 45,
+    "avg_steps_per_traj": 9.1,
+    "prep_time_mean_s": 0.2177,
+    "prep_time_median_s": 0.1659,
+    "prep_time_std_s": 0.1952,
+    "api_time_mean_s": 17.2617,
+    "api_time_median_s": 12.9087,
+    "api_time_std_s": 17.5253,
+    "total_time_mean_s": 17.4793,
+    "total_time_median_s": 13.0508,
+    "total_time_std_s": 17.5586
+  },
+  "records": [
+    {
+      "trajectory_id": "GENERAL-6446259449401586102",
+      "num_steps": 10,
+      "prep_time_s": 0.1443,
+      "api_time_s": 8.1736,
+      "total_time_s": 8.3179
+    },
+    {
+      "trajectory_id": "GENERAL-8784750786268907059",
+      "num_steps": 5,
+      "prep_time_s": 0.1035,
+      "api_time_s": 7.8994,
+      "total_time_s": 8.0029
+    },
+    {
+      "trajectory_id": "GENERAL-6456252662470590836",
+      "num_steps": 10,
+      "prep_time_s": 0.1184,
+      "api_time_s": 12.3027,
+      "total_time_s": 12.4211
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-593829932582364511",
+      "num_steps": 13,
+      "prep_time_s": 0.2771,
+      "api_time_s": 26.6944,
+      "total_time_s": 26.9715
+    },
+    {
+      "trajectory_id": "GENERAL-9799658679016973344",
+      "num_steps": 10,
+      "prep_time_s": 0.1013,
+      "api_time_s": 10.1516,
+      "total_time_s": 10.2529
+    },
+    {
+      "trajectory_id": "INSTALL-12817944957841634542",
+      "num_steps": 10,
+      "prep_time_s": 0.2332,
+      "api_time_s": 17.2973,
+      "total_time_s": 17.5305
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-17796481077361181452",
+      "num_steps": 16,
+      "prep_time_s": 0.4463,
+      "api_time_s": 30.9001,
+      "total_time_s": 31.3464
+    },
+    {
+      "trajectory_id": "INSTALL-6475505960826321074",
+      "num_steps": 3,
+      "prep_time_s": 0.075,
+      "api_time_s": 5.7725,
+      "total_time_s": 5.8476
+    },
+    {
+      "trajectory_id": "GENERAL-15935295928449288057",
+      "num_steps": 8,
+      "prep_time_s": 0.1213,
+      "api_time_s": 9.6964,
+      "total_time_s": 9.8177
+    },
+    {
+      "trajectory_id": "INSTALL-5916541874131281062",
+      "num_steps": 3,
+      "prep_time_s": 0.1363,
+      "api_time_s": 9.3707,
+      "total_time_s": 9.5071
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-4566409119471934152",
+      "num_steps": 7,
+      "prep_time_s": 0.1307,
+      "api_time_s": 15.5899,
+      "total_time_s": 15.7207
+    },
+    {
+      "trajectory_id": "GENERAL-7016024295854816951",
+      "num_steps": 8,
+      "prep_time_s": 0.1949,
+      "api_time_s": 15.7099,
+      "total_time_s": 15.9048
+    },
+    {
+      "trajectory_id": "GENERAL-9379326642542864026",
+      "num_steps": 8,
+      "prep_time_s": 0.1888,
+      "api_time_s": 12.677,
+      "total_time_s": 12.8657
+    },
+    {
+      "trajectory_id": "GENERAL-5927867599063427766",
+      "num_steps": 5,
+      "prep_time_s": 0.1261,
+      "api_time_s": 9.1188,
+      "total_time_s": 9.2449
+    },
+    {
+      "trajectory_id": "GENERAL-8483176786914864439",
+      "num_steps": 7,
+      "prep_time_s": 0.1573,
+      "api_time_s": 15.5477,
+      "total_time_s": 15.705
+    },
+    {
+      "trajectory_id": "GENERAL-5172662297122639397",
+      "num_steps": 8,
+      "prep_time_s": 0.1659,
+      "api_time_s": 29.91,
+      "total_time_s": 30.0759
+    },
+    {
+      "trajectory_id": "INSTALL-9591135160320257123",
+      "num_steps": 10,
+      "prep_time_s": 0.3101,
+      "api_time_s": 73.5695,
+      "total_time_s": 73.8796
+    },
+    {
+      "trajectory_id": "INSTALL-6170404419625456487",
+      "num_steps": 9,
+      "prep_time_s": 0.2184,
+      "api_time_s": 14.0843,
+      "total_time_s": 14.3027
+    },
+    {
+      "trajectory_id": "GENERAL-15501551115644294898",
+      "num_steps": 8,
+      "prep_time_s": 0.1374,
+      "api_time_s": 23.2616,
+      "total_time_s": 23.399
+    },
+    {
+      "trajectory_id": "INSTALL-15410698233279368038",
+      "num_steps": 7,
+      "prep_time_s": 0.1421,
+      "api_time_s": 12.9087,
+      "total_time_s": 13.0508
+    },
+    {
+      "trajectory_id": "GENERAL-1365057080660724073",
+      "num_steps": 10,
+      "prep_time_s": 0.2271,
+      "api_time_s": 13.7792,
+      "total_time_s": 14.0063
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-11800967173075177244",
+      "num_steps": 15,
+      "prep_time_s": 0.3372,
+      "api_time_s": 17.1907,
+      "total_time_s": 17.528
+    },
+    {
+      "trajectory_id": "INSTALL-8946913345852411217",
+      "num_steps": 11,
+      "prep_time_s": 1.351,
+      "api_time_s": 13.1044,
+      "total_time_s": 14.4554
+    },
+    {
+      "trajectory_id": "INSTALL-11208584730320792214",
+      "num_steps": 6,
+      "prep_time_s": 0.1599,
+      "api_time_s": 11.3432,
+      "total_time_s": 11.5031
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-4699162247400217688",
+      "num_steps": 6,
+      "prep_time_s": 0.1368,
+      "api_time_s": 8.7682,
+      "total_time_s": 8.905
+    },
+    {
+      "trajectory_id": "GENERAL-7977393849450659866",
+      "num_steps": 5,
+      "prep_time_s": 0.098,
+      "api_time_s": 5.5123,
+      "total_time_s": 5.6103
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-9446155161089156917",
+      "num_steps": 9,
+      "prep_time_s": 0.1394,
+      "api_time_s": 7.0223,
+      "total_time_s": 7.1616
+    },
+    {
+      "trajectory_id": "INSTALL-12416408353507042602",
+      "num_steps": 4,
+      "prep_time_s": 0.0701,
+      "api_time_s": 8.4606,
+      "total_time_s": 8.5307
+    },
+    {
+      "trajectory_id": "GENERAL-3946492607416340004",
+      "num_steps": 6,
+      "prep_time_s": 0.0694,
+      "api_time_s": 7.7281,
+      "total_time_s": 7.7975
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-2491198335508232527",
+      "num_steps": 9,
+      "prep_time_s": 0.2203,
+      "api_time_s": 16.0882,
+      "total_time_s": 16.3085
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-4244262189651045799",
+      "num_steps": 5,
+      "prep_time_s": 0.1445,
+      "api_time_s": 14.1941,
+      "total_time_s": 14.3386
+    },
+    {
+      "trajectory_id": "GENERAL-13275403377856264238",
+      "num_steps": 10,
+      "prep_time_s": 0.314,
+      "api_time_s": 13.6277,
+      "total_time_s": 13.9417
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-9092277660956306570",
+      "num_steps": 10,
+      "prep_time_s": 0.229,
+      "api_time_s": 13.1631,
+      "total_time_s": 13.3921
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-13513254309709401638",
+      "num_steps": 13,
+      "prep_time_s": 0.2565,
+      "api_time_s": 107.2216,
+      "total_time_s": 107.4781
+    },
+    {
+      "trajectory_id": "GENERAL-8176444828643152618",
+      "num_steps": 6,
+      "prep_time_s": 0.1099,
+      "api_time_s": 5.9002,
+      "total_time_s": 6.0101
+    },
+    {
+      "trajectory_id": "INSTALL-15468356502511852116",
+      "num_steps": 10,
+      "prep_time_s": 0.2311,
+      "api_time_s": 11.974,
+      "total_time_s": 12.2052
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-8850673728231398776",
+      "num_steps": 12,
+      "prep_time_s": 0.2906,
+      "api_time_s": 11.4554,
+      "total_time_s": 11.7459
+    },
+    {
+      "trajectory_id": "GENERAL-4876917601767350111",
+      "num_steps": 9,
+      "prep_time_s": 0.1861,
+      "api_time_s": 10.3401,
+      "total_time_s": 10.5261
+    },
+    {
+      "trajectory_id": "GENERAL-9732224495174652940",
+      "num_steps": 12,
+      "prep_time_s": 0.3281,
+      "api_time_s": 30.7575,
+      "total_time_s": 31.0857
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-8645488647650021349",
+      "num_steps": 11,
+      "prep_time_s": 0.1003,
+      "api_time_s": 11.691,
+      "total_time_s": 11.7913
+    },
+    {
+      "trajectory_id": "WEB_SHOPPING-644289421722812627",
+      "num_steps": 15,
+      "prep_time_s": 0.4582,
+      "api_time_s": 22.681,
+      "total_time_s": 23.1392
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-11396121899805242672",
+      "num_steps": 21,
+      "prep_time_s": 0.2275,
+      "api_time_s": 14.4657,
+      "total_time_s": 14.6932
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-6011928736074602844",
+      "num_steps": 10,
+      "prep_time_s": 0.1443,
+      "api_time_s": 9.6421,
+      "total_time_s": 9.7865
+    },
+    {
+      "trajectory_id": "GENERAL-6639184397609695597",
+      "num_steps": 12,
+      "prep_time_s": 0.2434,
+      "api_time_s": 17.5138,
+      "total_time_s": 17.7572
+    },
+    {
+      "trajectory_id": "GOOGLE_APPS-17342810138914971717",
+      "num_steps": 8,
+      "prep_time_s": 0.1939,
+      "api_time_s": 12.5139,
+      "total_time_s": 12.7078
+    }
+  ]
+}

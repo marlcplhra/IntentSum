@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Interact with Captcha",
+    "Enter provided Captcha code 'qYDYTg'",
+    "Focus on Verify Code button",
+    "Perform tap action on Verify Code button"
+  ],
+  "traj_id": "SINGLE-4186897802835052242.409-718.0930"
+}

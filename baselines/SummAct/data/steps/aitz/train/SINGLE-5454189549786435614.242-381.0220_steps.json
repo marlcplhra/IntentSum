@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Enter search term 'costco.com' in the current screen",
+    "Navigate to Google search results page for 'costco.com'",
+    "Find and click on the link related to 'Costco Wholesale'"
+  ],
+  "traj_id": "SINGLE-5454189549786435614.242-381.0220"
+}

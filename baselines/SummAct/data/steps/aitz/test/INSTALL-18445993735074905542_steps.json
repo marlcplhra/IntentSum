@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Install' app",
+    "Select 'VLC for Android'",
+    "Tap 'Install' button",
+    "Enter password/PIN if prompted"
+  ],
+  "traj_id": "INSTALL-18445993735074905542"
+}

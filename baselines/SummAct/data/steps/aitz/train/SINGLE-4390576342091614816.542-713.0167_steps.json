@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Deny access to device's location",
+    "Navigate to Best Buy homepage",
+    "View current deals on Best Buy website"
+  ],
+  "traj_id": "SINGLE-4390576342091614816.542-713.0167"
+}

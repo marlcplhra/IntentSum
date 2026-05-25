@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Access settings",
+    "Navigate to back up and sync settings",
+    "Configure back up options",
+    "Enable back up to specific email account",
+    "Optimize storage usage by removing originals",
+    "Manage notification preferences",
+    "View assistant card notifications",
+    "Search for photos in the app",
+    "Check if there are any existing photos",
+    "Take a new photo using the app's camera"
+  ],
+  "traj_id": "GOOGLE_APPS-6011928736074602844"
+}

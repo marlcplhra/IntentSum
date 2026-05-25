@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'What's a good restaurant in Chicago?'",
+    "Navigate to search results page",
+    "Scroll through search results"
+  ],
+  "traj_id": "GENERAL-7543274398654421819"
+}

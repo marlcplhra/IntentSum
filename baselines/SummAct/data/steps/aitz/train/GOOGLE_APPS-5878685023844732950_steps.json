@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate back to home screen",
+    "Open 'All apps' from app drawer",
+    "Find and open 'Settings'"
+  ],
+  "traj_id": "GOOGLE_APPS-5878685023844732950"
+}

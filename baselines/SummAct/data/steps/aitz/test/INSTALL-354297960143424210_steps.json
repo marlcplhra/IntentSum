@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'speed test' in Google",
+    "Open search results for 'speed test'",
+    "Select 'Speed Test by Ookla' from search results",
+    "Install Speed Test by Ookla",
+    "Open installed Speed Test by Ookla"
+  ],
+  "traj_id": "INSTALL-354297960143424210"
+}

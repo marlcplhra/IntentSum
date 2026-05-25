@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'Pandora - Music & Podcasts' in App Store",
+    "Click 'Install' button for 'Pandora - Music & Podcasts'",
+    "Wait for installation to complete",
+    "Locate and click 'Pandora - Music & Podcasts' icon on home screen",
+    "Enter username 'creator@yahoo.com' in login form",
+    "Enter password 'valuable' in login form",
+    "Submit login credentials"
+  ],
+  "traj_id": "INSTALL-11372707743961037090"
+}

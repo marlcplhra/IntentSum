@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Scroll through product list",
+    "Select 'Add to cart' option for Lenovo ThinkPad T570 Laptop",
+    "Proceed to view shopping cart",
+    "Complete task of adding item to cart and viewing it in cart"
+  ],
+  "traj_id": "WEB_SHOPPING-11800967173075177244"
+}

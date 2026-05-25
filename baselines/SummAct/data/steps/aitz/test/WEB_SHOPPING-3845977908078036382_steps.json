@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for specific product",
+    "View product details",
+    "Check reviews",
+    "Return to search results",
+    "Browse related products",
+    "Explore other categories",
+    "View gift cards",
+    "Access browsing history"
+  ],
+  "traj_id": "WEB_SHOPPING-3845977908078036382"
+}

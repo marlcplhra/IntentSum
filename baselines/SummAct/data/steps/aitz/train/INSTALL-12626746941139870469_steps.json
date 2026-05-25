@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open App Store",
+    "Search for 'Gboard'",
+    "Find Google LLC's app",
+    "Select 'Uninstall'"
+  ],
+  "traj_id": "INSTALL-12626746941139870469"
+}

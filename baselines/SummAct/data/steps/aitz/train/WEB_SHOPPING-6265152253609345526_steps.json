@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Scroll to top",
+    "Navigate to shopping cart page",
+    "Check shopping cart contents",
+    "Find 'Dell XPS' item in shopping cart",
+    "Select 'Dell XPS' item from shopping cart",
+    "Navigate to checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-6265152253609345526"
+}

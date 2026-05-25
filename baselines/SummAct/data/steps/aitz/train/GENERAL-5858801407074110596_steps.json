@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Google Shopping",
+    "Search for 'rent for 3 bedroom'",
+    "Navigate to first search result",
+    "Check availability at 'The Chelsea'",
+    "Estimate cost of 3 bedroom apartment rental in New York"
+  ],
+  "traj_id": "GENERAL-5858801407074110596"
+}

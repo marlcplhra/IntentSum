@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate back",
+    "Change search location from Las Vegas Strip to Home Screen",
+    "Type 'San Diego' as new search location",
+    "Perform search"
+  ],
+  "traj_id": "GENERAL-8313957039586065085"
+}

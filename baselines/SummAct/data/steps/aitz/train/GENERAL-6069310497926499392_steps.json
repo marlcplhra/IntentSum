@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open contacts app",
+    "Search for 'aaaaaaa'",
+    "Select contact 'aacfjab'",
+    "Check contact details",
+    "Navigate back from contact details",
+    "Open search bar",
+    "Type 'apps, web, and more...'",
+    "Scroll through options",
+    "Select 'Samsung Galaxy Phones on eBay'",
+    "Navigate away from Samsung Galaxy Phones on eBay",
+    "Open Uber application",
+    "Check application settings",
+    "Return to home screen",
+    "Perform Google search for 'news in the Philippines'"
+  ],
+  "traj_id": "GENERAL-6069310497926499392"
+}

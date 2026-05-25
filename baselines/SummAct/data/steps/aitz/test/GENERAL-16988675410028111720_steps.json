@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'how much does a 3 bedroom apartment'",
+    "Select location as 'Boston'",
+    "Navigate to results page",
+    "Check average rental price in Boston"
+  ],
+  "traj_id": "GENERAL-16988675410028111720"
+}

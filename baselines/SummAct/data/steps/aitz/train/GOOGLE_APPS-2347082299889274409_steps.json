@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate to top of screen again",
+    "Select 'On' option for vacation reply",
+    "Set start date for vacation reply as May 11, 2022",
+    "Confirm selection and activate vacation reply"
+  ],
+  "traj_id": "GOOGLE_APPS-2347082299889274409"
+}

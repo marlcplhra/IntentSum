@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Google Play' screen",
+    "Search for 'PUBG MOBILE'",
+    "Select 'PUBG MOBILE' from search results",
+    "Confirm installation of 'PUBG MOBILE'"
+  ],
+  "traj_id": "INSTALL-413845223808800829"
+}

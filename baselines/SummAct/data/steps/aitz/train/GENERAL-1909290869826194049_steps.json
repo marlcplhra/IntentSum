@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Access main menu",
+    "Select 'Settings'",
+    "Navigate to 'Passwords'"
+  ],
+  "traj_id": "GENERAL-1909290869826194049"
+}

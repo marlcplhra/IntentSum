@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Logitech product page",
+    "Enter search query for 'Logitech G Pro'",
+    "Perform search action",
+    "Select first result from search results",
+    "Complete search process"
+  ],
+  "traj_id": "WEB_SHOPPING-4673421656994636322"
+}

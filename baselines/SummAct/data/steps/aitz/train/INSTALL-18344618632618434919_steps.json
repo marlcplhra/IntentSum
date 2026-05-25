@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "open 'Spotify: Music and Podcasts' app",
+    "navigate to login screen",
+    "select 'log in without password'"
+  ],
+  "traj_id": "INSTALL-18344618632618434919"
+}

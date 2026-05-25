@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate to 'Settings'",
+    "Select account for settings",
+    "Navigate to 'Advanced'",
+    "Toggle 'Web Content'"
+  ],
+  "traj_id": "GOOGLE_APPS-1330659051567692981"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Dismiss welcome message",
+    "Navigate back to main screen",
+    "Access settings for email setup",
+    "Set up additional email account"
+  ],
+  "traj_id": "INSTALL-10763395581316281093"
+}

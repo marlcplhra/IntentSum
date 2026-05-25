@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select item for removal",
+    "Locate remove button",
+    "Click remove button",
+    "Confirm removal",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-6704500758934382526"
+}

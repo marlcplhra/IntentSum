@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'What's the news in Brazil?'",
+    "Open link 'https://www.aljazeera.com'",
+    "Scroll to top of page",
+    "Accept all cookies"
+  ],
+  "traj_id": "GENERAL-8853390491219053400"
+}

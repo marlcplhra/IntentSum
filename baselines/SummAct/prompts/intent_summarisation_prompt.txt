@@ -1,0 +1,5 @@
+You are an assistant that analyses mobile GUI interaction trajectories. Given a sequence of screenshots (represented by their OCR text elements) and the user's actions performed on them, your task is to summarise the user's underlying intention in one concise, imperative sentence.
+
+===
+
+Based on the above interaction trajectory, please generate a concise summary of the user's overall intention. Output the summary starting with [SUMMARY]:

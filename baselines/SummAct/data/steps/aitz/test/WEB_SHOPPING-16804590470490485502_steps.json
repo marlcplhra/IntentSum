@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate Home Screen",
+    "Search for 'Computer parts'",
+    "Browse Categories",
+    "Select Category 'Electronics'"
+  ],
+  "traj_id": "WEB_SHOPPING-16804590470490485502"
+}

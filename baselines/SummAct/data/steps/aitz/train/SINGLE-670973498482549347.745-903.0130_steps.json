@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Select first product",
+    "Add selected product to cart",
+    "Navigate to next product in search results",
+    "Select second product",
+    "Add selected product to cart",
+    "Navigate to shopping cart"
+  ],
+  "traj_id": "SINGLE-670973498482549347.745-903.0130"
+}

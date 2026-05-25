@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "View product page for 'dell xps'",
+    "Navigate back to search results",
+    "Select laptop model from search results",
+    "Add selected laptop model to shopping cart",
+    "Confirm action completion"
+  ],
+  "traj_id": "WEB_SHOPPING-14681010350348759595"
+}

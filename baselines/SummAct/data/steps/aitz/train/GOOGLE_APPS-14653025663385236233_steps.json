@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Select 'Primary' category",
+    "Navigate back after selecting 'Primary'",
+    "Confirm selection of 'Primary'"
+  ],
+  "traj_id": "GOOGLE_APPS-14653025663385236233"
+}

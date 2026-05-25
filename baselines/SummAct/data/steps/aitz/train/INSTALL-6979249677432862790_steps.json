@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Google Play Games'",
+    "Select 'Google Play Games' from search results",
+    "Check if 'Google Play Games' is up-to-date",
+    "If not updated, initiate update process",
+    "Install 'Google Play Games'"
+  ],
+  "traj_id": "INSTALL-6979249677432862790"
+}

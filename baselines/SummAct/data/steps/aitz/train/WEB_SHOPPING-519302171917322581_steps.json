@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate back to homepage",
+    "Search for 'Bose SoundLink Mini'",
+    "Select 'Bose SoundLink Mini' from search results",
+    "Add 'Bose SoundLink Mini' to shopping cart",
+    "Confirm addition of 'Bose SoundLink Mini' to shopping cart",
+    "Navigate to shopping cart page",
+    "Verify items in shopping cart",
+    "Remove all items from shopping cart",
+    "Confirm emptying of shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-519302171917322581"
+}

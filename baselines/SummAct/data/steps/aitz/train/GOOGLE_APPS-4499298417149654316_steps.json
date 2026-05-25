@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Find and open Play Store",
+    "Search for 'Reddit' in Play Store",
+    "Select Reddit app from search results",
+    "Tap Install button"
+  ],
+  "traj_id": "GOOGLE_APPS-4499298417149654316"
+}

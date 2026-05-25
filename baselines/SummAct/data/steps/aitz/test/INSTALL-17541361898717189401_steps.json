@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Search for 'pdf reader' in App Store",
+    "Select 'PDF Reader 2021'",
+    "Download and install 'PDF Reader 2021'",
+    "Open installed 'PDF Reader 2021'"
+  ],
+  "traj_id": "INSTALL-17541361898717189401"
+}

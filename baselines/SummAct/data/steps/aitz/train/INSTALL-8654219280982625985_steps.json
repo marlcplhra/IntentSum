@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and locate 'Play Store' app icon",
+    "Tap on 'Play Store' app icon",
+    "Search for 'Google Play Music'",
+    "Select 'Google Play Music'"
+  ],
+  "traj_id": "INSTALL-8654219280982625985"
+}

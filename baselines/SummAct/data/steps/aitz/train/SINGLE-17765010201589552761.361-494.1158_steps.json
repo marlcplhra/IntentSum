@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Select laptop model",
+    "Scroll to view details",
+    "View price information",
+    "Compare prices between models",
+    "Choose preferred laptop based on price and specifications",
+    "Navigate back to product listing",
+    "Select desired quantity for purchase",
+    "Add selected item to shopping cart"
+  ],
+  "traj_id": "SINGLE-17765010201589552761.361-494.1158"
+}

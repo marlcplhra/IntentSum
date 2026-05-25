@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to Google Search",
+    "Type 'walmart' in the search bar",
+    "Select 'walmart.com'"
+  ],
+  "traj_id": "SINGLE-16765891973471040981.408-593.0270"
+}

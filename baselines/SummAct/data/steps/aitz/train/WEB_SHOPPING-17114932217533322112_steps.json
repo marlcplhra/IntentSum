@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search 'beats solo 3'",
+    "Select 'Red - Brand New' option",
+    "Navigate back to top of page",
+    "Click 'Add to cart'"
+  ],
+  "traj_id": "WEB_SHOPPING-17114932217533322112"
+}

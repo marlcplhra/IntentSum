@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to main screen",
+    "Open browser app",
+    "Enter URL 'https://www.imtresidential.com/'",
+    "Search for 'IMT Lakeshore Lofts'",
+    "Select 'Studio'",
+    "Close current tab",
+    "Open new tab",
+    "Perform search for 'new hair product'"
+  ],
+  "traj_id": "GENERAL-8278081299225866106"
+}

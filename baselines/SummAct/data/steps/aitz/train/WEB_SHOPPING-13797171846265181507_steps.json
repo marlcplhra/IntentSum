@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter Verification Code",
+    "Navigate back to search results",
+    "Select First Result",
+    "Add Product to Cart"
+  ],
+  "traj_id": "WEB_SHOPPING-13797171846265181507"
+}

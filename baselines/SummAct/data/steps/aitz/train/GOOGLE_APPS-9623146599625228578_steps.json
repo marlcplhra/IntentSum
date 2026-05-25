@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to apps menu",
+    "Select Google Maps app"
+  ],
+  "traj_id": "GOOGLE_APPS-9623146599625228578"
+}

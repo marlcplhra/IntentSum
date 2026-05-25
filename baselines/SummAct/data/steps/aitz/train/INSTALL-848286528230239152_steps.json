@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Return to home screen",
+    "Search for 'uninstall' app",
+    "Select 'eBay Uninstaller' from search results",
+    "Confirm eBay uninstallation"
+  ],
+  "traj_id": "INSTALL-848286528230239152"
+}

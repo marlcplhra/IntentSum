@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Cart",
+    "Identify Item in Cart",
+    "Select Item for Deletion",
+    "Initiate Delete Action"
+  ],
+  "traj_id": "SINGLE-11880452701125533890.316-378.1142"
+}

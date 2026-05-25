@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Select search option",
+    "Enter 'mail' as search query",
+    "Tap on specific email conversation",
+    "Dismiss current action/screen",
+    "Navigate to another app (AliExpress)",
+    "Upgrade the system",
+    "Add new item(s) to shopping cart",
+    "Browse through category 'New children's items'",
+    "Explore trending products",
+    "Return to previous app",
+    "Perform voice command 'how do i get to the nearest mcdonald's'",
+    "Search for 'flights from nyc to sydney australia'"
+  ],
+  "traj_id": "GENERAL-4844123303659561597"
+}

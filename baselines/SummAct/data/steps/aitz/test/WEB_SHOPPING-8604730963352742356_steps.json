@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Open web shopping app",
+    "Navigate to homepage",
+    "Search for 'ENERGIZER'",
+    "Navigate to search results page",
+    "Filter results by 'Components & Storage'",
+    "Further filter results by 'CPUs / Processors'",
+    "Further filter results by 'Fans & PC Cooling'",
+    "Further filter results by 'Computer Accessories'",
+    "View details of 'triple fan cpu cooler'"
+  ],
+  "traj_id": "WEB_SHOPPING-8604730963352742356"
+}

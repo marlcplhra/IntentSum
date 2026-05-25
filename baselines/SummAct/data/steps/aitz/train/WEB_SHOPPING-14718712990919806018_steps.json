@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "View product details page for 'Razer BlackWidow V3 Mechanical Gaming Keyboard'",
+    "Add item 'Razer BlackWidow V3 Mechanical Gaming Keyboard' to shopping cart",
+    "Clear existing items from shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-14718712990919806018"
+}

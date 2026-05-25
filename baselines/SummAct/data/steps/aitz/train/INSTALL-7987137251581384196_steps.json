@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Chime – Mobile Banking' app",
+    "Select 'Chime – Mobile Banking'",
+    "Install 'Chime – Mobile Banking' (if not already installed)",
+    "Navigate to 'Login' screen within 'Chime – Mobile Banking'"
+  ],
+  "traj_id": "INSTALL-7987137251581384196"
+}

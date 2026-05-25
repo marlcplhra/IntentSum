@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open App",
+    "Navigate to Alarm Settings",
+    "Create New Alarm",
+    "Set Time for Alarm (4PM)",
+    "Confirm Alarm Creation"
+  ],
+  "traj_id": "GENERAL-9676004982621637938"
+}

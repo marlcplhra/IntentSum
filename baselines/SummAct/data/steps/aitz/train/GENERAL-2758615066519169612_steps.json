@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open browser app",
+    "Enter URL 'independent.co.uk/topic/nepal'",
+    "Perform search for entered URL",
+    "Click first result link",
+    "Navigate to new page",
+    "Scroll down until finding relevant content",
+    "Read content about Nepal",
+    "Find and click link related to Ecuador",
+    "Wait for new page to load",
+    "Locate and read information about Ecuador's capital"
+  ],
+  "traj_id": "GENERAL-2758615066519169612"
+}

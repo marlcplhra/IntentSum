@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Open App Drawer",
+    "Select 'Clock' app",
+    "Navigate to 'Stopwatch' mode within 'Clock'",
+    "Start Stopwatch"
+  ],
+  "traj_id": "INSTALL-10359321786454592371"
+}

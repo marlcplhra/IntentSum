@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to app store",
+    "Find 'Gmail' in the search results",
+    "Select 'Gmail'",
+    "Check for updates",
+    "Install latest version if available"
+  ],
+  "traj_id": "INSTALL-9426416148071397400"
+}

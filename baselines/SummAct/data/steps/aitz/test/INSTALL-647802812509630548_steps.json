@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open search for apps and games",
+    "Search for 'google sheets'",
+    "Select google sheets from search results",
+    "Initiate installation process",
+    "Complete installation of google sheets"
+  ],
+  "traj_id": "INSTALL-647802812509630548"
+}

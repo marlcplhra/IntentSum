@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Costco website",
+    "Access account section",
+    "Open shopping page",
+    "Focus on search bar",
+    "Enter 'bose' as search term",
+    "Select 'soundlink'"
+  ],
+  "traj_id": "SINGLE-11158276984453764646.849-948.0097"
+}

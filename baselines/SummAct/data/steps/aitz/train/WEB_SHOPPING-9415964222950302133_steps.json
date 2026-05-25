@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Best Buy website",
+    "Navigate to cart page",
+    "Find and select USB A to USB B product",
+    "Add selected product to cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-9415964222950302133"
+}

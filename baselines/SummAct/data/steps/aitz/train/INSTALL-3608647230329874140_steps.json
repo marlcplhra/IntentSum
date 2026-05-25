@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'DoorDash - Food Delivery' in App Store",
+    "Install 'DoorDash - Food Delivery' if it is not already installed",
+    "Open 'DoorDash - Food Delivery' after installation or upon existing installation",
+    "Navigate to the login screen within 'DoorDash - Food Delivery'"
+  ],
+  "traj_id": "INSTALL-3608647230329874140"
+}

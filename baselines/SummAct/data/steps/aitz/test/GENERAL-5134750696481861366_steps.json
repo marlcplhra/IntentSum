@@ -1,0 +1,21 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to search bar",
+    "Type 'weather in san francisco'",
+    "Perform SEARCH",
+    "Navigate back from results",
+    "Navigate to search bar again",
+    "Type 'average speed of a plane'",
+    "Perform SEARCH",
+    "Navigate back from results",
+    "Navigate to search bar once more",
+    "Type 'news in the philippines today 11'",
+    "Perform SEARCH",
+    "Navigate back from results",
+    "Navigate to News app",
+    "Navigate to search bar within News app",
+    "Type 'news in cambodia today'"
+  ],
+  "traj_id": "GENERAL-5134750696481861366"
+}

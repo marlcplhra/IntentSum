@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to product details",
+    "Confirm product is Bose SoundLink Color II",
+    "Check compatibility with Bose QuietComfort QC45",
+    "Verify shipping to Netherlands",
+    "Compare price with Amazon reference",
+    "Evaluate product features",
+    "Add to cart"
+  ],
+  "traj_id": "SINGLE-13684417374275856941.563-675.0550"
+}

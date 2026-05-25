@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Venmo'",
+    "Select 'Venmo' from search results",
+    "Navigate to Venmo installation page",
+    "Confirm installation of Venmo"
+  ],
+  "traj_id": "INSTALL-11613898207161401207"
+}

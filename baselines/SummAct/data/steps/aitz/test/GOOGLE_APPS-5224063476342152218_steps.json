@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Return to Home Screen",
+    "Navigate to Settings",
+    "Access 'General' settings",
+    "Toggle 'Events from Gmail'",
+    "Select email address 'dbwr.playstore.testing@gmail.com'",
+    "Navigate to 'Events' section",
+    "View 'Reminders'",
+    "Focus on 'More' option",
+    "Choose date 'Wednesday, May 11'"
+  ],
+  "traj_id": "GOOGLE_APPS-5224063476342152218"
+}

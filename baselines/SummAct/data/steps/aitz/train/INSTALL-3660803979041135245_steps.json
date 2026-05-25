@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'WhatsApp Messenger'",
+    "Select 'WhatsApp Messenger' from search results",
+    "Install 'WhatsApp Messenger' (if not already installed)",
+    "Navigate to 'WhatsApp Messenger' in App Drawer",
+    "Enter credentials for 'WhatsApp Messenger'"
+  ],
+  "traj_id": "INSTALL-3660803979041135245"
+}

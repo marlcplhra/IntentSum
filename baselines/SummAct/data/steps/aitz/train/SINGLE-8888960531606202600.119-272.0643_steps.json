@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open Amazon",
+    "Navigate to 'Beats Solo 3' product page",
+    "Change delivery location to Netherlands",
+    "Apply filters",
+    "View results",
+    "Switch applications to Chrome",
+    "Navigate to URL input field",
+    "Type 'walmart'"
+  ],
+  "traj_id": "SINGLE-8888960531606202600.119-272.0643"
+}

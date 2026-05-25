@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Browse products",
+    "Scroll through product details",
+    "Check price",
+    "Verify no import fees",
+    "Confirm shipping date",
+    "Note delivery location",
+    "Consider product condition",
+    "Evaluate guarantee",
+    "Read terms",
+    "Assess stock availability",
+    "Set quantity to 1",
+    "Add item to cart",
+    "Prepare for checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-17652331229444122008"
+}

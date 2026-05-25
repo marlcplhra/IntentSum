@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate back to top",
+    "Select 'Guarantee' option",
+    "Enter search parameters",
+    "Initiate hotel search"
+  ],
+  "traj_id": "GENERAL-6231058663043718170"
+}

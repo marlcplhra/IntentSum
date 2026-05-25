@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Settings",
+    "Navigate to Photos settings",
+    "Navigate to Backup and sync settings",
+    "Toggle off 'Back up device folders'",
+    "Navigate to Original quality option",
+    "Change upload size to 'Storage Saver'"
+  ],
+  "traj_id": "GOOGLE_APPS-8421376548999123525"
+}

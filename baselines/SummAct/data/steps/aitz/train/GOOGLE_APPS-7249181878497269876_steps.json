@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll up",
+    "Open 'Adobe Acrobat Reader: Edit PDF'",
+    "Navigate to login screen",
+    "Select 'forgot password'"
+  ],
+  "traj_id": "GOOGLE_APPS-7249181878497269876"
+}

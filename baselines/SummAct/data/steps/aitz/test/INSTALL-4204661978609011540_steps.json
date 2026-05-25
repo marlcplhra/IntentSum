@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Firefox Browser",
+    "Navigate to 'Tools' section",
+    "Select 'VPN & Proxy'",
+    "Initiate installation process for Mozilla VPN",
+    "Enter required information in the form"
+  ],
+  "traj_id": "INSTALL-4204661978609011540"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'Best Buy'",
+    "Enter search query",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-18028821156150644498"
+}

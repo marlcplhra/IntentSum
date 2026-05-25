@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate further to top of screen",
+    "Navigate even further to top of screen",
+    "Select 'Connect to data, services when roaming'",
+    "Complete task related to selected option"
+  ],
+  "traj_id": "GOOGLE_APPS-16473683532326420499"
+}

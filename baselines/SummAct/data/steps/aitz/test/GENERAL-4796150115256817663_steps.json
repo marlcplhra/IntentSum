@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'ho' in Google",
+    "Navigate to search results page",
+    "Select first result from search results"
+  ],
+  "traj_id": "GENERAL-4796150115256817663"
+}

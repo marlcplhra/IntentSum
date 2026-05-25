@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Google Apps",
+    "Navigate to Maps",
+    "Search for 'Is it going to rain this weekend?'",
+    "Scroll through search results",
+    "Click on link related to weather forecast",
+    "Check if there is any issue with synchronization"
+  ],
+  "traj_id": "GOOGLE_APPS-15672334048416601838"
+}

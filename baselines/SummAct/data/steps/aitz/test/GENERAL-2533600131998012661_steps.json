@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'weahter' app",
+    "Select 'Install'",
+    "Dismiss ad",
+    "Perform installation process",
+    "Complete task"
+  ],
+  "traj_id": "GENERAL-2533600131998012661"
+}

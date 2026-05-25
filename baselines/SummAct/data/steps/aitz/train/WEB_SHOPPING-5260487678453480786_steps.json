@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main page",
+    "Navigate to search bar",
+    "Focus search bar",
+    "Input 'tv stand'",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-5260487678453480786"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to product details page for 'Razer - Blade 15 Base - 15.6\"'",
+    "Verify product information",
+    "Check availability",
+    "Confirm price",
+    "Add item to cart"
+  ],
+  "traj_id": "SINGLE-13241941918780061912.225-242.0401"
+}

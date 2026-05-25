@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for capital of England",
+    "Select 'OK'",
+    "Navigate back to previous screen",
+    "Search for historical capitals of England",
+    "Select 'London'",
+    "View details about London",
+    "Request map of London"
+  ],
+  "traj_id": "GENERAL-8295372351382044347"
+}

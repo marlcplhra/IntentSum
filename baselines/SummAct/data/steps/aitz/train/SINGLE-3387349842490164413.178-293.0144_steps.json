@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Find search bar",
+    "Enter 'ebay.com' in search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-3387349842490164413.178-293.0144"
+}

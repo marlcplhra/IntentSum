@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll through recent notifications",
+    "Open YouTube notification",
+    "View details of YouTube notification",
+    "Mark YouTube notification as read"
+  ],
+  "traj_id": "GOOGLE_APPS-3932432307002833565"
+}

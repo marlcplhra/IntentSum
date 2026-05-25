@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find 'Settings' app",
+    "Open 'Settings' app",
+    "Access system settings",
+    "Locate 'Apps & notifications'",
+    "Select 'Install unknown apps'",
+    "Choose the default browser for installing APK files",
+    "Allow installation from this source",
+    "Return to previous screen",
+    "Search for the desired application in the Play Store",
+    "Tap on the search result matching the desired application",
+    "Click 'Install'"
+  ],
+  "traj_id": "INSTALL-10171312509430177331"
+}

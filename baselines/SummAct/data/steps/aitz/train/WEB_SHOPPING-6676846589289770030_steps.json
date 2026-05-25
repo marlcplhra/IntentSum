@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Clear shopping cart",
+    "Search for 'usb-c' products",
+    "Select the first 'usb-c' product",
+    "Add selected product to cart",
+    "Navigate to checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-6676846589289770030"
+}

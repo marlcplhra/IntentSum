@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Chrome App",
+    "Refresh current tab"
+  ],
+  "traj_id": "GOOGLE_APPS-10963097801362849235"
+}

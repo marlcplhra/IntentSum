@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Access main menu",
+    "Navigate to account management section",
+    "Initiate sign-in process",
+    "Cancel initial sign-in attempt",
+    "Reinitiate sign-in process"
+  ],
+  "traj_id": "INSTALL-7643629721277352726"
+}

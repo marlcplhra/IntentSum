@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll up",
+    "Reach 'Add to Cart' button",
+    "Click 'Add to Cart' button",
+    "Navigate to shopping cart"
+  ],
+  "traj_id": "SINGLE-2149409633150600068.530-622.0616"
+}

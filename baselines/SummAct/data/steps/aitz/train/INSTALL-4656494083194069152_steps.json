@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Lyft' in App Store",
+    "Install Lyft app",
+    "Open Lyft app",
+    "Enter email address 'deliberating@gmail.com'",
+    "Enter password 'preyed'"
+  ],
+  "traj_id": "INSTALL-4656494083194069152"
+}

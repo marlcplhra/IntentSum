@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to search page",
+    "Enter 'logitech g502' in search bar",
+    "Select 'Logitech G502 Lightspeed Wireless Gaming Mouse'",
+    "Add 'Logitech G502 Lightspeed Wireless Gaming Mouse' to cart",
+    "Navigate to cart page"
+  ],
+  "traj_id": "WEB_SHOPPING-13273782293823267223"
+}

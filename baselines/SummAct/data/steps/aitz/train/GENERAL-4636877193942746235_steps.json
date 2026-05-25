@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to Search bar",
+    "Type 'Where can I buy a nice beach umbrella?'",
+    "Submit search query",
+    "Browse search results"
+  ],
+  "traj_id": "GENERAL-4636877193942746235"
+}

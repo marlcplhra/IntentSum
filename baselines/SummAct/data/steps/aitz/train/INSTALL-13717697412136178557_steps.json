@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open McDonald's App",
+    "Navigate to 'Sign In' screen",
+    "Enter username 'copes@yahoo.com'",
+    "Enter password 'Rhenish'"
+  ],
+  "traj_id": "INSTALL-13717697412136178557"
+}

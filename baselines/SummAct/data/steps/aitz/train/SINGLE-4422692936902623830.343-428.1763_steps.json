@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Select product",
+    "Navigate to product details page",
+    "Verify product details",
+    "Check price and discounts",
+    "Confirm color",
+    "Check availability",
+    "Decide to purchase",
+    "Add product to cart"
+  ],
+  "traj_id": "SINGLE-4422692936902623830.343-428.1763"
+}

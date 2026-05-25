@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open search app",
+    "Type 'weather in Delhi'",
+    "Select search result for 'Weather in Delhi'"
+  ],
+  "traj_id": "GENERAL-2208157105686190950"
+}

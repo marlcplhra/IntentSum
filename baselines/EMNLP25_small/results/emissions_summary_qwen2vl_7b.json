@@ -1,0 +1,12 @@
+{
+  "total_energy_kwh": 0.0397829,
+  "corrected_emissions_kg_co2eq": 0.0188570954,
+  "corrected_emissions_g_co2eq": 18.8571,
+  "carbon_intensity_used_g_per_kwh": 474,
+  "num_inferences": 506,
+  "per_1k_inferences_g_co2eq": 37.27,
+  "base_model": "/data/zhanyirui/LLM/Qwen2-VL-7B-Instruct",
+  "adapter_path": "./qwen2-stage2-intent-final",
+  "input_file": "./results/stage1_results_test.json",
+  "output_file": "./results/stage2_predictions_test_5.11_3.json"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'good restaurant in [A]'",
+    "Navigate to map",
+    "Filter results by top rated",
+    "Filter results by dine-in",
+    "Select 'Odd Duck'",
+    "Switch applications to search engine",
+    "Enter query 'flights from Buenos aires to Helsinki'"
+  ],
+  "traj_id": "GENERAL-3872775240244109137"
+}

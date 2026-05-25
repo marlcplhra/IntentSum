@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to Walmart homepage",
+    "Search for 'Apple AirPods'",
+    "View product details of Apple AirPods",
+    "Compare price between Walmart and Amazon",
+    "Decide to spend less at Walmart",
+    "Close comparison tab (Amazon)",
+    "Navigate away from Walmart product page",
+    "Navigate to BestBuy homepage",
+    "Prepare to clear shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-9542355463327037214"
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Select 'Contacts'",
+    "Scroll Down",
+    "Find and Select 'Abdul Gaffar'",
+    "Open Contact Details",
+    "Type 'Gonail' in 'Name' Field",
+    "Type 'Photos' in 'Phone Number' Field",
+    "Type 'YouTube' in 'Email Address' Field",
+    "Search for 'speed of a train'"
+  ],
+  "traj_id": "GENERAL-6953063474466478281"
+}

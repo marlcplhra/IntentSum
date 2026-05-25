@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter query",
+    "Search for 'flights from chicago to london'",
+    "Select first result",
+    "Confirm selection",
+    "Refine search to 'flights from chicago to london'"
+  ],
+  "traj_id": "GENERAL-8479141793946491953"
+}

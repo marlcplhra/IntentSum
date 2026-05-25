@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open App Launcher",
+    "Select Chrome Browser",
+    "Enter 'target.com' in URL bar",
+    "Perform GO"
+  ],
+  "traj_id": "SINGLE-3788927803618483609.32-150.1172"
+}

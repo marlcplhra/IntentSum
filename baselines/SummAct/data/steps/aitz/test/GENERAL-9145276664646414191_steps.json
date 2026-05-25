@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'What's the latest news in cosmology'",
+    "Navigate to the News tab",
+    "Request permission to access device's location"
+  ],
+  "traj_id": "GENERAL-9145276664646414191"
+}

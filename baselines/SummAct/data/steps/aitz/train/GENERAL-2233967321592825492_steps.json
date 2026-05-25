@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Apps & Games' section",
+    "Search for 'Lyft App'",
+    "Select 'Lyft App'",
+    "Initiate installation process"
+  ],
+  "traj_id": "GENERAL-2233967321592825492"
+}

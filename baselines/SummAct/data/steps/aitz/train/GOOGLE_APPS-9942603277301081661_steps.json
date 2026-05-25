@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Google search",
+    "Search for 'news'",
+    "Navigate to first result page",
+    "Select 'News' category from results"
+  ],
+  "traj_id": "GOOGLE_APPS-9942603277301081661"
+}

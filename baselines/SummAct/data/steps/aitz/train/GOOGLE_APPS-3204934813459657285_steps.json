@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to Settings",
+    "Scroll down to find notification settings",
+    "Select 'None' for notification options"
+  ],
+  "traj_id": "GOOGLE_APPS-3204934813459657285"
+}

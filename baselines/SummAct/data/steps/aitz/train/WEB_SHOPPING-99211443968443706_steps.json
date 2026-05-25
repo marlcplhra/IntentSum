@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'apple airpods pro'",
+    "Select first result",
+    "Add selected item to cart",
+    "Navigate back to home screen",
+    "Find and click Checkout button"
+  ],
+  "traj_id": "WEB_SHOPPING-99211443968443706"
+}

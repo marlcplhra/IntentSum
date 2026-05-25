@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to sign in page",
+    "Enter email address",
+    "Enter password",
+    "Submit login form"
+  ],
+  "traj_id": "SINGLE-2063054494991583117.309-330.1718"
+}

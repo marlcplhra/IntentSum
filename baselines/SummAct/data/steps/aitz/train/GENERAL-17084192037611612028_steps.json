@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'what time is it in Los Angeles'",
+    "Navigate away from current search",
+    "Perform new search 'top rated seafood restaurant near'",
+    "Open results in Map view"
+  ],
+  "traj_id": "GENERAL-17084192037611612028"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to default screen",
+    "Open timer app",
+    "Set time for new alarm",
+    "Confirm setting the alarm"
+  ],
+  "traj_id": "GENERAL-6357508388235315054"
+}

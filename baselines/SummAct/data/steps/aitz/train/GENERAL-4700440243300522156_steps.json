@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'news in French Guiana'",
+    "Navigate to France 24 website",
+    "Select French language version",
+    "Browse through articles related to French Guiana"
+  ],
+  "traj_id": "GENERAL-4700440243300522156"
+}

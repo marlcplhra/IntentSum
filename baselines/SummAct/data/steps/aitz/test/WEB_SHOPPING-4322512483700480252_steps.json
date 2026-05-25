@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to product options",
+    "Select price range ($1,049.00 - $1,389.00)",
+    "View specific laptop model (ASUS TUF A15 Gaming)",
+    "Check device screen size (15.6\\\" FHD 144Hz)",
+    "Examine processor type (AMD Ryzen 7 4800...)",
+    "Note shipping time (3+ days)"
+  ],
+  "traj_id": "WEB_SHOPPING-4322512483700480252"
+}

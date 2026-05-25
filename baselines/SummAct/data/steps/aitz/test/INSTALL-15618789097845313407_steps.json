@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Search for apps &...' page",
+    "Enter 'apps & games' in the search bar",
+    "Find and select 'Indeed Job Search App'",
+    "Launch the Indeed Job Search App"
+  ],
+  "traj_id": "INSTALL-15618789097845313407"
+}

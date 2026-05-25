@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open web browser",
+    "Navigate to search page",
+    "Search for 'capital of venezuela'",
+    "Scroll down",
+    "Perform another search for 'best pizza restaurants'",
+    "Navigate to Maps app"
+  ],
+  "traj_id": "GENERAL-17285219861897171022"
+}

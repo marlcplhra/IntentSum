@@ -1,0 +1,23 @@
+{
+  "steps": [
+    "Search for 'womens shoes'",
+    "Navigate away from women's shoes",
+    "Search for 'paper'",
+    "Navigate away from paper",
+    "Search for 'lo! doils'",
+    "Navigate away from lo! doils",
+    "Search for 'face mask'",
+    "Navigate away from face masks",
+    "Search for 'toilet paper'",
+    "Navigate away from toilet paper",
+    "Search for 'aintendo swite'",
+    "Navigate away from Nintendo Switch",
+    "Search for 'christmas decorations'",
+    "Navigate away from Christmas decorations",
+    "Resume previous search ('apple airpods')",
+    "Select first result in search results",
+    "Scroll to view more options",
+    "Click 'Add to cart'"
+  ],
+  "traj_id": "WEB_SHOPPING-17777050384677106997"
+}

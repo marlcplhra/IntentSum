@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to App Store",
+    "Search for 'Duolingo'",
+    "Select Duolingo from search results",
+    "Initiate installation process",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-7394744828170031089"
+}

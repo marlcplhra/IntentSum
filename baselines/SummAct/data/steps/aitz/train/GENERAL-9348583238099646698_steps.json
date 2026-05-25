@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main screen",
+    "Navigate to search bar",
+    "Type 'hotels' as query",
+    "Select location 'Los Angeles'",
+    "Submit search request"
+  ],
+  "traj_id": "GENERAL-9348583238099646698"
+}

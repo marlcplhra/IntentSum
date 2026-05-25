@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Agree to Google Terms of Service",
+    "Agree to Google Chrome and Chrome OS Additional Terms of Service",
+    "Allow Google to collect usage statistics and crash reports",
+    "Enable syncing of passwords, history, and other data across devices",
+    "Opt-in for personalized experience based on browsing history"
+  ],
+  "traj_id": "SINGLE-11642599480238082861.566-625.0379"
+}

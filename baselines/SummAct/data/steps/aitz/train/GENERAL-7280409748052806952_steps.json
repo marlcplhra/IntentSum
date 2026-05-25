@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open Google search",
+    "Input 'flights from barcelona to boston'",
+    "Select option 'Flights'"
+  ],
+  "traj_id": "GENERAL-7280409748052806952"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Browse through product details",
+    "Reach top of screen",
+    "Reach top of screen again",
+    "Reach 'Add to Cart' button",
+    "Add item to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-3027312962342791655"
+}

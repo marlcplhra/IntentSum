@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Open 'Walmart' app",
+    "Navigate to home screen",
+    "Search for store location",
+    "Select 'Mountain View Store'",
+    "View store details",
+    "Check store hours",
+    "Find specific store hour (8AM OPM Wed)",
+    "Place an order",
+    "Enter phone number (65D 917 079G)",
+    "Specify pickup location (Welmart)",
+    "Choose delivery/pickup time",
+    "Browse categories (Electronics, Toys., Furniture)",
+    "Narrow search results (Serving 94040)"
+  ],
+  "traj_id": "SINGLE-8997692827435156094.1096-1210.0081"
+}

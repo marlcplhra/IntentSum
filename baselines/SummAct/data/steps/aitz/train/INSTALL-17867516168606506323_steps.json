@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Install Reddit App",
+    "Launch Reddit App",
+    "Navigate to Login Screen",
+    "Select Forgot Password Option"
+  ],
+  "traj_id": "INSTALL-17867516168606506323"
+}

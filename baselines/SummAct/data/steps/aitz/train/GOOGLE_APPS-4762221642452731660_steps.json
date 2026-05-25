@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to 'Google Play Store'",
+    "Search for 'Adobe Acrobat Reader: Edit PDF' in Google Play Store",
+    "Select 'Adobe Acrobat Reader: Edit PDF' from search results",
+    "Tap 'Install' button",
+    "Confirm installation if prompted",
+    "Wait for download and installation to complete"
+  ],
+  "traj_id": "GOOGLE_APPS-4762221642452731660"
+}

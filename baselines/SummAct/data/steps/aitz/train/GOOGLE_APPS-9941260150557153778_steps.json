@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Adobe Acrobat' in applications",
+    "Install Adobe Acrobat Reader: Edit PDF if it is not already installed",
+    "Navigate to Adobe Acrobat Reader: Edit PDF",
+    "Enter credentials to log in"
+  ],
+  "traj_id": "GOOGLE_APPS-9941260150557153778"
+}

@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open App Store",
+    "Search for 'Calculator'",
+    "Select Calculator app from search results",
+    "Click 'Install' button",
+    "Confirm installation",
+    "Wait for installation to complete",
+    "Open newly installed Calculator app"
+  ],
+  "traj_id": "INSTALL-9469085958674345118"
+}

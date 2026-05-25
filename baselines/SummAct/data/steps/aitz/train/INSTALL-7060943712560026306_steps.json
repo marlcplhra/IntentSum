@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Messenger Lite'",
+    "Select 'Messenger Lite' from search results",
+    "Check if 'Messenger Lite' is already installed",
+    "If not installed, initiate installation process",
+    "Navigate to 'Install' button",
+    "Click 'Install'"
+  ],
+  "traj_id": "INSTALL-7060943712560026306"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Gmail",
+    "Navigate to search bar",
+    "Type email address 'tau.maisiebrenna.1654798856750@gmail.com'",
+    "Perform search"
+  ],
+  "traj_id": "GOOGLE_APPS-4173438114797685799"
+}

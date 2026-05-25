@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to Alarm screen",
+    "Select hour '10'",
+    "Confirm setting the alarm"
+  ],
+  "traj_id": "GENERAL-3395589326614424682"
+}

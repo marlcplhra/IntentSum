@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Nike website",
+    "Navigate to homepage",
+    "Search for 'Nike'",
+    "Select 'Canada' as location",
+    "Navigate to product category page ('Running Shoes')",
+    "Filter results based on 'Best Sellers'"
+  ],
+  "traj_id": "WEB_SHOPPING-1023788982066113222"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'good french restaurants'",
+    "Select top rated French restaurants",
+    "Navigate to Taco Bell website",
+    "View Taco Bell menu"
+  ],
+  "traj_id": "GENERAL-9244816703433605567"
+}

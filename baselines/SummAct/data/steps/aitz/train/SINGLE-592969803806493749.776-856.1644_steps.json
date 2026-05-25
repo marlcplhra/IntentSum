@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to search results page",
+    "Select second search result item",
+    "Click 'Add to Cart' button for selected item"
+  ],
+  "traj_id": "SINGLE-592969803806493749.776-856.1644"
+}

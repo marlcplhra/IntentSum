@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Find and click 'Account & Lists'",
+    "Find and click 'Your Account'",
+    "Find and click 'Sign in' if not already signed in",
+    "Enter correct credentials for signing in",
+    "Click 'Sign In' button after entering credentials",
+    "Find and click 'Go to Your Account' link",
+    "Find and click 'Shopping Cart' option",
+    "Check items in the shopping cart",
+    "Find and click 'Empty Shopping Cart' button"
+  ],
+  "traj_id": "WEB_SHOPPING-2664167635635102004"
+}

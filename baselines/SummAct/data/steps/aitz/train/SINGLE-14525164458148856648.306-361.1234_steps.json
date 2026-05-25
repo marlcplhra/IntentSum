@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Best Buy website",
+    "Navigate to store locator page",
+    "Enter 'San Francisco' as location",
+    "Select city 'San Francisco'",
+    "Search for nearby stores"
+  ],
+  "traj_id": "SINGLE-14525164458148856648.306-361.1234"
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Search for 'Contacts' or similar",
+    "Select 'Contacts'"
+  ],
+  "traj_id": "GOOGLE_APPS-8423925510417296921"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Browser",
+    "Navigate Home Screen",
+    "Find URL Bar",
+    "Type 'yahoo.com'",
+    "Perform Enter"
+  ],
+  "traj_id": "GOOGLE_APPS-3020493379477589084"
+}

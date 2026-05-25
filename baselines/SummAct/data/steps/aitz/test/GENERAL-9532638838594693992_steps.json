@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter search query",
+    "Refine search query 'argentina'",
+    "Navigate to Al Jazeera website for Argentina news",
+    "Read Argentina news headlines and articles",
+    "Return to initial search page",
+    "Change search query to 'hotels in paris'"
+  ],
+  "traj_id": "GENERAL-9532638838594693992"
+}

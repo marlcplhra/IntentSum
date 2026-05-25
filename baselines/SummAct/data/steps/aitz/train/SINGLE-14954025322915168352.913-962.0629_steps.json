@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select laptop model",
+    "Navigate back to top of page",
+    "Verify product details",
+    "Complete task"
+  ],
+  "traj_id": "SINGLE-14954025322915168352.913-962.0629"
+}

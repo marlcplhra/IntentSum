@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Razer Huntsman' in web shop",
+    "Select the first Razer Huntsman product from search results",
+    "Add selected Razer Huntsman product to shopping cart",
+    "Navigate to Checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-10125820875443686728"
+}

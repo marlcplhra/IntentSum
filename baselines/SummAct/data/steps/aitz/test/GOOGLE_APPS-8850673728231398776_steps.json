@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Events' tab",
+    "Select specific day in calendar view",
+    "Open task with ID X (where X is the actual task id)",
+    "Mark task as complete"
+  ],
+  "traj_id": "GOOGLE_APPS-8850673728231398776"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Google AMP page",
+    "Enter 'newegg' in the search bar",
+    "Perform search for 'macbook pro'",
+    "Select the top suggested result"
+  ],
+  "traj_id": "SINGLE-5552698871263375565.342-403.1429"
+}

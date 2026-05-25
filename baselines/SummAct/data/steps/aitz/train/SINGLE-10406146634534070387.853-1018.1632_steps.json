@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Add item to cart",
+    "Navigate to cart page",
+    "Open task complete screen"
+  ],
+  "traj_id": "SINGLE-10406146634534070387.853-1018.1632"
+}

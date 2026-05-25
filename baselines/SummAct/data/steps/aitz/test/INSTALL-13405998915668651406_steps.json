@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'PlayWell'",
+    "Select 'PlayWell' from search results",
+    "Navigate to app details page",
+    "Check app information",
+    "Confirm installation",
+    "Start downloading/installation process"
+  ],
+  "traj_id": "INSTALL-13405998915668651406"
+}

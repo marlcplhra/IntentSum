@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'macbook'",
+    "Select first result",
+    "Add selected item to cart",
+    "Navigate back to cart page"
+  ],
+  "traj_id": "WEB_SHOPPING-14748683482045677551"
+}

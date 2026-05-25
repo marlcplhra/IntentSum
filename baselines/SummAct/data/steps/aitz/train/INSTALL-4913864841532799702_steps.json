@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open 'Gmail' App",
+    "Install 'Gmail' App (if not already installed)",
+    "Navigate to Login Screen",
+    "Select 'Forget Password'"
+  ],
+  "traj_id": "INSTALL-4913864841532799702"
+}

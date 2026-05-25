@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Amazon Blink Wi-Fi Video, Doorbell'",
+    "Attempt to add selected product to cart",
+    "Navigate to checkout page after adding product to cart",
+    "Proceed to browse other products for further purchase"
+  ],
+  "traj_id": "SINGLE-8676466999414056172.742-959.0602"
+}

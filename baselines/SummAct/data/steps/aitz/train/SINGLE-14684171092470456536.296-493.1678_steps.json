@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Costco homepage",
+    "Access search functionality",
+    "Enter 'bose' in the search bar",
+    "Enter 'quitecomfort 35' in the search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-14684171092470456536.296-493.1678"
+}

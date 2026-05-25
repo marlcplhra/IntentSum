@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open Reddit app",
+    "Input 'what's on reddit' as search query"
+  ],
+  "traj_id": "GENERAL-3589693372918281496"
+}

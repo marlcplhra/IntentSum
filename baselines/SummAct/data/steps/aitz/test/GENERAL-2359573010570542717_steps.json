@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Incognito Mode",
+    "Navigate to Home Screen",
+    "Tap 'New Tab'",
+    "Read Information about Private Browsing"
+  ],
+  "traj_id": "GENERAL-2359573010570542717"
+}

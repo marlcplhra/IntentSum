@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Washington, D.C.' from search results",
+    "Navigate to next result for 'Washington, D.C.'",
+    "Confirm selection"
+  ],
+  "traj_id": "GENERAL-3727618966894081906"
+}

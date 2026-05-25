@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Start shopping",
+    "Navigate to search page",
+    "Enter query 'Apple MacBook'",
+    "Select product 'Apple MacBook'",
+    "Add selected product to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-12028124159112331898"
+}

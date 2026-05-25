@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'flipkart' in search bar",
+    "Select 'Flipkart Online Shopping App'",
+    "Check if 'Flipkart Online Shopping App' is already installed",
+    "If not installed, initiate installation process",
+    "After installation, launch 'Flipkart Online Shopping App'"
+  ],
+  "traj_id": "INSTALL-8255472721995464001"
+}

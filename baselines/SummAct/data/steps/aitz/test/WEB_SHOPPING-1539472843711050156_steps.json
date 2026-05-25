@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Newegg' website",
+    "Enter email address for sign in",
+    "Request one-time sign in code",
+    "Wait for one-time sign in code"
+  ],
+  "traj_id": "WEB_SHOPPING-1539472843711050156"
+}

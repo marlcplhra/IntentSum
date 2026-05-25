@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open Amazon app",
+    "Navigate to home screen",
+    "Search 'Deals'",
+    "Browse 'Amazon Basics'",
+    "View 'Best Sellers'",
+    "Change location to 'Singapore'",
+    "Type search query 'best rated wireless headphones'"
+  ],
+  "traj_id": "WEB_SHOPPING-14362462825671054097"
+}

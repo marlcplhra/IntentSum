@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open map application",
+    "Navigate to search screen",
+    "Enter query 'good pizza restaurants'",
+    "Refine query to 'good pizza restaurants near me'"
+  ],
+  "traj_id": "GENERAL-9580808470521992755"
+}

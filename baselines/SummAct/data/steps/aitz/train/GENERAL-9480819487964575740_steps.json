@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Marvel app",
+    "Navigate to Werewolf by Night MCU page",
+    "Close Marvel app",
+    "Open Google search engine",
+    "Type 'what time is it in Tokyo' query",
+    "Perform SEARCH"
+  ],
+  "traj_id": "GENERAL-9480819487964575740"
+}

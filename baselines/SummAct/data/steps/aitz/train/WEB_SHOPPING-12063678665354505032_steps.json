@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'Target'",
+    "Select store location",
+    "Navigate to search bar",
+    "Enter query 'gaming chair'"
+  ],
+  "traj_id": "WEB_SHOPPING-12063678665354505032"
+}

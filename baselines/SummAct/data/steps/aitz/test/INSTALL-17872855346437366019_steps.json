@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Google Play Games'",
+    "Select 'Google Play Games' from search results",
+    "Initiate installation process of 'Google Play Games'",
+    "Confirm installation of 'Google Play Games'"
+  ],
+  "traj_id": "INSTALL-17872855346437366019"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Inbox",
+    "Select specific email",
+    "Dismiss attachments/images",
+    "Access more options for selected email",
+    "Delete selected email"
+  ],
+  "traj_id": "GOOGLE_APPS-8830245697271045449"
+}

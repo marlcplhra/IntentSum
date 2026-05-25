@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Open Google Apps",
+    "Navigate to Gmail",
+    "Read email subject 'Re:A new device is contributing to your Location History'",
+    "Navigate back from email",
+    "Navigate to Google Location History",
+    "Confirm notification about new device contribution to location history",
+    "Dismiss notification",
+    "Read message 'Hi Sanah You generously turned on Location History for you.'",
+    "Read message 'mc' (assuming it's part of the conversation)",
+    "Read message 'BUT Re:A new device is contributing to your Location History,'",
+    "Read message 'BUT is a very nice car.'",
+    "Close Google Location History"
+  ],
+  "traj_id": "GOOGLE_APPS-16161924256605686533"
+}

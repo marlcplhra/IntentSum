@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scrolling up to view more content",
+    "Scrolling up further to find specific content",
+    "Selecting 'Checkout'",
+    "Confirming checkout action"
+  ],
+  "traj_id": "WEB_SHOPPING-2455676095620292238"
+}

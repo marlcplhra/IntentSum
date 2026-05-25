@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select shipping method",
+    "Confirm order details",
+    "Choose store location",
+    "Search for help"
+  ],
+  "traj_id": "SINGLE-14770929949677180879.613-692.1724"
+}

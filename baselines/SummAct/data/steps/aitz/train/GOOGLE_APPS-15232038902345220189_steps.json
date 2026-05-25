@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Open settings menu",
+    "Select 'Network & Internet'",
+    "Toggle Airplane Mode"
+  ],
+  "traj_id": "GOOGLE_APPS-15232038902345220189"
+}

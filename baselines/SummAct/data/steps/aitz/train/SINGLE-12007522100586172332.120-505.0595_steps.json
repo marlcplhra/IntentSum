@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate back to home screen",
+    "Open browser app",
+    "Enter 'chrome' in the app launcher",
+    "Launch Chrome app",
+    "Go to URL input field",
+    "Type 'newegg'"
+  ],
+  "traj_id": "SINGLE-12007522100586172332.120-505.0595"
+}

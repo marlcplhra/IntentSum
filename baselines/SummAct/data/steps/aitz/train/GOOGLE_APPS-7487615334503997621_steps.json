@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to search results page",
+    "Search for 'Chime' in app store",
+    "Select 'Chime – Mobile Banking'",
+    "Install Chime – Mobile Banking (if not already installed)",
+    "Launch Chime – Mobile Banking"
+  ],
+  "traj_id": "GOOGLE_APPS-7487615334503997621"
+}

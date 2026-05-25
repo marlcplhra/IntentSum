@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Navigate to Pizza Menu",
+    "Search for Closest Papa John's Location",
+    "View Special Offers and Prices",
+    "Check Wings Prices",
+    "Find Contact Information",
+    "Locate Nearby Stores/Restaurants",
+    "Explore Delivery Options",
+    "Browse Other Categories",
+    "Switch Applications",
+    "Search for 'tote bag'"
+  ],
+  "traj_id": "GENERAL-5403997372438098850"
+}

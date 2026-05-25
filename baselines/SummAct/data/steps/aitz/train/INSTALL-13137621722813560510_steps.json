@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Nova Launcher' app",
+    "Open 'Nova Launcher' app",
+    "Check if 'Nova Launcher' is installed",
+    "Install 'Nova Launcher' if not installed",
+    "Navigate to login screen of 'Nova Launcher'",
+    "Select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-13137621722813560510"
+}

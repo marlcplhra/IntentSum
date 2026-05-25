@@ -1,0 +1,172 @@
+[
+    {
+        "trajectory_id": "GENERAL-9141341519572206651",
+        "gold_intent": "Search for flights from Buenos aires to Seoul",
+        "step_summaries": [
+            {
+                "step_id": 0,
+                "summary": "User searched for directions to the nearest Starbucks.\nUser is looking for driving directions to Starbucks.\nUser is using Google Maps for navigation."
+            },
+            {
+                "step_id": 1,
+                "summary": "User clicked on the 'X' button to clear the search query."
+            },
+            {
+                "step_id": 2,
+                "summary": "User viewed search history.\nUser cleared search history.\nUser searched for flights from Buenos Aires to Seoul."
+            },
+            {
+                "step_id": 3,
+                "summary": "flights from Buenos Aires to Seoul\nflights from Buenos Aires to Seoul South Korea\nflights from Buenos Aires to Seoul Korea"
+            },
+            {
+                "step_id": 4,
+                "summary": "flights from Buenos Aires to Seoul\nsearch for flights from Buenos Aires to Seoul\nselect flights from Buenos Aires to Seoul\nview flight options for Buenos Aires to Seoul\nselect flights from Buenos Aires to Seoul on Google Flights"
+            },
+            {
+                "step_id": 5,
+                "summary": "flights from Buenos aires to Seoul\nMon, Nov 14\nMon, Nov 28\nEconomy\nRound trip\nLow emissions\nfrom $2,462\nMultiple airlines\n2d 0h+\nLATAM\n2d 9h+\nLufthansa\n1d 5h+\nShow flights"
+            }
+        ]
+    },
+    {
+        "trajectory_id": "GENERAL-9871870763143576764",
+        "gold_intent": "What is the capital of India?",
+        "step_summaries": [
+            {
+                "step_id": 0,
+                "summary": "User tapped on the 'CLOSE' button."
+            },
+            {
+                "step_id": 1,
+                "summary": "User viewed search history.\nUser searched for \"the capital of chile\".\nUser searched for \"how do i get to the nearest home depot?\".\nUser searched for \"what's on reddit this week\".\nUser searched for \"how do i get to the nearest subway?\"."
+            },
+            {
+                "step_id": 2,
+                "summary": "User typed \"the capital of India\" into the search bar."
+            },
+            {
+                "step_id": 3,
+                "summary": "- User searched for \"What is the capital of India?\"\n- User selected the search suggestion \"what is the capital of India answer\""
+            },
+            {
+                "step_id": 4,
+                "summary": "- The user searched for \"what is the capital of India answer.\"\n- The user clicked on the search result for New Delhi.\n- The user viewed the information about New Delhi, the capital of India."
+            },
+            {
+                "step_id": 5,
+                "summary": "User searched for \"what is the capital of India answer.\"\nUser viewed the search results for the capital of India.\nUser selected the search result for New Delhi, the capital of India."
+            }
+        ]
+    },
+    {
+        "trajectory_id": "GENERAL-18158900732472387994",
+        "gold_intent": "What's the weather like in Mexico City?",
+        "step_summaries": [
+            {
+                "step_id": 0,
+                "summary": "User viewed the home screen of their mobile device."
+            },
+            {
+                "step_id": 1,
+                "summary": "User searched for flights on Google."
+            },
+            {
+                "step_id": 2,
+                "summary": "User searched for \"weather like in Mexico City\" on Google."
+            },
+            {
+                "step_id": 3,
+                "summary": "User searched for \"weather like in Mexico City\" in the Google search bar."
+            },
+            {
+                "step_id": 4,
+                "summary": "weather like in Mexico City\nweather like in Mexico City right now\nweather like in Mexico City today\nweather in Mexico City\nweather in Mexico City today\nweather in Mexico City september"
+            },
+            {
+                "step_id": 5,
+                "summary": "- User searched for \"weather like in Mexico City.\"\n- User selected the search suggestion \"weather like in Mexico City today.\""
+            },
+            {
+                "step_id": 6,
+                "summary": "- User searched for \"weather like in Mexico City.\"\n- User viewed the current weather in Mexico City.\n- User selected the \"No thanks\" option to not add weather to their Home screen."
+            },
+            {
+                "step_id": 7,
+                "summary": "- User searched for \"weather like in Mexico City.\"\n- User viewed the weather forecast for Mexico City.\n- User selected the \"No thanks\" option to not add weather to their Home screen."
+            }
+        ]
+    },
+    {
+        "trajectory_id": "GENERAL-8033145565587167888",
+        "gold_intent": "Check the settings for the Google Play Books app",
+        "step_summaries": [
+            {
+                "step_id": 0,
+                "summary": "- User tapped on the Chrome app icon.\n- User is about to open a new tab in Chrome."
+            },
+            {
+                "step_id": 1,
+                "summary": "- User tapped on the Chrome app icon.\n- User is about to open a new tab in Chrome."
+            },
+            {
+                "step_id": 2,
+                "summary": "- User tapped on the Chrome app icon.\n- User is about to open a new tab in Chrome."
+            },
+            {
+                "step_id": 3,
+                "summary": "- User viewed the app drawer.\n- User selected the 'Play Store' app."
+            },
+            {
+                "step_id": 4,
+                "summary": "User searched for movies and TV shows.\nUser is in the 'Movies' section.\nUser is viewing early access movies and more.\nUser is in the 'Most popular movies' section.\nUser is viewing recommended movies for them."
+            },
+            {
+                "step_id": 5,
+                "summary": "User tapped on the 'Settings' option in the app's menu."
+            },
+            {
+                "step_id": 6,
+                "summary": "User opened the settings menu.\nUser selected the 'Settings' option.\nUser is currently viewing the 'Playback' section of the settings."
+            },
+            {
+                "step_id": 7,
+                "summary": "User viewed settings for the 'Movies & TV' app.\nUser tapped on 'Enable binge-watching' option.\nUser tapped on 'About your library' option.\nUser tapped on 'About your watchlist' option.\nUser tapped on 'About new offers' option.\nUser tapped on 'Use Play Movies & TV on another device' option.\nUser tapped on 'Finish setting up a Roku or smart TV' option.\nUser tapped on 'Streaming on mobile networks' option."
+            }
+        ]
+    },
+    {
+        "trajectory_id": "GENERAL-3395589326614424682",
+        "gold_intent": "Set an alarm for 10am",
+        "step_summaries": [
+            {
+                "step_id": 0,
+                "summary": "User tapped on the Chrome app icon."
+            },
+            {
+                "step_id": 1,
+                "summary": "User tapped on the Chrome app icon."
+            },
+            {
+                "step_id": 2,
+                "summary": "- User tapped on the Clock app.\n- User opened the Clock app's menu.\n- User selected 'Create new alarm' from the menu."
+            },
+            {
+                "step_id": 3,
+                "summary": "User selected the '10' hour on the clock.\nUser set the alarm for 10:00 AM.\nUser tapped the 'OK' button to confirm the alarm time."
+            },
+            {
+                "step_id": 4,
+                "summary": "User set the alarm for 10:00 AM."
+            },
+            {
+                "step_id": 5,
+                "summary": "- User set an alarm for 10:00 AM.\n- User selected the 'OK' button to confirm the alarm time."
+            },
+            {
+                "step_id": 6,
+                "summary": "Alarm set for 2 hours and 56 minutes from now.\nAlarm set for 10:00 AM.\nAlarm set for Monday to Friday.\nAlarm set for Sunday and Saturday.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:00 AM.\nAlarm set for 10:0"
+            }
+        ]
+    }
+]

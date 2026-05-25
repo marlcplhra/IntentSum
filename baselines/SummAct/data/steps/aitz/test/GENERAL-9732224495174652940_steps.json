@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate further to top of screen",
+    "Navigate even further to top of screen",
+    "Accept permission request",
+    "Complete task"
+  ],
+  "traj_id": "GENERAL-9732224495174652940"
+}

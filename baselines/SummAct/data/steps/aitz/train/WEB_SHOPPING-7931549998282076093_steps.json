@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to sign in page",
+    "Enter login credentials",
+    "Submit login form",
+    "Navigate to homepage after successful login",
+    "Perform search 'beats solo 3'",
+    "Select first search result",
+    "Add selected product to cart",
+    "Proceed to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-7931549998282076093"
+}

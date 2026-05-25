@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open News App",
+    "Navigate to US News Section",
+    "Search for 'USS Ronald Reagan'",
+    "Expand search results to include all categories"
+  ],
+  "traj_id": "GENERAL-8513887153338807495"
+}

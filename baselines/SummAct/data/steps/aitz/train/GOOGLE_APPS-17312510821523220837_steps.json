@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Apps and Games' section",
+    "Search for 'Truecaller'",
+    "Select search result 'Truecaller'",
+    "Install Truecaller (if not already installed)",
+    "Open installed Truecaller app"
+  ],
+  "traj_id": "GOOGLE_APPS-17312510821523220837"
+}

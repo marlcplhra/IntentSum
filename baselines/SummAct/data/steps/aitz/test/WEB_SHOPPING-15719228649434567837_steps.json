@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Initiate search",
+    "Enter query 'LABOR'",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-15719228649434567837"
+}

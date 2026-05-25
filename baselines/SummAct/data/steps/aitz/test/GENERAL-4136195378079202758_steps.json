@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find 'Chrome' app",
+    "Open 'Chrome' app",
+    "Create new incognito tab"
+  ],
+  "traj_id": "GENERAL-4136195378079202758"
+}

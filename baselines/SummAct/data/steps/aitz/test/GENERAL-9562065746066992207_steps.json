@@ -1,0 +1,18 @@
+{
+  "steps": [
+    "Navigate to 'Overview'",
+    "Explore 'Locations'",
+    "Browse through 'Menu'",
+    "Find 'Hot Coffees'",
+    "Select 'Apple Crisp Macchiato'",
+    "Read description",
+    "Scroll further for more details",
+    "Pause reading",
+    "Resume reading",
+    "Understand layering details",
+    "Navigate back to main menu",
+    "Find 'Hot Teas'",
+    "Select 'Chai Latte'"
+  ],
+  "traj_id": "GENERAL-9562065746066992207"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Google website",
+    "Navigate to World Atlas page",
+    "Search for 'What is the capital of the Dominican Republic'",
+    "View search results",
+    "Select specific result",
+    "Check news related to the Dominican Republic"
+  ],
+  "traj_id": "GENERAL-8170934274871828157"
+}

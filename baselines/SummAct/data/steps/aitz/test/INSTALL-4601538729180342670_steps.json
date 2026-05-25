@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'google drive'",
+    "Navigate to Google Drive",
+    "Find and click 'Install' button",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-4601538729180342670"
+}

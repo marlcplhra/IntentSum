@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Open web shop",
+    "Navigate to home screen",
+    "Check current time",
+    "Enter location data",
+    "Navigate to search page",
+    "Focus on search input field",
+    "Type 'summer send-off'",
+    "Search for items",
+    "Select category 'womens shoes'",
+    "Add item 'paper towels' to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-2715654841840046053"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Dismiss 'New in Gmail' introduction",
+    "Navigate to main screen",
+    "Access Gmail account",
+    "Perform task completion action"
+  ],
+  "traj_id": "GENERAL-6920892466294256415"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Search for laptop products",
+    "Select the third product in search results",
+    "View detailed information about the selected product",
+    "Check price of the selected product",
+    "Compare prices between the selected product and another similar product",
+    "Decide to purchase the selected product",
+    "Navigate to the 'Add' button for the selected product",
+    "Click the 'Add' button to add the selected product to the shopping cart"
+  ],
+  "traj_id": "SINGLE-9202082613509072837.2446-2473.0066"
+}

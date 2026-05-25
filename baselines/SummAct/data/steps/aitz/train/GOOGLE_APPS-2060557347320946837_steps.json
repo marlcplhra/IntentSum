@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to email inbox",
+    "Find specific email from 'dbwr.playstore.testing@gmail.com'",
+    "Open settings for current email",
+    "Toggle Smart Compose setting"
+  ],
+  "traj_id": "GOOGLE_APPS-2060557347320946837"
+}

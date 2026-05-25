@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'History' section",
+    "Initiate clearing of browsing data",
+    "Confirm clearance of browsing data",
+    "Complete task of clearing browsing data"
+  ],
+  "traj_id": "GOOGLE_APPS-17342810138914971717"
+}

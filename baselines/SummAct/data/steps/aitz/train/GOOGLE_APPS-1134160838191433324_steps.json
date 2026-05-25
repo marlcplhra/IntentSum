@@ -1,0 +1,21 @@
+{
+  "steps": [
+    "Open app",
+    "Navigate to settings",
+    "Navigate to send feedback",
+    "Close send feedback",
+    "Navigate to help",
+    "Close help",
+    "Navigate to clock",
+    "Change display style to digital",
+    "Set display time with seconds",
+    "Enable automatic home clock",
+    "Specify travel location",
+    "Add additional clock for home",
+    "Set home timezone (GMT-7:00) Pacific Time",
+    "Navigate back from clock",
+    "Find and select Snooze length option",
+    "Adjust snooze length to 12 minutes"
+  ],
+  "traj_id": "GOOGLE_APPS-1134160838191433324"
+}

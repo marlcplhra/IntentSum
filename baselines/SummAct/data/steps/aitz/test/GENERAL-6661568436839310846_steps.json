@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll through previous messages",
+    "Select a specific message",
+    "Open keyboard for typing",
+    "Enter search query",
+    "Submit search query"
+  ],
+  "traj_id": "GENERAL-6661568436839310846"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open Google search",
+    "Type 'ebay' in Google search",
+    "Click on the link leading to eBay.com homepage",
+    "Navigate to the search bar on eBay.com",
+    "Type 'jbl flip 4' in the search bar on eBay.com",
+    "Press Enter/search button on eBay.com"
+  ],
+  "traj_id": "SINGLE-17329839066496359508.124-343.1652"
+}

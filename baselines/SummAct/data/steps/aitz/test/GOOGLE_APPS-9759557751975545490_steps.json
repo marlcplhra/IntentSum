@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Scroll Up in Home Screen",
+    "Select 'Maps' from app drawer",
+    "Search for location ('99 Ranch Market')"
+  ],
+  "traj_id": "GOOGLE_APPS-9759557751975545490"
+}

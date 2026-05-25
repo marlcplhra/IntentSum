@@ -1,0 +1,21 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open app launcher",
+    "Search for 'Duolingo'",
+    "Select Duolingo from search results",
+    "Enter main Duolingo interface",
+    "Navigate to uninstall option",
+    "Initiate uninstall process",
+    "Confirm uninstallation",
+    "Return to home screen",
+    "Open app launcher again",
+    "Search for 'Google Play Store'",
+    "Select Google Play Store from search results",
+    "Enter main Google Play Store interface",
+    "Perform search for 'Lyft'",
+    "Select Lyft from search results",
+    "Install Lyft"
+  ],
+  "traj_id": "INSTALL-689623307793919007"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Select product category",
+    "Navigate to 'Wireless Bluetooth Speaker'",
+    "Scroll to view more options",
+    "Scroll back to specific option",
+    "Add selected item to shopping cart",
+    "Complete current task"
+  ],
+  "traj_id": "WEB_SHOPPING-15771128312365055860"
+}

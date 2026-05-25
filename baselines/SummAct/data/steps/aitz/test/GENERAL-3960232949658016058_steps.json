@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open 'scanner.net'",
+    "Navigate to search bar",
+    "Enter query 'capital of mexico'",
+    "Submit search query"
+  ],
+  "traj_id": "GENERAL-3960232949658016058"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'dell alienware' on eBay",
+    "Select the first entry found",
+    "Navigate to the product details page",
+    "Verify the selected item is correct",
+    "Add the selected item to the shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-7163843552012891298"
+}

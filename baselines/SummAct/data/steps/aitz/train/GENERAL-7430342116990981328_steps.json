@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open home screen",
+    "Navigate to app launcher",
+    "Find and open Google search",
+    "Type 'latest news in astrophysics'",
+    "Select 'Search'"
+  ],
+  "traj_id": "GENERAL-7430342116990981328"
+}

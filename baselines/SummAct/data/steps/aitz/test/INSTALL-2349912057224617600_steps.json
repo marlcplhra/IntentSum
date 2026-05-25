@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open email inbox",
+    "Select specific email",
+    "Navigate to 'Location History' settings",
+    "Toggle 'Location History' OFF",
+    "Navigate back to main settings screen",
+    "Select 'Delete all Location History'",
+    "Confirm deletion action",
+    "Wait for deletion process to complete"
+  ],
+  "traj_id": "INSTALL-2349912057224617600"
+}

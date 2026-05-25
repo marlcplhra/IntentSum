@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "View shopping cart",
+    "Search 'usb-a'",
+    "Select first search result",
+    "Add selected item to cart",
+    "Proceed to checkout",
+    "Log in to complete purchase"
+  ],
+  "traj_id": "WEB_SHOPPING-12309704477671632138"
+}

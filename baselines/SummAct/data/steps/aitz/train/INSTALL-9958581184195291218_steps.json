@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Enter 'google news' in search bar",
+    "Select 'Google News' from search results",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-9958581184195291218"
+}

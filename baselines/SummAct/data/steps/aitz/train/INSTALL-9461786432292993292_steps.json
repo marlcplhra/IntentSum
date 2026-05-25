@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Find and tap 'Play Store' icon",
+    "Search for 'Google Play services'",
+    "Select 'Install' button for Google Play services"
+  ],
+  "traj_id": "INSTALL-9461786432292993292"
+}

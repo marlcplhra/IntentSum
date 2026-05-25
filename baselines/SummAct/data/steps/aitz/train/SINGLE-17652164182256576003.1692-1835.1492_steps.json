@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Focus search field",
+    "Enter 'bubble tea'",
+    "Submit search query",
+    "Filter results for 'near me'"
+  ],
+  "traj_id": "SINGLE-17652164182256576003.1692-1835.1492"
+}

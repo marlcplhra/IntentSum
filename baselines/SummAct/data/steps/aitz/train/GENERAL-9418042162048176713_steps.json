@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open app",
+    "Navigate to home screen",
+    "Focus on search bar",
+    "Type 'what time is it beijing'",
+    "Submit query"
+  ],
+  "traj_id": "GENERAL-9418042162048176713"
+}

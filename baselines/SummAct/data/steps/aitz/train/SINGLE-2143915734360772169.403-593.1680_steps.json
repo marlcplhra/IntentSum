@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Focus on search bar",
+    "Enter 'razor blackwidow' in search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-2143915734360772169.403-593.1680"
+}

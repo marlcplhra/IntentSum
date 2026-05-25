@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Apps' screen",
+    "Search for 'ColorNote Notepad Notes'",
+    "Select 'ColorNote Notepad Notes'",
+    "Prepare to perform 'Uninstall'"
+  ],
+  "traj_id": "INSTALL-12907161010631386806"
+}

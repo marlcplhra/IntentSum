@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Open YouTube",
+    "Navigate to settings in YouTube",
+    "Go back from settings in YouTube",
+    "Open photos app",
+    "Switch to all apps screen",
+    "Select camera app",
+    "Launch Chrome browser",
+    "Navigate to 'google.com/search' URL",
+    "Type search query 'What\\'s on the menu at Denny\\'s?'",
+    "Submit search query"
+  ],
+  "traj_id": "GENERAL-11634661049784322652"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Select Razor Nari Ultimate",
+    "Focus on product details",
+    "Check battery life information",
+    "Check connectivity options",
+    "Check price",
+    "Verify shipping availability",
+    "Confirm product name",
+    "Add selected product to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-8578649594924308002"
+}

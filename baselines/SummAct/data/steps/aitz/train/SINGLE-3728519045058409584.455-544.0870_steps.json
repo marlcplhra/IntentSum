@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Select 'Block'",
+    "Allow access to device's location",
+    "Navigate away from initial screen",
+    "Search for specific product categories",
+    "Filter results to 'Laptops & TVs &'",
+    "Exclude 'Apple'"
+  ],
+  "traj_id": "SINGLE-3728519045058409584.455-544.0870"
+}

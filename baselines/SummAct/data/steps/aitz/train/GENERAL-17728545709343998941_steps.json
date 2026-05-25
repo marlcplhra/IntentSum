@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main menu",
+    "Select 'Email' option",
+    "Choose Gmail from available options",
+    "Sign in to Gmail account",
+    "Navigate to Inbox view"
+  ],
+  "traj_id": "GENERAL-17728545709343998941"
+}

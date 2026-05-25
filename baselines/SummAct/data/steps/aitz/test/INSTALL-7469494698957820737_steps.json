@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'WhatsApp Messenger'",
+    "Select 'WhatsApp Messenger' from search results",
+    "Navigate to app details page",
+    "Tap 'Install' button",
+    "Confirm installation"
+  ],
+  "traj_id": "INSTALL-7469494698957820737"
+}

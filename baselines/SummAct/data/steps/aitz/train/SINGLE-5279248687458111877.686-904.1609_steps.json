@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select gaming laptop with size '15.6'",
+    "Navigate to top of search results",
+    "Click 'Add to Cart' button",
+    "Complete task: Add item to shopping cart"
+  ],
+  "traj_id": "SINGLE-5279248687458111877.686-904.1609"
+}

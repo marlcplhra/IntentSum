@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Expedia' mobile application",
+    "Search for 'Install'",
+    "Confirm installation",
+    "Enter search query ('Save with', 'Know when to book') in search bar",
+    "Select desired result (Expedia)"
+  ],
+  "traj_id": "INSTALL-11057173322597312407"
+}

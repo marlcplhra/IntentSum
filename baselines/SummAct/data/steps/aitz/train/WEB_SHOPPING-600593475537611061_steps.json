@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open web shopping app\", \"Navigate to home screen\", \"Select 'Warehouses' option\", \"Enter zip code '98101'\", \"Search for 'TOP TVs'\", \"Scroll until 'Dell Alienware' is visible\", \"Tap on 'Dell Alienware'\", \"Add selected item to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-600593475537611061"
+}

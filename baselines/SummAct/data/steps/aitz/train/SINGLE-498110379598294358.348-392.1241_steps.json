@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Enable location services",
+    "Obtain current location",
+    "Search for 'dell store near me'",
+    "Get directions to the closest dell store",
+    "Set destination as the found dell store",
+    "Choose driving mode as transportation option",
+    "Begin navigation to the dell store"
+  ],
+  "traj_id": "SINGLE-498110379598294358.348-392.1241"
+}

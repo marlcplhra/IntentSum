@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "Search for address",
+    "Type 'Cheesecake Factory' in search bar",
+    "Press Enter key",
+    "Navigate back to previous screen",
+    "Perform web search for 'flights from Seoul to Mexico City'",
+    "Scroll through results",
+    "Click on the link related to flights",
+    "Check flight details such as airline and duration",
+    "Check if there are any direct flights available",
+    "Compare prices and schedules of different airlines"
+  ],
+  "traj_id": "GENERAL-6766962344019029355"
+}

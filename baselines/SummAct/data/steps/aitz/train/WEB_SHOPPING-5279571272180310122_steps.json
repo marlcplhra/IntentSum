@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate back to main screen",
+    "Search for 'jbl charge 4'",
+    "Select 'JBL Charge 4 Portable Waterproof'",
+    "Add item to cart",
+    "Confirm action"
+  ],
+  "traj_id": "WEB_SHOPPING-5279571272180310122"
+}

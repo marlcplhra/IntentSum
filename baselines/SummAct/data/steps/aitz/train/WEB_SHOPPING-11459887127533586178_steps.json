@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Scroll through product options",
+    "Select 'Add to Cart' option",
+    "Add 'Panasonic Triple A' item to shopping cart",
+    "Perform task completion action"
+  ],
+  "traj_id": "WEB_SHOPPING-11459887127533586178"
+}

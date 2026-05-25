@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find Google Apps icon",
+    "Tap Google Apps icon",
+    "Open Google Apps app",
+    "Navigate to Inbox",
+    "Scroll through email list",
+    "Identify email from 'tau.brachiosaubr.1654798856750@gmail.com'",
+    "Tap on identified email"
+  ],
+  "traj_id": "GOOGLE_APPS-7938121769194435195"
+}

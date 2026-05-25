@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select 'Advanced'",
+    "Select 'Privacy'",
+    "Scroll down",
+    "Select 'Content settings'",
+    "Select 'Javascript'"
+  ],
+  "traj_id": "GOOGLE_APPS-15827512644781517509"
+}

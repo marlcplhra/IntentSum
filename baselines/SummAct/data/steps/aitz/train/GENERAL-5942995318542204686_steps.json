@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Open web browser",
+    "Navigate to search page",
+    "Search for 'Nordstrom store'",
+    "Select 'Store Locator' result",
+    "Get current location",
+    "Find nearby Nordstrom stores",
+    "Choose the closest one"
+  ],
+  "traj_id": "GENERAL-5942995318542204686"
+}

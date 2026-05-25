@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll to top",
+    "Find 'Add to Cart' button for 'Apple AirPods'",
+    "Click 'Add to Cart' button for 'Apple AirPods'",
+    "Navigate to Checkout page",
+    "Prepare for checkout process"
+  ],
+  "traj_id": "WEB_SHOPPING-15304183172372199918"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to cart",
+    "Verify presence of items in cart",
+    "Select item for removal",
+    "Initiate removal process",
+    "Confirm removal action"
+  ],
+  "traj_id": "WEB_SHOPPING-3072717759890321352"
+}

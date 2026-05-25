@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Search for 'apps and games'",
+    "Type search query 'Google Calendar'",
+    "Select result 'Google Calendar'"
+  ],
+  "traj_id": "INSTALL-7285458710906202240"
+}

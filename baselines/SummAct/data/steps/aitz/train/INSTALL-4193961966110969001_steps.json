@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Microsoft Outlook'",
+    "Select 'Microsoft Outlook Email App for Android'",
+    "Install 'Microsoft Outlook'",
+    "User: Application: Uninstall",
+    "Screen Context: 12:04, Home Screen, Microsoft Outlook, Microsoft Outlook icon, Microsoft Outlook logo, Microsoft Outlook app, Microsoft Outlook email client, Microsoft Outlook mail, Microsoft Office Suite, Productivity tools, Work applications, Business software, Mobile productivity, Email management, Communication tool, Task Management, Calendar Sync, Contacts Manager, Note Taking, File Sharing, Document Editing, Team Collaboration, OneNote, Teams, SharePoint, Yammer, Power BI, Dynamics 365, PowerApps, Flow, Power Automate, Power Virtual Agents, Power Platform, Azure, Windows Server, Visual Studio, GitHub, .NET, C#, F#, ASP.NET, SQL Server, MVC Framework, Entity Framework, WPF, UWP, Xamarin, Bot Framework, AI Builder, Machine Learning, Data Science, Python, R, Julia, TensorFlow, PyTorch, Scikit-learn, Keras, OpenCV, NumPy, Pandas, Matplotlib, Seaborn, Statsmodels, SciPy, NLTK, Spacy, TextBlob, Beautiful Soup, Requests, Flask, FastAPI, Django, Ruby on Rails, Node.js, AngularJS, React, Redux, Vue.js, Webpack, NPM, Yarn, Grunt, Gulp, Jenkins, TravisCI, CircleCI, AWS Lambda, EC2, S3, ECS, RDS, IAM, CloudFront, Route 53, Elastic Beanstalk, API Gateway, Lambda@Edge, CodeCommit, CodePipeline, CodeBuild, CodeDeploy, CodeStar, Alexa Skills Kit, Amazon Connect, Lex, Polly, Transcribe, Comprehend, Textract, Personalize, Forecast, QuickSight, Fire TV, Kindle, Echo, Ring, Blink, Halo Band, Surface Duo, Surface Pro, Xbox Series X|S, Xbox Game Pass, PC Games, Minecraft, Forza Horizon, Sea of Thieves, Flight Simulator, Age of"
+  ],
+  "traj_id": "INSTALL-4193961966110969001"
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Search 'Razer Kraken' on web shop",
+    "Select the first search result",
+    "Navigate to product details page",
+    "Check availability and price",
+    "Confirm out of stock status",
+    "Note sale price and original price",
+    "Verify unavailability for store pickup and shipping",
+    "Add item to shopping cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-17850745664551249049"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and locate 'Facebook Lite' app",
+    "Tap on 'Facebook Lite' app icon",
+    "Wait for Facebook Lite to load"
+  ],
+  "traj_id": "INSTALL-12335380340325921556"
+}

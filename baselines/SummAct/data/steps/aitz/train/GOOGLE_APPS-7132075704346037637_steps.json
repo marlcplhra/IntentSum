@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to main screen",
+    "Find 'Gmail' option",
+    "Tap 'Gmail' option",
+    "Navigate to settings",
+    "Find 'Events from Gmail' option",
+    "Toggle off 'Reservations for flights, restaurants and more, automatically added'",
+    "Navigate back to main screen",
+    "Find Calendar icon",
+    "Tap Calendar icon"
+  ],
+  "traj_id": "GOOGLE_APPS-7132075704346037637"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll up",
+    "Check product details",
+    "Navigate to 'Add to Cart' option",
+    "Decline coverage for purchase",
+    "Go to shopping cart"
+  ],
+  "traj_id": "SINGLE-3382856647806213801.723-964.1066"
+}

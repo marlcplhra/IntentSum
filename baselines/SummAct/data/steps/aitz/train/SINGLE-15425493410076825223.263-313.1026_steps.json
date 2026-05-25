@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Confirm identity with provided email",
+    "Navigate to Google login page",
+    "Enter email address for Google login",
+    "Log in using entered credentials",
+    "Check for received SMS verification code",
+    "Input SMS verification code if available",
+    "Perform action to confirm account",
+    "Accept cookie policy"
+  ],
+  "traj_id": "SINGLE-15425493410076825223.263-313.1026"
+}

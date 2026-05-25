@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Search for 'macbook pro 15 inch'",
+    "Clear search history",
+    "Search for 'usb'",
+    "Select 'target.com/s?searchTerm=usb' from recently searched items",
+    "Scroll up to view more options",
+    "Add USB-C to USB-A adapter to cart",
+    "Prepare for Black Friday sales",
+    "Explore deals for the holidays",
+    "Check out weekly deals"
+  ],
+  "traj_id": "WEB_SHOPPING-8645488647650021349"
+}

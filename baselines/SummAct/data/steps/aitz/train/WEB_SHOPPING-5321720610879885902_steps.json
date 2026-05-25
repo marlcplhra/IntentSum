@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to target.com",
+    "Search for 'macbook air' on target.com",
+    "Leave target.com",
+    "Navigate to costco.com",
+    "Access the shopping cart on costco.com"
+  ],
+  "traj_id": "WEB_SHOPPING-5321720610879885902"
+}

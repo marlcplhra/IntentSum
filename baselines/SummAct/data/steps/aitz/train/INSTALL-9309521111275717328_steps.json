@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'reddit' in App Store",
+    "Select 'reddit' from search results",
+    "Click 'Install'",
+    "Wait for installation to complete",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-9309521111275717328"
+}

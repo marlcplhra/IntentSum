@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Google Play Store",
+    "Search for 'Movie Apps'",
+    "Select 'Google Play Movies & TV' from search results",
+    "Navigate to 'Install' button",
+    "Confirm installation"
+  ],
+  "traj_id": "GENERAL-6446259449401586102"
+}

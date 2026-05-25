@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Google Docs'",
+    "Select 'Google Docs' from search results",
+    "Initiate installation process",
+    "Confirm installation",
+    "Launch installed app after installation"
+  ],
+  "traj_id": "INSTALL-9912909410067572476"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Scroll to top of page",
+    "Search 'asus rog' on NewEgg",
+    "Select the first result",
+    "Add selected item to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-4106915484291454409"
+}

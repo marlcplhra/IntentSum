@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select payment method",
+    "Proceed to secure checkout",
+    "Navigate back to previous screen",
+    "Re-select secure checkout option",
+    "Add 'MacBook Pro' to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-7591171997989899724"
+}

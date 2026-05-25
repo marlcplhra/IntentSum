@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to 'Electronics' category",
+    "Search for 'macbook pro'",
+    "Filter results by RAM size ('32gb')",
+    "Select 'MacBook Pro 13 inch'",
+    "Add selected item to shopping cart",
+    "View shopping cart contents"
+  ],
+  "traj_id": "WEB_SHOPPING-11240717540397454385"
+}

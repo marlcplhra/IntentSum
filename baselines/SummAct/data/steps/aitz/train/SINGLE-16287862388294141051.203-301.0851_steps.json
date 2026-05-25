@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select recipient",
+    "Enter email subject",
+    "Input message body",
+    "Send email"
+  ],
+  "traj_id": "SINGLE-16287862388294141051.203-301.0851"
+}

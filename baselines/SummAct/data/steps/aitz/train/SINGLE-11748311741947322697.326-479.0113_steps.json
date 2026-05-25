@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Open NewEgg app",
+    "Navigate to home screen",
+    "Enter search mode",
+    "Type 'razor deathadder'",
+    "Clear previous search history",
+    "Type 'razer karaken'",
+    "Type 'rayovac triple'",
+    "Type 'msi laptop'",
+    "Type 'atx 3.'",
+    "Type 'call of duty'",
+    "Type 'logitech g502'"
+  ],
+  "traj_id": "SINGLE-11748311741947322697.326-479.0113"
+}

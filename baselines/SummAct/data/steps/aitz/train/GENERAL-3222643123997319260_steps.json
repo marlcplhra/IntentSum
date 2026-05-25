@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Start search",
+    "Select 'Apps' category",
+    "Type 'Facebook'",
+    "Select 'Facebook' from results",
+    "Initiate installation process"
+  ],
+  "traj_id": "GENERAL-3222643123997319260"
+}

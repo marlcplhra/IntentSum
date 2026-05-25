@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Search for weather information in Hong Kong",
+    "Enter 'Hong Kong' as location",
+    "Select 'Today'",
+    "Select 'Tomorrow'",
+    "Select '10 days'",
+    "View current weather conditions",
+    "Check if it is sunny",
+    "Search for weather information in Hong Kong again",
+    "Enter 'weather Hong Kong tomorrow'"
+  ],
+  "traj_id": "GENERAL-8212582876824462904"
+}

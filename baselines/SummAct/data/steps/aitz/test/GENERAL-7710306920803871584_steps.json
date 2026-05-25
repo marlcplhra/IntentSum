@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Acknowledge the welcome message",
+    "Navigate to Month view",
+    "Find the current month"
+  ],
+  "traj_id": "GENERAL-7710306920803871584"
+}

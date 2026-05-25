@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Navigate to explore page",
+    "Select gaming category",
+    "Navigate to live section within gaming",
+    "Navigate to music category",
+    "Search for 'Golden'",
+    "Navigate back from search results",
+    "Type 'india news today' into the input field",
+    "Perform search",
+    "Navigate to popular videos section",
+    "Navigate to your channel",
+    "Find and select steven wilson's channel"
+  ],
+  "traj_id": "SINGLE-17447152184369054798.92-160.1694"
+}

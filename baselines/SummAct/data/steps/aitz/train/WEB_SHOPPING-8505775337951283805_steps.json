@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to 'Block' section",
+    "Allow access to device's location",
+    "Browse through product categories",
+    "Select 'Laptops &', 'TVs &', 'Major', 'Computers'",
+    "View featured products",
+    "Search for specific product",
+    "Enter search term 'gaming mouse'"
+  ],
+  "traj_id": "WEB_SHOPPING-8505775337951283805"
+}

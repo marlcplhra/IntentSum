@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'google photos'",
+    "Select 'Google Photos' from search results",
+    "Navigate to installation page",
+    "Confirm installation",
+    "Disable automatic backup during installation"
+  ],
+  "traj_id": "INSTALL-15320863492598458003"
+}

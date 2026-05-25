@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to homepage",
+    "Perform search",
+    "Enter query 'weather going to be tomorrow'"
+  ],
+  "traj_id": "GOOGLE_APPS-986726391381809759"
+}

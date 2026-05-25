@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to bottom of screen",
+    "Select 'For Sale' listing type",
+    "Set price range from $380K to $900K"
+  ],
+  "traj_id": "SINGLE-17652164182256576003.1165-1199.1486"
+}

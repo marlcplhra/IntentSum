@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Walmart homepage",
+    "Perform search for 'walmart.com'",
+    "Enter query 'Thanksgiving meal essentials' and perform SEARCH",
+    "Select item 'Turkey' from search results",
+    "Add selected item 'Turkey' to cart",
+    "Navigate to Cart page"
+  ],
+  "traj_id": "SINGLE-2274864096807280015.261-399.0879"
+}

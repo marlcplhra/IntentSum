@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to search results for 'beach blanket'",
+    "Filter search results for 'San Francisco'",
+    "Check weather information"
+  ],
+  "traj_id": "GENERAL-8718135673640584651"
+}

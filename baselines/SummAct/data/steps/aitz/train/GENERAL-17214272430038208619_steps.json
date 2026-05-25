@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Return to home screen",
+    "Open search bar",
+    "Search for 'exchange rate'",
+    "Select 'Exchange Rate' result",
+    "Choose 'US Dollar' as base currency",
+    "Choose 'Chinese Yuan' as target currency"
+  ],
+  "traj_id": "GENERAL-17214272430038208619"
+}

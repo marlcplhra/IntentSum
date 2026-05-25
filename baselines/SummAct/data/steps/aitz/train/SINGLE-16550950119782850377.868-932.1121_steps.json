@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open Costco account",
+    "Navigate to Cart page",
+    "View items in the cart",
+    "Go back from Cart page"
+  ],
+  "traj_id": "SINGLE-16550950119782850377.868-932.1121"
+}

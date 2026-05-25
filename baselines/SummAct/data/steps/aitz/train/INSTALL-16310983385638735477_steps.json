@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'file manager'",
+    "Select 'File Manager Plus' from search results",
+    "Initiate installation process"
+  ],
+  "traj_id": "INSTALL-16310983385638735477"
+}

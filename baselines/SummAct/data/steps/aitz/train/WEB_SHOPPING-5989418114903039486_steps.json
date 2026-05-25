@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter URL",
+    "Navigate to homepage",
+    "Search for 'Computer Parts'",
+    "Browse through search results",
+    "Select 'PC...' category",
+    "View product details in 'LED LCD' section"
+  ],
+  "traj_id": "WEB_SHOPPING-5989418114903039486"
+}

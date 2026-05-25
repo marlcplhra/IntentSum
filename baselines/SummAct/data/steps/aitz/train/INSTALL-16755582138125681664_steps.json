@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Install 'Grab' app",
+    "Open 'Grab'",
+    "Navigate to Login screen",
+    "Select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-16755582138125681664"
+}

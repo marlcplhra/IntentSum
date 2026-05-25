@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Remove item from shopping cart",
+    "Confirm removal of first item",
+    "Remove second item from shopping cart",
+    "Confirm removal of second item",
+    "Remove third item from shopping cart",
+    "Confirm removal of third item",
+    "Remove fourth item from shopping cart",
+    "Confirm removal of fourth item"
+  ],
+  "traj_id": "SINGLE-14343474648333247944.425-883.0917"
+}

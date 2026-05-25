@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'Google Chat'",
+    "Select Google Chat from search results",
+    "Initiate installation process"
+  ],
+  "traj_id": "INSTALL-18123743258034444398"
+}

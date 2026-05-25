@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Search for 'Beats Solo 3'",
+    "Filter results based on price range ($199.00 - $273.23)",
+    "Select Beats Studio3 Wireless"
+  ],
+  "traj_id": "SINGLE-11402039156523871199.383-476.0105"
+}

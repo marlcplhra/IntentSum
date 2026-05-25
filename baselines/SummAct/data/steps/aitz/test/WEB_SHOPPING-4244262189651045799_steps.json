@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter email address",
+    "Enter password",
+    "Tap 'Continue to sign in'",
+    "Choose 'Continue as guest'"
+  ],
+  "traj_id": "WEB_SHOPPING-4244262189651045799"
+}

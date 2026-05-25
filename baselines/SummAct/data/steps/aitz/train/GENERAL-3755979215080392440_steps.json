@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "Search for 'where can I buy a nice beach towel'",
+    "Navigate to search results page",
+    "Filter search results for 'beach towels'",
+    "Sort search results by relevance",
+    "Scroll through search results",
+    "Select top result",
+    "Navigate to selected product details page",
+    "Check if product information section exists",
+    "If product information section exists, navigate to it",
+    "Look for 'Product Details' or similar label",
+    "If 'Product Details' or similar label found, click it",
+    "Navigate to product details tab",
+    "Look for 'Shipping & Delivery' or similar label",
+    "Click 'Shipping & Delivery' or similar label",
+    "Find and interpret delivery times for Moscow"
+  ],
+  "traj_id": "GENERAL-3755979215080392440"
+}

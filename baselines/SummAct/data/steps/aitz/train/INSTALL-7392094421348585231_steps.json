@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for 'ebay' in search bar",
+    "Select 'eBay: The shopping marketplace'",
+    "Download and install 'eBay: The shopping marketplace'"
+  ],
+  "traj_id": "INSTALL-7392094421348585231"
+}

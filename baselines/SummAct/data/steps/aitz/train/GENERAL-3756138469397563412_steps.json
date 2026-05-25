@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to 'Alarms' screen",
+    "Select 'Create Alarm'",
+    "Set time to '6am'"
+  ],
+  "traj_id": "GENERAL-3756138469397563412"
+}

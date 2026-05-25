@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open Goodreads app\", \"Navigate to search bar\", \"Enter query 'top rated book'\", \"Search"
+  ],
+  "traj_id": "WEB_SHOPPING-7477518037646140723"
+}

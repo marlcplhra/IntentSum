@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Scroll through flight options",
+    "Select 'Show flights' option"
+  ],
+  "traj_id": "GENERAL-3649451385967660927"
+}

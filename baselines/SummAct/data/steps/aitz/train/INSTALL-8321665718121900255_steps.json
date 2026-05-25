@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Apps & Games' screen",
+    "Search for 'Google Translate'",
+    "Select 'Google Translate' from search results",
+    "Confirm installation of 'Google Translate'"
+  ],
+  "traj_id": "INSTALL-8321665718121900255"
+}

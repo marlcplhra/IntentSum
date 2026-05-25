@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Scroll Up in Home Screen",
+    "Open Google Apps from App Launcher",
+    "Enter Google Drive",
+    "View Error Message 'Sorry!, Drive has stopped unexpectedly.'",
+    "Close Error Message"
+  ],
+  "traj_id": "GOOGLE_APPS-7864760567652774336"
+}

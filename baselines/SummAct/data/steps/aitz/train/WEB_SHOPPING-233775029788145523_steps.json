@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'razer blackwidow'",
+    "Select search result for 'razer blackwidow'"
+  ],
+  "traj_id": "WEB_SHOPPING-233775029788145523"
+}

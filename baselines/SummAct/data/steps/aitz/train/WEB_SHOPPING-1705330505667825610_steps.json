@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open web browser",
+    "Navigate to Lowes.com",
+    "View Labor Day savings page",
+    "Search for products",
+    "Enter 'Best Rated Tool Bag'",
+    "Select search result"
+  ],
+  "traj_id": "WEB_SHOPPING-1705330505667825610"
+}

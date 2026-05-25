@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Add to Basket'",
+    "Initiate purchase",
+    "Prepare for payment",
+    "Complete task: add product to basket"
+  ],
+  "traj_id": "SINGLE-10021811207404035553.3076-3092.0262"
+}

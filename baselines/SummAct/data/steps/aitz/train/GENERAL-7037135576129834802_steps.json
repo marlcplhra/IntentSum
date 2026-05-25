@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open News Feed",
+    "Search for 'news in China'",
+    "Select search result related to 'China'"
+  ],
+  "traj_id": "GENERAL-7037135576129834802"
+}

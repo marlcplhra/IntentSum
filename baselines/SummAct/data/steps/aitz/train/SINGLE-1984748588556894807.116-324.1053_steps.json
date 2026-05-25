@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to home page",
+    "Find search bar",
+    "Enter 'target.com' in search bar",
+    "Submit search query"
+  ],
+  "traj_id": "SINGLE-1984748588556894807.116-324.1053"
+}

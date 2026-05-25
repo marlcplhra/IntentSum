@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Best Buy Labor Day Sale page",
+    "Focus on search input field",
+    "Search for something in the store",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-16360454025911505462"
+}

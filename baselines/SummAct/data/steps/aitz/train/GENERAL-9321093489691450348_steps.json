@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Hotels'",
+    "Type destination city ('New York')",
+    "Navigate to booking platform"
+  ],
+  "traj_id": "GENERAL-9321093489691450348"
+}

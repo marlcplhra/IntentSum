@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Return to previous screen",
+    "Select 'Without AppleCare+' option",
+    "Scroll through product options",
+    "Select 'With AppleCare+' option",
+    "Add item to cart"
+  ],
+  "traj_id": "WEB_SHOPPING-3572009480102797822"
+}

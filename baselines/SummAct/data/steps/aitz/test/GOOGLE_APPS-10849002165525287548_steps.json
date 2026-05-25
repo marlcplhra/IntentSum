@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and select 'Google Play Store'",
+    "Open 'Google Play Store'",
+    "Search for 'YouTube'",
+    "Select 'YouTube' from search results",
+    "Launch 'YouTube'"
+  ],
+  "traj_id": "GOOGLE_APPS-10849002165525287548"
+}

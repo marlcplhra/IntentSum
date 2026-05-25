@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to hotel search results",
+    "Scroll through hotel search results",
+    "Select specific hotel from search results",
+    "Complete task of searching for hotels in Chicago"
+  ],
+  "traj_id": "GENERAL-8938094581213226807"
+}

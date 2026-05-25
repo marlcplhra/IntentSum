@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to 'Shopping cart'",
+    "Check if there is no item in the cart",
+    "Prepare to start shopping"
+  ],
+  "traj_id": "SINGLE-3387349842490164413.628-724.0145"
+}

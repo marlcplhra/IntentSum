@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Move cursor up",
+    "Move cursor up",
+    "Move cursor up",
+    "Select 'New York'",
+    "Complete task"
+  ],
+  "traj_id": "SINGLE-8908803387257033039.612-687.1521"
+}

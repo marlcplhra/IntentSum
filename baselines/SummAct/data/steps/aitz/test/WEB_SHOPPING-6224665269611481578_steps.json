@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Select product",
+    "Navigate to product details",
+    "Check product availability and shipping information",
+    "Evaluate product price",
+    "Consider purchasing color option",
+    "Add selected item to shopping cart",
+    "Proceed to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-6224665269611481578"
+}

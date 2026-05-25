@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'q keywords'",
+    "Filter search results for 'usb-c to usb-b'",
+    "Select product 'Nippon Labs 6 ft. USB'",
+    "Add selected product to cart",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-4345248539966626444"
+}

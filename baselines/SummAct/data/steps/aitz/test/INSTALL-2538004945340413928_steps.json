@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Search for 'lyft' in App Store",
+    "Select 'Lyft' from search results",
+    "Install Lyft app",
+    "Open installed Lyft app",
+    "Perform action related to entering credentials/signing up if necessary",
+    "Navigate to main screen of Lyft app",
+    "If applicable, select 'Driver' option",
+    "If applicable, enter promo code or apply coupon"
+  ],
+  "traj_id": "INSTALL-2538004945340413928"
+}

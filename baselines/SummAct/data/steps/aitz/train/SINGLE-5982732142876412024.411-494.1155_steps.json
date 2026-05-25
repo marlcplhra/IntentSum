@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Scroll to view product details",
+    "View product details",
+    "Check product specifications",
+    "Check product price",
+    "Add product to wishlist (implied from context)",
+    "Navigate to cart page"
+  ],
+  "traj_id": "SINGLE-5982732142876412024.411-494.1155"
+}

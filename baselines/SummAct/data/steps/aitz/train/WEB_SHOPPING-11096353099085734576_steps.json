@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'logitech g pro'",
+    "Select the first search result",
+    "Add item 'Logitech G Pro' to shopping cart",
+    "Proceed to Checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-11096353099085734576"
+}

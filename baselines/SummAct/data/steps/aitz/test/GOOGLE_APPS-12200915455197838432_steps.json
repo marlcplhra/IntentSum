@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Google Apps",
+    "Navigate to Settings",
+    "Navigate to Network & Internet",
+    "Select Wi-Fi",
+    "Check current connection status"
+  ],
+  "traj_id": "GOOGLE_APPS-12200915455197838432"
+}

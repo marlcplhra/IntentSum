@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'DoorDash - Dasher' in Google Play Store",
+    "Select 'DoorDash - Dasher' from search results",
+    "Click 'Install'",
+    "Wait for installation to complete",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-3123636605652167337"
+}

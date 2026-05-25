@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Market' screen",
+    "Search for 'Ibotta'",
+    "Open 'Ibotta' app",
+    "Navigate to 'Uninstall' section in 'Ibotta'",
+    "Select 'Move to iOS'"
+  ],
+  "traj_id": "INSTALL-6725301099388080140"
+}

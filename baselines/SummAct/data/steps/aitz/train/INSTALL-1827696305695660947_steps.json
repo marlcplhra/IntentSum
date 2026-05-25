@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Venmo App",
+    "Check if Venmo is installed",
+    "If not installed, initiate installation process",
+    "Navigate to Login screen",
+    "Select 'Forgot Password'"
+  ],
+  "traj_id": "INSTALL-1827696305695660947"
+}

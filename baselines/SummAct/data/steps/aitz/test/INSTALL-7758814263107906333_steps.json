@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Airtel Thanks App",
+    "Search for 'Cash' in Airtel Thanks App",
+    "Select 'Cash App'",
+    "Initiate installation process of Cash App"
+  ],
+  "traj_id": "INSTALL-7758814263107906333"
+}

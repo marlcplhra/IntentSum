@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to homepage",
+    "Perform search",
+    "Enter query 'good Chinese restaurants'"
+  ],
+  "traj_id": "GENERAL-7956947281322954257"
+}

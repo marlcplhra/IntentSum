@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to Costco website",
+    "Access account section",
+    "View cart",
+    "Search for 'usb-a to usb-b'",
+    "Focus on search results"
+  ],
+  "traj_id": "SINGLE-2130092619248333960.1291-1654.1582"
+}

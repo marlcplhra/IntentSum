@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open product details page",
+    "Verify product price and availability",
+    "Select '3 day shipping'",
+    "Confirm purchase eligibility for discounts",
+    "Apply any available discount codes",
+    "Add item to shopping cart"
+  ],
+  "traj_id": "SINGLE-15764217741526287731.1686-1866.0901"
+}

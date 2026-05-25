@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'Install'",
+    "Select 'App Store' from search results",
+    "Navigate to 'Install' button",
+    "Tap 'Install' button"
+  ],
+  "traj_id": "INSTALL-8150510984792686220"
+}

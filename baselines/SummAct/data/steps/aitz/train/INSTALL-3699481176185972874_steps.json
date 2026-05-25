@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to 'Google Keep' in App Drawer",
+    "Select 'Google Keep'",
+    "Navigate to Uninstall option within 'Google Keep'"
+  ],
+  "traj_id": "INSTALL-3699481176185972874"
+}

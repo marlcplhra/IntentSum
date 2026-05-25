@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to installation screen",
+    "Select 'Install'",
+    "Enter phone number or email address",
+    "Input 'resultants@gmail.com'"
+  ],
+  "traj_id": "INSTALL-13606261550512076948"
+}

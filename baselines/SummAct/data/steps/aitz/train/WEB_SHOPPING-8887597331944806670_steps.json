@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate to previous item in list",
+    "Navigate to previous item in list",
+    "Select 'Add to Cart'",
+    "Open search bar",
+    "Enter query 'MacBook Air'"
+  ],
+  "traj_id": "WEB_SHOPPING-8887597331944806670"
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to Popular Times",
+    "Filter location to Bangor, ME 04401",
+    "Search for 'BEST' stores",
+    "Find MacBook Air products",
+    "View more than 67 results",
+    "Sort results by category",
+    "Select a specific product",
+    "Add selected product to cart",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-10013065061772250083"
+}

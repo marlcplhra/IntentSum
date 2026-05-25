@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Scroll up to find 'Lite mode'",
+    "Toggle 'Lite mode' switch"
+  ],
+  "traj_id": "GOOGLE_APPS-9189863685255366230"
+}

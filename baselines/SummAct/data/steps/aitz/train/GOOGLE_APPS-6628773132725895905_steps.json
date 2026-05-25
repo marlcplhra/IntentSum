@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open main menu",
+    "Navigate to settings",
+    "Select site settings",
+    "Allow notifications for all sites"
+  ],
+  "traj_id": "GOOGLE_APPS-6628773132725895905"
+}

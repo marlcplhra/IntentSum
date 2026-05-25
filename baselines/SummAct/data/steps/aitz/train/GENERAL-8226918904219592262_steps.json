@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open search app",
+    "Enter 'weather in New York'",
+    "Select search result for weather information"
+  ],
+  "traj_id": "GENERAL-8226918904219592262"
+}

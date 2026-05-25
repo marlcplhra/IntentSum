@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to app management screen",
+    "Find 'PlayWell' app",
+    "Select 'PlayWell' app for action",
+    "Perform uninstall operation"
+  ],
+  "traj_id": "INSTALL-8777877321034336598"
+}

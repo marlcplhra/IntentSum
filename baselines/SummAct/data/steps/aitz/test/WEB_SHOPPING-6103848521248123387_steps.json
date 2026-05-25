@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Browse through search results",
+    "Reach top of search results page",
+    "Reach top of search results page again",
+    "Reach product listing",
+    "Add item to cart",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-6103848521248123387"
+}

@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Search for Adobe Acrobat",
+    "Select 'Adobe Acrobat' from search results",
+    "Navigate to its app page",
+    "Check details like ratings and download count",
+    "Decide to install the app",
+    "Initiate installation process",
+    "Choose preferred settings/preset during installation",
+    "Complete the installation process"
+  ],
+  "traj_id": "GOOGLE_APPS-14779059772558408394"
+}

@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Selecting 'Canada' from the given countries",
+    "Navigating to the shopping page for the selected country ('bestbuy.com/?intl=nosplash')",
+    "Searching for store locations within the chosen country"
+  ],
+  "traj_id": "SINGLE-7604569972972229075.815-887.0007"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'gaming headphones'",
+    "Filter results by category 'Computer Accessories'",
+    "Explore product details of item 'Block'"
+  ],
+  "traj_id": "WEB_SHOPPING-9669019245083427090"
+}

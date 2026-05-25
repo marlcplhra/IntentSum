@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Youtube app",
+    "Navigate to search bar",
+    "Type 'GameSpot Reviews'",
+    "Search for videos",
+    "Select latest video"
+  ],
+  "traj_id": "GENERAL-1153536248345420949"
+}

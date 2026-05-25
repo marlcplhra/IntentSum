@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate home",
+    "Access shopping cart",
+    "Close navigation menu",
+    "Search for 'usb-c to usb-b'",
+    "Clear search results",
+    "Search for 'usb-a to usb-b'",
+    "Clear search results again",
+    "Start new search",
+    "Enter search query as 'razor kraken'"
+  ],
+  "traj_id": "SINGLE-12266507264659076744.429-526.0631"
+}

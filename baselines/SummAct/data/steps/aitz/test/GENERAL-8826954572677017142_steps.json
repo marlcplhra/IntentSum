@@ -1,0 +1,29 @@
+{
+  "steps": [
+    "Open search bar",
+    "Type 'how far to the nearest target'",
+    "Search for location",
+    "Select current location",
+    "Get distance to selected location",
+    "Type 'target near Mountain View', CA",
+    "Search for nearby targets",
+    "Select first result",
+    "Check distance to selected target",
+    "Type 'walmart near me'",
+    "Search for Walmarts nearby",
+    "Select first result",
+    "Check store hours",
+    "Type 'target hours near me'",
+    "Search for Target store hours",
+    "Select first result",
+    "Read store hours",
+    "Type 'the capital of uruguay is'",
+    "Perform web search",
+    "Type 'google the capital of uruguay in Spanish'",
+    "Refine search results to Spanish content",
+    "Read capital name from top result",
+    "Type 'what’s on the menu at Papa John’s'",
+    "Perform web search"
+  ],
+  "traj_id": "GENERAL-8826954572677017142"
+}

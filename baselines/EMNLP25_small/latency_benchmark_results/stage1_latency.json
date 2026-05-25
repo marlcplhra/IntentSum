@@ -1,0 +1,2620 @@
+{
+  "summary": {
+    "num_steps_measured": 372,
+    "prep_time_mean_s": 0.0252,
+    "prep_time_median_s": 0.0235,
+    "prep_time_std_s": 0.0131,
+    "forward_time_mean_s": 1.4837,
+    "forward_time_median_s": 1.3508,
+    "forward_time_std_s": 0.8748,
+    "total_step_time_mean_s": 1.5089,
+    "total_step_time_median_s": 1.3705,
+    "total_step_time_std_s": 0.8817
+  },
+  "records": [
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 0,
+      "prep_time_s": 0.061461687088012695,
+      "forward_time_s": 1.8652915358543396,
+      "total_step_time_s": 1.9267532229423523
+    },
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 1,
+      "prep_time_s": 0.044986724853515625,
+      "forward_time_s": 1.8652915358543396,
+      "total_step_time_s": 1.9102782607078552
+    },
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 2,
+      "prep_time_s": 0.04346776008605957,
+      "forward_time_s": 1.8652915358543396,
+      "total_step_time_s": 1.9087592959403992
+    },
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 3,
+      "prep_time_s": 0.03993511199951172,
+      "forward_time_s": 1.8652915358543396,
+      "total_step_time_s": 1.9052266478538513
+    },
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 4,
+      "prep_time_s": 0.04277539253234863,
+      "forward_time_s": 2.8471603393554688,
+      "total_step_time_s": 2.8899357318878174
+    },
+    {
+      "trajectory_id": "GENERAL-9141341519572206651",
+      "step_id": 5,
+      "prep_time_s": 0.027112483978271484,
+      "forward_time_s": 2.8471603393554688,
+      "total_step_time_s": 2.8742728233337402
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 0,
+      "prep_time_s": 0.01808762550354004,
+      "forward_time_s": 1.2939494848251343,
+      "total_step_time_s": 1.3120371103286743
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 1,
+      "prep_time_s": 0.02344036102294922,
+      "forward_time_s": 1.2939494848251343,
+      "total_step_time_s": 1.3173898458480835
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 2,
+      "prep_time_s": 0.021661043167114258,
+      "forward_time_s": 1.2939494848251343,
+      "total_step_time_s": 1.3156105279922485
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 3,
+      "prep_time_s": 0.019299745559692383,
+      "forward_time_s": 1.2939494848251343,
+      "total_step_time_s": 1.3132492303848267
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 4,
+      "prep_time_s": 0.022350072860717773,
+      "forward_time_s": 1.4133516550064087,
+      "total_step_time_s": 1.4357017278671265
+    },
+    {
+      "trajectory_id": "GENERAL-9871870763143576764",
+      "step_id": 5,
+      "prep_time_s": 0.015770435333251953,
+      "forward_time_s": 1.4133516550064087,
+      "total_step_time_s": 1.4291220903396606
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 0,
+      "prep_time_s": 0.0064847469329833984,
+      "forward_time_s": 0.3543868660926819,
+      "total_step_time_s": 0.3608716130256653
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 1,
+      "prep_time_s": 0.007756471633911133,
+      "forward_time_s": 0.3543868660926819,
+      "total_step_time_s": 0.362143337726593
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 2,
+      "prep_time_s": 0.0071964263916015625,
+      "forward_time_s": 0.3543868660926819,
+      "total_step_time_s": 0.36158329248428345
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 3,
+      "prep_time_s": 0.0053594112396240234,
+      "forward_time_s": 0.3543868660926819,
+      "total_step_time_s": 0.3597462773323059
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 4,
+      "prep_time_s": 0.0054395198822021484,
+      "forward_time_s": 0.5681501030921936,
+      "total_step_time_s": 0.5735896229743958
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 5,
+      "prep_time_s": 0.0051229000091552734,
+      "forward_time_s": 0.5681501030921936,
+      "total_step_time_s": 0.5732730031013489
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 6,
+      "prep_time_s": 0.005544185638427734,
+      "forward_time_s": 0.5681501030921936,
+      "total_step_time_s": 0.5736942887306213
+    },
+    {
+      "trajectory_id": "GENERAL-18158900732472387994",
+      "step_id": 7,
+      "prep_time_s": 0.0037033557891845703,
+      "forward_time_s": 0.5681501030921936,
+      "total_step_time_s": 0.5718534588813782
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 0,
+      "prep_time_s": 0.020244359970092773,
+      "forward_time_s": 0.9484121203422546,
+      "total_step_time_s": 0.9686564803123474
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 1,
+      "prep_time_s": 0.030327320098876953,
+      "forward_time_s": 0.9484121203422546,
+      "total_step_time_s": 0.9787394404411316
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 2,
+      "prep_time_s": 0.03019547462463379,
+      "forward_time_s": 0.9484121203422546,
+      "total_step_time_s": 0.9786075949668884
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 3,
+      "prep_time_s": 0.028745412826538086,
+      "forward_time_s": 0.9484121203422546,
+      "total_step_time_s": 0.9771575331687927
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 4,
+      "prep_time_s": 0.02920842170715332,
+      "forward_time_s": 1.8386406898498535,
+      "total_step_time_s": 1.8678491115570068
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 5,
+      "prep_time_s": 0.02708292007446289,
+      "forward_time_s": 1.8386406898498535,
+      "total_step_time_s": 1.8657236099243164
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 6,
+      "prep_time_s": 0.028260469436645508,
+      "forward_time_s": 1.8386406898498535,
+      "total_step_time_s": 1.866901159286499
+    },
+    {
+      "trajectory_id": "GENERAL-8033145565587167888",
+      "step_id": 7,
+      "prep_time_s": 0.0163271427154541,
+      "forward_time_s": 1.8386406898498535,
+      "total_step_time_s": 1.8549678325653076
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 0,
+      "prep_time_s": 0.029569387435913086,
+      "forward_time_s": 1.8694895505905151,
+      "total_step_time_s": 1.8990589380264282
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 1,
+      "prep_time_s": 0.04117894172668457,
+      "forward_time_s": 1.8694895505905151,
+      "total_step_time_s": 1.9106684923171997
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 2,
+      "prep_time_s": 0.04057621955871582,
+      "forward_time_s": 1.8694895505905151,
+      "total_step_time_s": 1.910065770149231
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 3,
+      "prep_time_s": 0.03687119483947754,
+      "forward_time_s": 1.8694895505905151,
+      "total_step_time_s": 1.9063607454299927
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 4,
+      "prep_time_s": 0.04204583168029785,
+      "forward_time_s": 5.630910158157349,
+      "total_step_time_s": 5.6729559898376465
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 5,
+      "prep_time_s": 0.04015493392944336,
+      "forward_time_s": 5.630910158157349,
+      "total_step_time_s": 5.671065092086792
+    },
+    {
+      "trajectory_id": "GENERAL-3395589326614424682",
+      "step_id": 6,
+      "prep_time_s": 0.026790380477905273,
+      "forward_time_s": 5.630910158157349,
+      "total_step_time_s": 5.657700538635254
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 0,
+      "prep_time_s": 0.018985271453857422,
+      "forward_time_s": 1.1647376418113708,
+      "total_step_time_s": 1.1837229132652283
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 1,
+      "prep_time_s": 0.025810956954956055,
+      "forward_time_s": 1.1647376418113708,
+      "total_step_time_s": 1.190548598766327
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 2,
+      "prep_time_s": 0.02409672737121582,
+      "forward_time_s": 1.1647376418113708,
+      "total_step_time_s": 1.1888343691825867
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 3,
+      "prep_time_s": 0.022096872329711914,
+      "forward_time_s": 1.1647376418113708,
+      "total_step_time_s": 1.1868345141410828
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 4,
+      "prep_time_s": 0.021318435668945312,
+      "forward_time_s": 1.0583715438842773,
+      "total_step_time_s": 1.0796899795532227
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 5,
+      "prep_time_s": 0.021143198013305664,
+      "forward_time_s": 1.0583715438842773,
+      "total_step_time_s": 1.079514741897583
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 6,
+      "prep_time_s": 0.02348804473876953,
+      "forward_time_s": 1.0583715438842773,
+      "total_step_time_s": 1.0818595886230469
+    },
+    {
+      "trajectory_id": "GENERAL-3685614438742888934",
+      "step_id": 7,
+      "prep_time_s": 0.017249107360839844,
+      "forward_time_s": 1.0583715438842773,
+      "total_step_time_s": 1.0756206512451172
+    },
+    {
+      "trajectory_id": "GENERAL-7483385429860767691",
+      "step_id": 0,
+      "prep_time_s": 0.019793987274169922,
+      "forward_time_s": 1.0830146670341492,
+      "total_step_time_s": 1.102808654308319
+    },
+    {
+      "trajectory_id": "GENERAL-7483385429860767691",
+      "step_id": 1,
+      "prep_time_s": 0.027324914932250977,
+      "forward_time_s": 1.0830146670341492,
+      "total_step_time_s": 1.1103395819664001
+    },
+    {
+      "trajectory_id": "GENERAL-7483385429860767691",
+      "step_id": 2,
+      "prep_time_s": 0.025086164474487305,
+      "forward_time_s": 1.0830146670341492,
+      "total_step_time_s": 1.1081008315086365
+    },
+    {
+      "trajectory_id": "GENERAL-7483385429860767691",
+      "step_id": 3,
+      "prep_time_s": 0.016147613525390625,
+      "forward_time_s": 1.0830146670341492,
+      "total_step_time_s": 1.0991622805595398
+    },
+    {
+      "trajectory_id": "GENERAL-17214272430038208619",
+      "step_id": 0,
+      "prep_time_s": 0.015938997268676758,
+      "forward_time_s": 1.1424216032028198,
+      "total_step_time_s": 1.1583606004714966
+    },
+    {
+      "trajectory_id": "GENERAL-17214272430038208619",
+      "step_id": 1,
+      "prep_time_s": 0.021908044815063477,
+      "forward_time_s": 1.1424216032028198,
+      "total_step_time_s": 1.1643296480178833
+    },
+    {
+      "trajectory_id": "GENERAL-17214272430038208619",
+      "step_id": 2,
+      "prep_time_s": 0.02166271209716797,
+      "forward_time_s": 1.1424216032028198,
+      "total_step_time_s": 1.1640843152999878
+    },
+    {
+      "trajectory_id": "GENERAL-17214272430038208619",
+      "step_id": 3,
+      "prep_time_s": 0.01955127716064453,
+      "forward_time_s": 1.1424216032028198,
+      "total_step_time_s": 1.1619728803634644
+    },
+    {
+      "trajectory_id": "GENERAL-17214272430038208619",
+      "step_id": 4,
+      "prep_time_s": 0.014535188674926758,
+      "forward_time_s": 1.5124857425689697,
+      "total_step_time_s": 1.5270209312438965
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 0,
+      "prep_time_s": 0.00526881217956543,
+      "forward_time_s": 2.6143227219581604,
+      "total_step_time_s": 2.619591534137726
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 1,
+      "prep_time_s": 0.006629467010498047,
+      "forward_time_s": 2.6143227219581604,
+      "total_step_time_s": 2.6209521889686584
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 2,
+      "prep_time_s": 0.006585597991943359,
+      "forward_time_s": 2.6143227219581604,
+      "total_step_time_s": 2.6209083199501038
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 3,
+      "prep_time_s": 0.005686759948730469,
+      "forward_time_s": 2.6143227219581604,
+      "total_step_time_s": 2.620009481906891
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 4,
+      "prep_time_s": 0.004170417785644531,
+      "forward_time_s": 0.38310813903808594,
+      "total_step_time_s": 0.38727855682373047
+    },
+    {
+      "trajectory_id": "GENERAL-5143366876087870902",
+      "step_id": 6,
+      "prep_time_s": 0.0018475055694580078,
+      "forward_time_s": 0.38310813903808594,
+      "total_step_time_s": 0.38495564460754395
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 0,
+      "prep_time_s": 0.020676851272583008,
+      "forward_time_s": 0.9507598280906677,
+      "total_step_time_s": 0.9714366793632507
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 1,
+      "prep_time_s": 0.030557632446289062,
+      "forward_time_s": 0.9507598280906677,
+      "total_step_time_s": 0.9813174605369568
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 2,
+      "prep_time_s": 0.030809640884399414,
+      "forward_time_s": 0.9507598280906677,
+      "total_step_time_s": 0.9815694689750671
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 3,
+      "prep_time_s": 0.02836012840270996,
+      "forward_time_s": 0.9507598280906677,
+      "total_step_time_s": 0.9791199564933777
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 4,
+      "prep_time_s": 0.028998136520385742,
+      "forward_time_s": 1.0715842247009277,
+      "total_step_time_s": 1.1005823612213135
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 5,
+      "prep_time_s": 0.029422283172607422,
+      "forward_time_s": 1.0715842247009277,
+      "total_step_time_s": 1.1010065078735352
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 6,
+      "prep_time_s": 0.028706789016723633,
+      "forward_time_s": 1.0715842247009277,
+      "total_step_time_s": 1.1002910137176514
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 7,
+      "prep_time_s": 0.025493383407592773,
+      "forward_time_s": 1.0715842247009277,
+      "total_step_time_s": 1.0970776081085205
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 8,
+      "prep_time_s": 0.02351975440979004,
+      "forward_time_s": 0.975831151008606,
+      "total_step_time_s": 0.999350905418396
+    },
+    {
+      "trajectory_id": "GENERAL-7543274398654421819",
+      "step_id": 9,
+      "prep_time_s": 0.016333580017089844,
+      "forward_time_s": 0.975831151008606,
+      "total_step_time_s": 0.9921647310256958
+    },
+    {
+      "trajectory_id": "GENERAL-1604363247692545504",
+      "step_id": 0,
+      "prep_time_s": 0.01702570915222168,
+      "forward_time_s": 1.1305999159812927,
+      "total_step_time_s": 1.1476256251335144
+    },
+    {
+      "trajectory_id": "GENERAL-1604363247692545504",
+      "step_id": 1,
+      "prep_time_s": 0.02334904670715332,
+      "forward_time_s": 1.1305999159812927,
+      "total_step_time_s": 1.153948962688446
+    },
+    {
+      "trajectory_id": "GENERAL-1604363247692545504",
+      "step_id": 2,
+      "prep_time_s": 0.01987934112548828,
+      "forward_time_s": 1.1305999159812927,
+      "total_step_time_s": 1.150479257106781
+    },
+    {
+      "trajectory_id": "GENERAL-1604363247692545504",
+      "step_id": 3,
+      "prep_time_s": 0.0210263729095459,
+      "forward_time_s": 1.1305999159812927,
+      "total_step_time_s": 1.1516262888908386
+    },
+    {
+      "trajectory_id": "GENERAL-1604363247692545504",
+      "step_id": 4,
+      "prep_time_s": 0.015723228454589844,
+      "forward_time_s": 0.8216497898101807,
+      "total_step_time_s": 0.8373730182647705
+    },
+    {
+      "trajectory_id": "GENERAL-9480819487964575740",
+      "step_id": 0,
+      "prep_time_s": 0.029982328414916992,
+      "forward_time_s": 2.4694122672080994,
+      "total_step_time_s": 2.4993945956230164
+    },
+    {
+      "trajectory_id": "GENERAL-9480819487964575740",
+      "step_id": 1,
+      "prep_time_s": 0.04311347007751465,
+      "forward_time_s": 2.4694122672080994,
+      "total_step_time_s": 2.512525737285614
+    },
+    {
+      "trajectory_id": "GENERAL-9480819487964575740",
+      "step_id": 2,
+      "prep_time_s": 0.039306640625,
+      "forward_time_s": 2.4694122672080994,
+      "total_step_time_s": 2.5087189078330994
+    },
+    {
+      "trajectory_id": "GENERAL-9480819487964575740",
+      "step_id": 3,
+      "prep_time_s": 0.03910517692565918,
+      "forward_time_s": 2.4694122672080994,
+      "total_step_time_s": 2.5085174441337585
+    },
+    {
+      "trajectory_id": "GENERAL-9480819487964575740",
+      "step_id": 4,
+      "prep_time_s": 0.025289058685302734,
+      "forward_time_s": 2.662248373031616,
+      "total_step_time_s": 2.687537431716919
+    },
+    {
+      "trajectory_id": "GENERAL-6140078948705078811",
+      "step_id": 0,
+      "prep_time_s": 0.03038191795349121,
+      "forward_time_s": 1.9784644842147827,
+      "total_step_time_s": 2.008846402168274
+    },
+    {
+      "trajectory_id": "GENERAL-6140078948705078811",
+      "step_id": 1,
+      "prep_time_s": 0.04154706001281738,
+      "forward_time_s": 1.9784644842147827,
+      "total_step_time_s": 2.0200115442276
+    },
+    {
+      "trajectory_id": "GENERAL-6140078948705078811",
+      "step_id": 2,
+      "prep_time_s": 0.03702044486999512,
+      "forward_time_s": 1.9784644842147827,
+      "total_step_time_s": 2.015484929084778
+    },
+    {
+      "trajectory_id": "GENERAL-6140078948705078811",
+      "step_id": 3,
+      "prep_time_s": 0.03515481948852539,
+      "forward_time_s": 1.9784644842147827,
+      "total_step_time_s": 2.013619303703308
+    },
+    {
+      "trajectory_id": "GENERAL-6140078948705078811",
+      "step_id": 4,
+      "prep_time_s": 0.024062633514404297,
+      "forward_time_s": 1.853633165359497,
+      "total_step_time_s": 1.8776957988739014
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 0,
+      "prep_time_s": 0.027095556259155273,
+      "forward_time_s": 4.992117404937744,
+      "total_step_time_s": 5.019212961196899
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 1,
+      "prep_time_s": 0.03894829750061035,
+      "forward_time_s": 4.992117404937744,
+      "total_step_time_s": 5.0310657024383545
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 2,
+      "prep_time_s": 0.03403759002685547,
+      "forward_time_s": 4.992117404937744,
+      "total_step_time_s": 5.0261549949646
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 3,
+      "prep_time_s": 0.03696608543395996,
+      "forward_time_s": 4.992117404937744,
+      "total_step_time_s": 5.029083490371704
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 4,
+      "prep_time_s": 0.03745436668395996,
+      "forward_time_s": 2.368969122568766,
+      "total_step_time_s": 2.406423489252726
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 5,
+      "prep_time_s": 0.04015398025512695,
+      "forward_time_s": 2.368969122568766,
+      "total_step_time_s": 2.409123102823893
+    },
+    {
+      "trajectory_id": "GENERAL-16067428391268912076",
+      "step_id": 6,
+      "prep_time_s": 0.026523590087890625,
+      "forward_time_s": 2.368969122568766,
+      "total_step_time_s": 2.3954927126566568
+    },
+    {
+      "trajectory_id": "GENERAL-8435423094331006260",
+      "step_id": 0,
+      "prep_time_s": 0.01695728302001953,
+      "forward_time_s": 1.088354766368866,
+      "total_step_time_s": 1.1053120493888855
+    },
+    {
+      "trajectory_id": "GENERAL-8435423094331006260",
+      "step_id": 1,
+      "prep_time_s": 0.023791074752807617,
+      "forward_time_s": 1.088354766368866,
+      "total_step_time_s": 1.1121458411216736
+    },
+    {
+      "trajectory_id": "GENERAL-8435423094331006260",
+      "step_id": 2,
+      "prep_time_s": 0.022653579711914062,
+      "forward_time_s": 1.088354766368866,
+      "total_step_time_s": 1.11100834608078
+    },
+    {
+      "trajectory_id": "GENERAL-8435423094331006260",
+      "step_id": 3,
+      "prep_time_s": 0.024846792221069336,
+      "forward_time_s": 1.088354766368866,
+      "total_step_time_s": 1.1132015585899353
+    },
+    {
+      "trajectory_id": "GENERAL-8435423094331006260",
+      "step_id": 4,
+      "prep_time_s": 0.01814866065979004,
+      "forward_time_s": 1.0398502349853516,
+      "total_step_time_s": 1.0579988956451416
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 0,
+      "prep_time_s": 0.028348445892333984,
+      "forward_time_s": 1.99575674533844,
+      "total_step_time_s": 2.024105191230774
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 1,
+      "prep_time_s": 0.03941226005554199,
+      "forward_time_s": 1.99575674533844,
+      "total_step_time_s": 2.035169005393982
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 2,
+      "prep_time_s": 0.03476572036743164,
+      "forward_time_s": 1.99575674533844,
+      "total_step_time_s": 2.0305224657058716
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 3,
+      "prep_time_s": 0.036141157150268555,
+      "forward_time_s": 1.99575674533844,
+      "total_step_time_s": 2.0318979024887085
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 4,
+      "prep_time_s": 0.03525090217590332,
+      "forward_time_s": 1.9191787242889404,
+      "total_step_time_s": 1.9544296264648438
+    },
+    {
+      "trajectory_id": "GENERAL-12103230808998346985",
+      "step_id": 5,
+      "prep_time_s": 0.023482561111450195,
+      "forward_time_s": 1.9191787242889404,
+      "total_step_time_s": 1.9426612854003906
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 0,
+      "prep_time_s": 0.010212421417236328,
+      "forward_time_s": 1.265516996383667,
+      "total_step_time_s": 1.2757294178009033
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 1,
+      "prep_time_s": 0.013712406158447266,
+      "forward_time_s": 1.265516996383667,
+      "total_step_time_s": 1.2792294025421143
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 2,
+      "prep_time_s": 0.01175999641418457,
+      "forward_time_s": 1.265516996383667,
+      "total_step_time_s": 1.2772769927978516
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 3,
+      "prep_time_s": 0.012062311172485352,
+      "forward_time_s": 1.265516996383667,
+      "total_step_time_s": 1.2775793075561523
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 4,
+      "prep_time_s": 0.014670610427856445,
+      "forward_time_s": 0.5832725365956625,
+      "total_step_time_s": 0.5979431470235189
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 5,
+      "prep_time_s": 0.016802310943603516,
+      "forward_time_s": 0.5832725365956625,
+      "total_step_time_s": 0.600074847539266
+    },
+    {
+      "trajectory_id": "GENERAL-14886744974449445171",
+      "step_id": 6,
+      "prep_time_s": 0.01123952865600586,
+      "forward_time_s": 0.5832725365956625,
+      "total_step_time_s": 0.5945120652516683
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 0,
+      "prep_time_s": 0.01593637466430664,
+      "forward_time_s": 1.0015790462493896,
+      "total_step_time_s": 1.0175154209136963
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 1,
+      "prep_time_s": 0.024595260620117188,
+      "forward_time_s": 1.0015790462493896,
+      "total_step_time_s": 1.0261743068695068
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 2,
+      "prep_time_s": 0.028485536575317383,
+      "forward_time_s": 1.0015790462493896,
+      "total_step_time_s": 1.030064582824707
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 3,
+      "prep_time_s": 0.029967546463012695,
+      "forward_time_s": 1.0015790462493896,
+      "total_step_time_s": 1.0315465927124023
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 4,
+      "prep_time_s": 0.027587175369262695,
+      "forward_time_s": 1.0610471963882446,
+      "total_step_time_s": 1.0886343717575073
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 5,
+      "prep_time_s": 0.024449825286865234,
+      "forward_time_s": 1.0610471963882446,
+      "total_step_time_s": 1.0854970216751099
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 6,
+      "prep_time_s": 0.024180173873901367,
+      "forward_time_s": 1.0610471963882446,
+      "total_step_time_s": 1.085227370262146
+    },
+    {
+      "trajectory_id": "GENERAL-18213420694895571170",
+      "step_id": 7,
+      "prep_time_s": 0.01740431785583496,
+      "forward_time_s": 1.0610471963882446,
+      "total_step_time_s": 1.0784515142440796
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 0,
+      "prep_time_s": 0.026410579681396484,
+      "forward_time_s": 1.8213294744491577,
+      "total_step_time_s": 1.8477400541305542
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 1,
+      "prep_time_s": 0.04270052909851074,
+      "forward_time_s": 1.8213294744491577,
+      "total_step_time_s": 1.8640300035476685
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 2,
+      "prep_time_s": 0.048584699630737305,
+      "forward_time_s": 1.8213294744491577,
+      "total_step_time_s": 1.869914174079895
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 3,
+      "prep_time_s": 0.04578089714050293,
+      "forward_time_s": 1.8213294744491577,
+      "total_step_time_s": 1.8671103715896606
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 4,
+      "prep_time_s": 0.04271697998046875,
+      "forward_time_s": 1.862696349620819,
+      "total_step_time_s": 1.9054133296012878
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 5,
+      "prep_time_s": 0.03976297378540039,
+      "forward_time_s": 1.862696349620819,
+      "total_step_time_s": 1.9024593234062195
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 6,
+      "prep_time_s": 0.03962969779968262,
+      "forward_time_s": 1.862696349620819,
+      "total_step_time_s": 1.9023260474205017
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 7,
+      "prep_time_s": 0.03834676742553711,
+      "forward_time_s": 1.862696349620819,
+      "total_step_time_s": 1.9010431170463562
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 8,
+      "prep_time_s": 0.03983306884765625,
+      "forward_time_s": 1.9804543256759644,
+      "total_step_time_s": 2.0202873945236206
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 9,
+      "prep_time_s": 0.03960824012756348,
+      "forward_time_s": 1.9804543256759644,
+      "total_step_time_s": 2.020062565803528
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 10,
+      "prep_time_s": 0.04162287712097168,
+      "forward_time_s": 1.9804543256759644,
+      "total_step_time_s": 2.022077202796936
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 11,
+      "prep_time_s": 0.04667353630065918,
+      "forward_time_s": 1.9804543256759644,
+      "total_step_time_s": 2.0271278619766235
+    },
+    {
+      "trajectory_id": "GENERAL-3505878779025765897",
+      "step_id": 12,
+      "prep_time_s": 0.033721923828125,
+      "forward_time_s": 4.106511354446411,
+      "total_step_time_s": 4.140233278274536
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 1,
+      "prep_time_s": 0.02718353271484375,
+      "forward_time_s": 1.766642451286316,
+      "total_step_time_s": 1.7938259840011597
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 2,
+      "prep_time_s": 0.039284467697143555,
+      "forward_time_s": 1.766642451286316,
+      "total_step_time_s": 1.8059269189834595
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 3,
+      "prep_time_s": 0.03889131546020508,
+      "forward_time_s": 1.766642451286316,
+      "total_step_time_s": 1.805533766746521
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 4,
+      "prep_time_s": 0.03908061981201172,
+      "forward_time_s": 1.766642451286316,
+      "total_step_time_s": 1.8057230710983276
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 5,
+      "prep_time_s": 0.0394442081451416,
+      "forward_time_s": 2.133936643600464,
+      "total_step_time_s": 2.1733808517456055
+    },
+    {
+      "trajectory_id": "GENERAL-8432707523191828809",
+      "step_id": 6,
+      "prep_time_s": 0.02313542366027832,
+      "forward_time_s": 2.133936643600464,
+      "total_step_time_s": 2.157072067260742
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 0,
+      "prep_time_s": 0.02786111831665039,
+      "forward_time_s": 1.5139922499656677,
+      "total_step_time_s": 1.5418533682823181
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 1,
+      "prep_time_s": 0.04350781440734863,
+      "forward_time_s": 1.5139922499656677,
+      "total_step_time_s": 1.5575000643730164
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 2,
+      "prep_time_s": 0.04303765296936035,
+      "forward_time_s": 1.5139922499656677,
+      "total_step_time_s": 1.557029902935028
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 3,
+      "prep_time_s": 0.03847813606262207,
+      "forward_time_s": 1.5139922499656677,
+      "total_step_time_s": 1.5524703860282898
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 4,
+      "prep_time_s": 0.0337522029876709,
+      "forward_time_s": 1.8664171695709229,
+      "total_step_time_s": 1.9001693725585938
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 5,
+      "prep_time_s": 0.03571963310241699,
+      "forward_time_s": 1.8664171695709229,
+      "total_step_time_s": 1.9021368026733398
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 6,
+      "prep_time_s": 0.03766798973083496,
+      "forward_time_s": 1.8664171695709229,
+      "total_step_time_s": 1.9040851593017578
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 7,
+      "prep_time_s": 0.04097747802734375,
+      "forward_time_s": 1.8664171695709229,
+      "total_step_time_s": 1.9073946475982666
+    },
+    {
+      "trajectory_id": "GENERAL-9008615915267688082",
+      "step_id": 8,
+      "prep_time_s": 0.027484893798828125,
+      "forward_time_s": 1.2771797180175781,
+      "total_step_time_s": 1.3046646118164062
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 0,
+      "prep_time_s": 0.009135723114013672,
+      "forward_time_s": 0.500106155872345,
+      "total_step_time_s": 0.5092418789863586
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 1,
+      "prep_time_s": 0.01225423812866211,
+      "forward_time_s": 0.500106155872345,
+      "total_step_time_s": 0.5123603940010071
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 2,
+      "prep_time_s": 0.012894392013549805,
+      "forward_time_s": 0.500106155872345,
+      "total_step_time_s": 0.5130005478858948
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 3,
+      "prep_time_s": 0.012279272079467773,
+      "forward_time_s": 0.500106155872345,
+      "total_step_time_s": 0.5123854279518127
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 4,
+      "prep_time_s": 0.012389659881591797,
+      "forward_time_s": 0.7317191958427429,
+      "total_step_time_s": 0.7441088557243347
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 5,
+      "prep_time_s": 0.010983467102050781,
+      "forward_time_s": 0.7317191958427429,
+      "total_step_time_s": 0.7427026629447937
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 6,
+      "prep_time_s": 0.010492801666259766,
+      "forward_time_s": 0.7317191958427429,
+      "total_step_time_s": 0.7422119975090027
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 7,
+      "prep_time_s": 0.011601924896240234,
+      "forward_time_s": 0.7317191958427429,
+      "total_step_time_s": 0.7433211207389832
+    },
+    {
+      "trajectory_id": "GENERAL-8520098391647924657",
+      "step_id": 8,
+      "prep_time_s": 0.008612632751464844,
+      "forward_time_s": 0.3520548343658447,
+      "total_step_time_s": 0.36066746711730957
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 0,
+      "prep_time_s": 0.016630887985229492,
+      "forward_time_s": 3.13079172372818,
+      "total_step_time_s": 3.1474226117134094
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 1,
+      "prep_time_s": 0.02343893051147461,
+      "forward_time_s": 3.13079172372818,
+      "total_step_time_s": 3.1542306542396545
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 2,
+      "prep_time_s": 0.024283647537231445,
+      "forward_time_s": 3.13079172372818,
+      "total_step_time_s": 3.1550753712654114
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 3,
+      "prep_time_s": 0.02205634117126465,
+      "forward_time_s": 3.13079172372818,
+      "total_step_time_s": 3.1528480648994446
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 4,
+      "prep_time_s": 0.021146774291992188,
+      "forward_time_s": 1.0320228338241577,
+      "total_step_time_s": 1.05316960811615
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 5,
+      "prep_time_s": 0.021373510360717773,
+      "forward_time_s": 1.0320228338241577,
+      "total_step_time_s": 1.0533963441848755
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 6,
+      "prep_time_s": 0.020529508590698242,
+      "forward_time_s": 1.0320228338241577,
+      "total_step_time_s": 1.052552342414856
+    },
+    {
+      "trajectory_id": "GENERAL-17937435545346431575",
+      "step_id": 7,
+      "prep_time_s": 0.013876676559448242,
+      "forward_time_s": 1.0320228338241577,
+      "total_step_time_s": 1.045899510383606
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 0,
+      "prep_time_s": 0.028949975967407227,
+      "forward_time_s": 1.6895052790641785,
+      "total_step_time_s": 1.7184552550315857
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 1,
+      "prep_time_s": 0.045057058334350586,
+      "forward_time_s": 1.6895052790641785,
+      "total_step_time_s": 1.734562337398529
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 2,
+      "prep_time_s": 0.04961442947387695,
+      "forward_time_s": 1.6895052790641785,
+      "total_step_time_s": 1.7391197085380554
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 3,
+      "prep_time_s": 0.04899954795837402,
+      "forward_time_s": 1.6895052790641785,
+      "total_step_time_s": 1.7385048270225525
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 4,
+      "prep_time_s": 0.04478597640991211,
+      "forward_time_s": 1.9023461937904358,
+      "total_step_time_s": 1.947132170200348
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 5,
+      "prep_time_s": 0.044063568115234375,
+      "forward_time_s": 1.9023461937904358,
+      "total_step_time_s": 1.9464097619056702
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 6,
+      "prep_time_s": 0.05116987228393555,
+      "forward_time_s": 1.9023461937904358,
+      "total_step_time_s": 1.9535160660743713
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 7,
+      "prep_time_s": 0.05959200859069824,
+      "forward_time_s": 1.9023461937904358,
+      "total_step_time_s": 1.961938202381134
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 8,
+      "prep_time_s": 0.05663275718688965,
+      "forward_time_s": 1.4632980823516846,
+      "total_step_time_s": 1.5199308395385742
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 9,
+      "prep_time_s": 0.05240678787231445,
+      "forward_time_s": 1.4632980823516846,
+      "total_step_time_s": 1.515704870223999
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 10,
+      "prep_time_s": 0.04809165000915527,
+      "forward_time_s": 1.4632980823516846,
+      "total_step_time_s": 1.5113897323608398
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 11,
+      "prep_time_s": 0.04747724533081055,
+      "forward_time_s": 1.4632980823516846,
+      "total_step_time_s": 1.5107753276824951
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 12,
+      "prep_time_s": 0.04543304443359375,
+      "forward_time_s": 1.8650190035502117,
+      "total_step_time_s": 1.9104520479838054
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 13,
+      "prep_time_s": 0.04567313194274902,
+      "forward_time_s": 1.8650190035502117,
+      "total_step_time_s": 1.9106921354929607
+    },
+    {
+      "trajectory_id": "GENERAL-8531797328161931379",
+      "step_id": 14,
+      "prep_time_s": 0.029654502868652344,
+      "forward_time_s": 1.8650190035502117,
+      "total_step_time_s": 1.894673506418864
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 0,
+      "prep_time_s": 0.0033304691314697266,
+      "forward_time_s": 0.5491740703582764,
+      "total_step_time_s": 0.5525045394897461
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 1,
+      "prep_time_s": 0.0067958831787109375,
+      "forward_time_s": 0.5491740703582764,
+      "total_step_time_s": 0.5559699535369873
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 2,
+      "prep_time_s": 0.007152557373046875,
+      "forward_time_s": 0.5491740703582764,
+      "total_step_time_s": 0.5563266277313232
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 3,
+      "prep_time_s": 0.007421731948852539,
+      "forward_time_s": 0.5491740703582764,
+      "total_step_time_s": 0.5565958023071289
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 4,
+      "prep_time_s": 0.00615239143371582,
+      "forward_time_s": 0.39285755157470703,
+      "total_step_time_s": 0.39900994300842285
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 5,
+      "prep_time_s": 0.005479335784912109,
+      "forward_time_s": 0.39285755157470703,
+      "total_step_time_s": 0.39833688735961914
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 6,
+      "prep_time_s": 0.005484104156494141,
+      "forward_time_s": 0.39285755157470703,
+      "total_step_time_s": 0.39834165573120117
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 7,
+      "prep_time_s": 0.00551915168762207,
+      "forward_time_s": 0.39285755157470703,
+      "total_step_time_s": 0.3983767032623291
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 8,
+      "prep_time_s": 0.005903005599975586,
+      "forward_time_s": 0.6260755856831869,
+      "total_step_time_s": 0.6319785912831625
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 9,
+      "prep_time_s": 0.00586247444152832,
+      "forward_time_s": 0.6260755856831869,
+      "total_step_time_s": 0.6319380601247152
+    },
+    {
+      "trajectory_id": "GENERAL-5403997372438098850",
+      "step_id": 10,
+      "prep_time_s": 0.00392913818359375,
+      "forward_time_s": 0.6260755856831869,
+      "total_step_time_s": 0.6300047238667806
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 0,
+      "prep_time_s": 0.005903959274291992,
+      "forward_time_s": 0.7066976428031921,
+      "total_step_time_s": 0.7126016020774841
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 1,
+      "prep_time_s": 0.00865030288696289,
+      "forward_time_s": 0.7066976428031921,
+      "total_step_time_s": 0.715347945690155
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 2,
+      "prep_time_s": 0.007236003875732422,
+      "forward_time_s": 0.7066976428031921,
+      "total_step_time_s": 0.7139336466789246
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 3,
+      "prep_time_s": 0.007473468780517578,
+      "forward_time_s": 0.7066976428031921,
+      "total_step_time_s": 0.7141711115837097
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 4,
+      "prep_time_s": 0.006485462188720703,
+      "forward_time_s": 0.5406510829925537,
+      "total_step_time_s": 0.5471365451812744
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 5,
+      "prep_time_s": 0.0058019161224365234,
+      "forward_time_s": 0.5406510829925537,
+      "total_step_time_s": 0.5464529991149902
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 6,
+      "prep_time_s": 0.005401134490966797,
+      "forward_time_s": 0.5406510829925537,
+      "total_step_time_s": 0.5460522174835205
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 7,
+      "prep_time_s": 0.004853963851928711,
+      "forward_time_s": 0.5406510829925537,
+      "total_step_time_s": 0.5455050468444824
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 8,
+      "prep_time_s": 0.005702018737792969,
+      "forward_time_s": 0.5686056613922119,
+      "total_step_time_s": 0.5743076801300049
+    },
+    {
+      "trajectory_id": "GENERAL-8557916194930616441",
+      "step_id": 9,
+      "prep_time_s": 0.003835916519165039,
+      "forward_time_s": 0.5686056613922119,
+      "total_step_time_s": 0.572441577911377
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 0,
+      "prep_time_s": 0.027272939682006836,
+      "forward_time_s": 1.4442522525787354,
+      "total_step_time_s": 1.4715251922607422
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 1,
+      "prep_time_s": 0.041448116302490234,
+      "forward_time_s": 1.4442522525787354,
+      "total_step_time_s": 1.4857003688812256
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 2,
+      "prep_time_s": 0.036657094955444336,
+      "forward_time_s": 1.4442522525787354,
+      "total_step_time_s": 1.4809093475341797
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 3,
+      "prep_time_s": 0.03708004951477051,
+      "forward_time_s": 1.4442522525787354,
+      "total_step_time_s": 1.4813323020935059
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 4,
+      "prep_time_s": 0.038204193115234375,
+      "forward_time_s": 1.8608968257904053,
+      "total_step_time_s": 1.8991010189056396
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 5,
+      "prep_time_s": 0.042331695556640625,
+      "forward_time_s": 1.8608968257904053,
+      "total_step_time_s": 1.903228521347046
+    },
+    {
+      "trajectory_id": "GENERAL-6633339444240917121",
+      "step_id": 6,
+      "prep_time_s": 0.03160834312438965,
+      "forward_time_s": 1.8608968257904053,
+      "total_step_time_s": 1.892505168914795
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 0,
+      "prep_time_s": 0.01926255226135254,
+      "forward_time_s": 1.0208913087844849,
+      "total_step_time_s": 1.0401538610458374
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 1,
+      "prep_time_s": 0.025066614151000977,
+      "forward_time_s": 1.0208913087844849,
+      "total_step_time_s": 1.0459579229354858
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 2,
+      "prep_time_s": 0.022952795028686523,
+      "forward_time_s": 1.0208913087844849,
+      "total_step_time_s": 1.0438441038131714
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 3,
+      "prep_time_s": 0.02050471305847168,
+      "forward_time_s": 1.0208913087844849,
+      "total_step_time_s": 1.0413960218429565
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 4,
+      "prep_time_s": 0.023389101028442383,
+      "forward_time_s": 1.2545912265777588,
+      "total_step_time_s": 1.2779803276062012
+    },
+    {
+      "trajectory_id": "GENERAL-2208157105686190950",
+      "step_id": 5,
+      "prep_time_s": 0.015675067901611328,
+      "forward_time_s": 1.2545912265777588,
+      "total_step_time_s": 1.2702662944793701
+    },
+    {
+      "trajectory_id": "GENERAL-9497214445230707864",
+      "step_id": 0,
+      "prep_time_s": 0.0167844295501709,
+      "forward_time_s": 1.4791953563690186,
+      "total_step_time_s": 1.4959797859191895
+    },
+    {
+      "trajectory_id": "GENERAL-9497214445230707864",
+      "step_id": 1,
+      "prep_time_s": 0.023201465606689453,
+      "forward_time_s": 1.4791953563690186,
+      "total_step_time_s": 1.502396821975708
+    },
+    {
+      "trajectory_id": "GENERAL-9497214445230707864",
+      "step_id": 2,
+      "prep_time_s": 0.02088451385498047,
+      "forward_time_s": 1.4791953563690186,
+      "total_step_time_s": 1.500079870223999
+    },
+    {
+      "trajectory_id": "GENERAL-9497214445230707864",
+      "step_id": 3,
+      "prep_time_s": 0.02173638343811035,
+      "forward_time_s": 1.4791953563690186,
+      "total_step_time_s": 1.500931739807129
+    },
+    {
+      "trajectory_id": "GENERAL-9497214445230707864",
+      "step_id": 4,
+      "prep_time_s": 0.015088319778442383,
+      "forward_time_s": 1.3737831115722656,
+      "total_step_time_s": 1.388871431350708
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 0,
+      "prep_time_s": 0.02811288833618164,
+      "forward_time_s": 1.994408130645752,
+      "total_step_time_s": 2.0225210189819336
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 1,
+      "prep_time_s": 0.03964424133300781,
+      "forward_time_s": 1.994408130645752,
+      "total_step_time_s": 2.0340523719787598
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 2,
+      "prep_time_s": 0.035350799560546875,
+      "forward_time_s": 1.994408130645752,
+      "total_step_time_s": 2.029758930206299
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 3,
+      "prep_time_s": 0.03622937202453613,
+      "forward_time_s": 1.994408130645752,
+      "total_step_time_s": 2.030637502670288
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 4,
+      "prep_time_s": 0.03499746322631836,
+      "forward_time_s": 5.117703378200531,
+      "total_step_time_s": 5.152700841426849
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 5,
+      "prep_time_s": 0.038045406341552734,
+      "forward_time_s": 5.117703378200531,
+      "total_step_time_s": 5.155748784542084
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 6,
+      "prep_time_s": 0.04039335250854492,
+      "forward_time_s": 5.117703378200531,
+      "total_step_time_s": 5.158096730709076
+    },
+    {
+      "trajectory_id": "GENERAL-5139004035101995341",
+      "step_id": 7,
+      "prep_time_s": 0.029377460479736328,
+      "forward_time_s": 5.117703378200531,
+      "total_step_time_s": 5.147080838680267
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 0,
+      "prep_time_s": 0.016467809677124023,
+      "forward_time_s": 1.0947619080543518,
+      "total_step_time_s": 1.1112297177314758
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 1,
+      "prep_time_s": 0.022701263427734375,
+      "forward_time_s": 1.0947619080543518,
+      "total_step_time_s": 1.1174631714820862
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 2,
+      "prep_time_s": 0.020194530487060547,
+      "forward_time_s": 1.0947619080543518,
+      "total_step_time_s": 1.1149564385414124
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 3,
+      "prep_time_s": 0.019359588623046875,
+      "forward_time_s": 1.0947619080543518,
+      "total_step_time_s": 1.1141214966773987
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 4,
+      "prep_time_s": 0.020870685577392578,
+      "forward_time_s": 1.0493590831756592,
+      "total_step_time_s": 1.0702297687530518
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 5,
+      "prep_time_s": 0.01418614387512207,
+      "forward_time_s": 1.0493590831756592,
+      "total_step_time_s": 1.0635452270507812
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 7,
+      "prep_time_s": 0.014199018478393555,
+      "forward_time_s": 1.0493590831756592,
+      "total_step_time_s": 1.0635581016540527
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 8,
+      "prep_time_s": 0.022019624710083008,
+      "forward_time_s": 1.0493590831756592,
+      "total_step_time_s": 1.0713787078857422
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 9,
+      "prep_time_s": 0.021456480026245117,
+      "forward_time_s": 1.1776795387268066,
+      "total_step_time_s": 1.1991360187530518
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 10,
+      "prep_time_s": 0.021732568740844727,
+      "forward_time_s": 1.1776795387268066,
+      "total_step_time_s": 1.1994121074676514
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 11,
+      "prep_time_s": 0.02223801612854004,
+      "forward_time_s": 1.1776795387268066,
+      "total_step_time_s": 1.1999175548553467
+    },
+    {
+      "trajectory_id": "GENERAL-9710347293192768116",
+      "step_id": 12,
+      "prep_time_s": 0.015759706497192383,
+      "forward_time_s": 1.1776795387268066,
+      "total_step_time_s": 1.193439245223999
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 0,
+      "prep_time_s": 0.03274726867675781,
+      "forward_time_s": 1.5792951583862305,
+      "total_step_time_s": 1.6120424270629883
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 1,
+      "prep_time_s": 0.04440426826477051,
+      "forward_time_s": 1.5792951583862305,
+      "total_step_time_s": 1.623699426651001
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 2,
+      "prep_time_s": 0.041167259216308594,
+      "forward_time_s": 1.5792951583862305,
+      "total_step_time_s": 1.620462417602539
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 3,
+      "prep_time_s": 0.03733205795288086,
+      "forward_time_s": 1.5792951583862305,
+      "total_step_time_s": 1.6166272163391113
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 4,
+      "prep_time_s": 0.038628578186035156,
+      "forward_time_s": 1.493353247642517,
+      "total_step_time_s": 1.5319818258285522
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 5,
+      "prep_time_s": 0.039392709732055664,
+      "forward_time_s": 1.493353247642517,
+      "total_step_time_s": 1.5327459573745728
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 6,
+      "prep_time_s": 0.04042506217956543,
+      "forward_time_s": 1.493353247642517,
+      "total_step_time_s": 1.5337783098220825
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 7,
+      "prep_time_s": 0.041069746017456055,
+      "forward_time_s": 1.493353247642517,
+      "total_step_time_s": 1.5344229936599731
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 8,
+      "prep_time_s": 0.04878044128417969,
+      "forward_time_s": 2.0513973236083984,
+      "total_step_time_s": 2.100177764892578
+    },
+    {
+      "trajectory_id": "GENERAL-17813729837011096047",
+      "step_id": 9,
+      "prep_time_s": 0.0344545841217041,
+      "forward_time_s": 2.0513973236083984,
+      "total_step_time_s": 2.0858519077301025
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 0,
+      "prep_time_s": 0.019833087921142578,
+      "forward_time_s": 1.1081196069717407,
+      "total_step_time_s": 1.1279526948928833
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 1,
+      "prep_time_s": 0.02681732177734375,
+      "forward_time_s": 1.1081196069717407,
+      "total_step_time_s": 1.1349369287490845
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 2,
+      "prep_time_s": 0.023374557495117188,
+      "forward_time_s": 1.1081196069717407,
+      "total_step_time_s": 1.131494164466858
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 3,
+      "prep_time_s": 0.02235722541809082,
+      "forward_time_s": 1.1081196069717407,
+      "total_step_time_s": 1.1304768323898315
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 4,
+      "prep_time_s": 0.023569345474243164,
+      "forward_time_s": 0.8485327363014221,
+      "total_step_time_s": 0.8721020817756653
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 5,
+      "prep_time_s": 0.02288818359375,
+      "forward_time_s": 0.8485327363014221,
+      "total_step_time_s": 0.8714209198951721
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 6,
+      "prep_time_s": 0.02320265769958496,
+      "forward_time_s": 0.8485327363014221,
+      "total_step_time_s": 0.8717353940010071
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 7,
+      "prep_time_s": 0.023244380950927734,
+      "forward_time_s": 0.8485327363014221,
+      "total_step_time_s": 0.8717771172523499
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 8,
+      "prep_time_s": 0.022179126739501953,
+      "forward_time_s": 1.4345723390579224,
+      "total_step_time_s": 1.4567514657974243
+    },
+    {
+      "trajectory_id": "GENERAL-5681903146316387388",
+      "step_id": 9,
+      "prep_time_s": 0.014264583587646484,
+      "forward_time_s": 1.4345723390579224,
+      "total_step_time_s": 1.4488369226455688
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 0,
+      "prep_time_s": 0.009431600570678711,
+      "forward_time_s": 0.6621844172477722,
+      "total_step_time_s": 0.6716160178184509
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 1,
+      "prep_time_s": 0.013389348983764648,
+      "forward_time_s": 0.6621844172477722,
+      "total_step_time_s": 0.6755737662315369
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 2,
+      "prep_time_s": 0.015484333038330078,
+      "forward_time_s": 0.6621844172477722,
+      "total_step_time_s": 0.6776687502861023
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 3,
+      "prep_time_s": 0.015788793563842773,
+      "forward_time_s": 0.6621844172477722,
+      "total_step_time_s": 0.677973210811615
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 4,
+      "prep_time_s": 0.014876365661621094,
+      "forward_time_s": 0.670548677444458,
+      "total_step_time_s": 0.6854250431060791
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 5,
+      "prep_time_s": 0.012213945388793945,
+      "forward_time_s": 0.670548677444458,
+      "total_step_time_s": 0.682762622833252
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 6,
+      "prep_time_s": 0.011664152145385742,
+      "forward_time_s": 0.670548677444458,
+      "total_step_time_s": 0.6822128295898438
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 7,
+      "prep_time_s": 0.01288294792175293,
+      "forward_time_s": 0.670548677444458,
+      "total_step_time_s": 0.6834316253662109
+    },
+    {
+      "trajectory_id": "GENERAL-7431855250715279623",
+      "step_id": 8,
+      "prep_time_s": 0.009615898132324219,
+      "forward_time_s": 0.9816989898681641,
+      "total_step_time_s": 0.9913148880004883
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 0,
+      "prep_time_s": 0.007006168365478516,
+      "forward_time_s": 1.0971041917800903,
+      "total_step_time_s": 1.1041103601455688
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 1,
+      "prep_time_s": 0.008785486221313477,
+      "forward_time_s": 1.0971041917800903,
+      "total_step_time_s": 1.1058896780014038
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 2,
+      "prep_time_s": 0.006583690643310547,
+      "forward_time_s": 1.0971041917800903,
+      "total_step_time_s": 1.1036878824234009
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 3,
+      "prep_time_s": 0.005419015884399414,
+      "forward_time_s": 1.0971041917800903,
+      "total_step_time_s": 1.1025232076644897
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 4,
+      "prep_time_s": 0.0062978267669677734,
+      "forward_time_s": 0.39630115032196045,
+      "total_step_time_s": 0.4025989770889282
+    },
+    {
+      "trajectory_id": "GENERAL-8249936597222180825",
+      "step_id": 5,
+      "prep_time_s": 0.004355192184448242,
+      "forward_time_s": 0.39630115032196045,
+      "total_step_time_s": 0.4006563425064087
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 0,
+      "prep_time_s": 0.017038822174072266,
+      "forward_time_s": 1.1527595520019531,
+      "total_step_time_s": 1.1697983741760254
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 1,
+      "prep_time_s": 0.02575540542602539,
+      "forward_time_s": 1.1527595520019531,
+      "total_step_time_s": 1.1785149574279785
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 2,
+      "prep_time_s": 0.02854633331298828,
+      "forward_time_s": 1.1527595520019531,
+      "total_step_time_s": 1.1813058853149414
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 3,
+      "prep_time_s": 0.025276660919189453,
+      "forward_time_s": 1.1527595520019531,
+      "total_step_time_s": 1.1780362129211426
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 4,
+      "prep_time_s": 0.024683475494384766,
+      "forward_time_s": 2.0675946474075317,
+      "total_step_time_s": 2.0922781229019165
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 5,
+      "prep_time_s": 0.02365398406982422,
+      "forward_time_s": 2.0675946474075317,
+      "total_step_time_s": 2.091248631477356
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 6,
+      "prep_time_s": 0.026000022888183594,
+      "forward_time_s": 2.0675946474075317,
+      "total_step_time_s": 2.0935946702957153
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 7,
+      "prep_time_s": 0.027415752410888672,
+      "forward_time_s": 2.0675946474075317,
+      "total_step_time_s": 2.0950103998184204
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 8,
+      "prep_time_s": 0.025537490844726562,
+      "forward_time_s": 1.486200491587321,
+      "total_step_time_s": 1.5117379824320476
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 9,
+      "prep_time_s": 0.025539398193359375,
+      "forward_time_s": 1.486200491587321,
+      "total_step_time_s": 1.5117398897806804
+    },
+    {
+      "trajectory_id": "GENERAL-13305179104171510189",
+      "step_id": 10,
+      "prep_time_s": 0.01627039909362793,
+      "forward_time_s": 1.486200491587321,
+      "total_step_time_s": 1.502470890680949
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 0,
+      "prep_time_s": 0.031702518463134766,
+      "forward_time_s": 1.5464619398117065,
+      "total_step_time_s": 1.5781644582748413
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 1,
+      "prep_time_s": 0.042320966720581055,
+      "forward_time_s": 1.5464619398117065,
+      "total_step_time_s": 1.5887829065322876
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 2,
+      "prep_time_s": 0.038636207580566406,
+      "forward_time_s": 1.5464619398117065,
+      "total_step_time_s": 1.585098147392273
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 3,
+      "prep_time_s": 0.034339189529418945,
+      "forward_time_s": 1.5464619398117065,
+      "total_step_time_s": 1.5808011293411255
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 4,
+      "prep_time_s": 0.03467202186584473,
+      "forward_time_s": 1.5536531607309978,
+      "total_step_time_s": 1.5883251825968425
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 5,
+      "prep_time_s": 0.03458261489868164,
+      "forward_time_s": 1.5536531607309978,
+      "total_step_time_s": 1.5882357756296794
+    },
+    {
+      "trajectory_id": "GENERAL-7035599558119234249",
+      "step_id": 6,
+      "prep_time_s": 0.02373790740966797,
+      "forward_time_s": 1.5536531607309978,
+      "total_step_time_s": 1.5773910681406658
+    },
+    {
+      "trajectory_id": "GENERAL-5239621015561636912",
+      "step_id": 0,
+      "prep_time_s": 0.028275489807128906,
+      "forward_time_s": 1.4010144472122192,
+      "total_step_time_s": 1.4292899370193481
+    },
+    {
+      "trajectory_id": "GENERAL-5239621015561636912",
+      "step_id": 1,
+      "prep_time_s": 0.027897119522094727,
+      "forward_time_s": 1.4010144472122192,
+      "total_step_time_s": 1.428911566734314
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 0,
+      "prep_time_s": 0.014561653137207031,
+      "forward_time_s": 1.5681104063987732,
+      "total_step_time_s": 1.5826720595359802
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 1,
+      "prep_time_s": 0.020830392837524414,
+      "forward_time_s": 1.5681104063987732,
+      "total_step_time_s": 1.5889407992362976
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 2,
+      "prep_time_s": 0.014037847518920898,
+      "forward_time_s": 1.5681104063987732,
+      "total_step_time_s": 1.582148253917694
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 4,
+      "prep_time_s": 0.014967918395996094,
+      "forward_time_s": 1.5681104063987732,
+      "total_step_time_s": 1.5830783247947693
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 5,
+      "prep_time_s": 0.022602558135986328,
+      "forward_time_s": 1.0783228874206543,
+      "total_step_time_s": 1.1009254455566406
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 6,
+      "prep_time_s": 0.022003650665283203,
+      "forward_time_s": 1.0783228874206543,
+      "total_step_time_s": 1.1003265380859375
+    },
+    {
+      "trajectory_id": "GENERAL-7843630438968212752",
+      "step_id": 7,
+      "prep_time_s": 0.014693021774291992,
+      "forward_time_s": 1.0783228874206543,
+      "total_step_time_s": 1.0930159091949463
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 0,
+      "prep_time_s": 0.016668081283569336,
+      "forward_time_s": 1.0115081071853638,
+      "total_step_time_s": 1.028176188468933
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 1,
+      "prep_time_s": 0.025945186614990234,
+      "forward_time_s": 1.0115081071853638,
+      "total_step_time_s": 1.037453293800354
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 2,
+      "prep_time_s": 0.023147106170654297,
+      "forward_time_s": 1.0115081071853638,
+      "total_step_time_s": 1.034655213356018
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 3,
+      "prep_time_s": 0.022879838943481445,
+      "forward_time_s": 1.0115081071853638,
+      "total_step_time_s": 1.0343879461288452
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 4,
+      "prep_time_s": 0.01990222930908203,
+      "forward_time_s": 0.7692242860794067,
+      "total_step_time_s": 0.7891265153884888
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 5,
+      "prep_time_s": 0.019852638244628906,
+      "forward_time_s": 0.7692242860794067,
+      "total_step_time_s": 0.7890769243240356
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 6,
+      "prep_time_s": 0.013033866882324219,
+      "forward_time_s": 0.7692242860794067,
+      "total_step_time_s": 0.782258152961731
+    },
+    {
+      "trajectory_id": "GENERAL-6357508388235315054",
+      "step_id": 8,
+      "prep_time_s": 0.006555318832397461,
+      "forward_time_s": 0.7692242860794067,
+      "total_step_time_s": 0.7757796049118042
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 0,
+      "prep_time_s": 0.016339778900146484,
+      "forward_time_s": 0.7814961075782776,
+      "total_step_time_s": 0.7978358864784241
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 1,
+      "prep_time_s": 0.023398637771606445,
+      "forward_time_s": 0.7814961075782776,
+      "total_step_time_s": 0.804894745349884
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 2,
+      "prep_time_s": 0.024761199951171875,
+      "forward_time_s": 0.7814961075782776,
+      "total_step_time_s": 0.8062573075294495
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 3,
+      "prep_time_s": 0.021766185760498047,
+      "forward_time_s": 0.7814961075782776,
+      "total_step_time_s": 0.8032622933387756
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 4,
+      "prep_time_s": 0.024257421493530273,
+      "forward_time_s": 1.0483185648918152,
+      "total_step_time_s": 1.0725759863853455
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 5,
+      "prep_time_s": 0.02236032485961914,
+      "forward_time_s": 1.0483185648918152,
+      "total_step_time_s": 1.0706788897514343
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 6,
+      "prep_time_s": 0.024205446243286133,
+      "forward_time_s": 1.0483185648918152,
+      "total_step_time_s": 1.0725240111351013
+    },
+    {
+      "trajectory_id": "GENERAL-9325720687663106955",
+      "step_id": 7,
+      "prep_time_s": 0.015992403030395508,
+      "forward_time_s": 1.0483185648918152,
+      "total_step_time_s": 1.0643109679222107
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 0,
+      "prep_time_s": 0.02851700782775879,
+      "forward_time_s": 1.5799612402915955,
+      "total_step_time_s": 1.6084782481193542
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 1,
+      "prep_time_s": 0.039989471435546875,
+      "forward_time_s": 1.5799612402915955,
+      "total_step_time_s": 1.6199507117271423
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 2,
+      "prep_time_s": 0.049341440200805664,
+      "forward_time_s": 1.5799612402915955,
+      "total_step_time_s": 1.6293026804924011
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 3,
+      "prep_time_s": 0.04807257652282715,
+      "forward_time_s": 1.5799612402915955,
+      "total_step_time_s": 1.6280338168144226
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 4,
+      "prep_time_s": 0.04672551155090332,
+      "forward_time_s": 1.9912847876548767,
+      "total_step_time_s": 2.03801029920578
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 5,
+      "prep_time_s": 0.04386448860168457,
+      "forward_time_s": 1.9912847876548767,
+      "total_step_time_s": 2.0351492762565613
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 6,
+      "prep_time_s": 0.05240273475646973,
+      "forward_time_s": 1.9912847876548767,
+      "total_step_time_s": 2.0436875224113464
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 7,
+      "prep_time_s": 0.05597853660583496,
+      "forward_time_s": 1.9912847876548767,
+      "total_step_time_s": 2.0472633242607117
+    },
+    {
+      "trajectory_id": "GENERAL-2005228115158713278",
+      "step_id": 8,
+      "prep_time_s": 0.0369107723236084,
+      "forward_time_s": 1.4969875812530518,
+      "total_step_time_s": 1.5338983535766602
+    },
+    {
+      "trajectory_id": "GENERAL-6228131330763847141",
+      "step_id": 0,
+      "prep_time_s": 0.017420291900634766,
+      "forward_time_s": 1.3277379870414734,
+      "total_step_time_s": 1.3451582789421082
+    },
+    {
+      "trajectory_id": "GENERAL-6228131330763847141",
+      "step_id": 1,
+      "prep_time_s": 0.024454593658447266,
+      "forward_time_s": 1.3277379870414734,
+      "total_step_time_s": 1.3521925806999207
+    },
+    {
+      "trajectory_id": "GENERAL-6228131330763847141",
+      "step_id": 2,
+      "prep_time_s": 0.022317171096801758,
+      "forward_time_s": 1.3277379870414734,
+      "total_step_time_s": 1.3500551581382751
+    },
+    {
+      "trajectory_id": "GENERAL-6228131330763847141",
+      "step_id": 3,
+      "prep_time_s": 0.015140295028686523,
+      "forward_time_s": 1.3277379870414734,
+      "total_step_time_s": 1.34287828207016
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 0,
+      "prep_time_s": 0.016699552536010742,
+      "forward_time_s": 1.1417584419250488,
+      "total_step_time_s": 1.1584579944610596
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 1,
+      "prep_time_s": 0.022961854934692383,
+      "forward_time_s": 1.1417584419250488,
+      "total_step_time_s": 1.1647202968597412
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 2,
+      "prep_time_s": 0.02277398109436035,
+      "forward_time_s": 1.1417584419250488,
+      "total_step_time_s": 1.1645324230194092
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 3,
+      "prep_time_s": 0.020987749099731445,
+      "forward_time_s": 1.1417584419250488,
+      "total_step_time_s": 1.1627461910247803
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 4,
+      "prep_time_s": 0.02609539031982422,
+      "forward_time_s": 1.4173831939697266,
+      "total_step_time_s": 1.4434785842895508
+    },
+    {
+      "trajectory_id": "GENERAL-9743608387082578738",
+      "step_id": 5,
+      "prep_time_s": 0.019255399703979492,
+      "forward_time_s": 1.4173831939697266,
+      "total_step_time_s": 1.436638593673706
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 0,
+      "prep_time_s": 0.0058972835540771484,
+      "forward_time_s": 1.4282586574554443,
+      "total_step_time_s": 1.4341559410095215
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 1,
+      "prep_time_s": 0.007681846618652344,
+      "forward_time_s": 1.4282586574554443,
+      "total_step_time_s": 1.4359405040740967
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 2,
+      "prep_time_s": 0.00821065902709961,
+      "forward_time_s": 1.4282586574554443,
+      "total_step_time_s": 1.436469316482544
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 3,
+      "prep_time_s": 0.006435871124267578,
+      "forward_time_s": 1.4282586574554443,
+      "total_step_time_s": 1.434694528579712
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 4,
+      "prep_time_s": 0.006417512893676758,
+      "forward_time_s": 0.4984767436981201,
+      "total_step_time_s": 0.5048942565917969
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 5,
+      "prep_time_s": 0.005688667297363281,
+      "forward_time_s": 0.4984767436981201,
+      "total_step_time_s": 0.5041654109954834
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 6,
+      "prep_time_s": 0.005975246429443359,
+      "forward_time_s": 0.4984767436981201,
+      "total_step_time_s": 0.5044519901275635
+    },
+    {
+      "trajectory_id": "GENERAL-6663294301149505082",
+      "step_id": 7,
+      "prep_time_s": 0.004199028015136719,
+      "forward_time_s": 0.4984767436981201,
+      "total_step_time_s": 0.5026757717132568
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 0,
+      "prep_time_s": 0.02996540069580078,
+      "forward_time_s": 2.0171976685523987,
+      "total_step_time_s": 2.0471630692481995
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 1,
+      "prep_time_s": 0.04633951187133789,
+      "forward_time_s": 2.0171976685523987,
+      "total_step_time_s": 2.0635371804237366
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 2,
+      "prep_time_s": 0.0508112907409668,
+      "forward_time_s": 2.0171976685523987,
+      "total_step_time_s": 2.0680089592933655
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 3,
+      "prep_time_s": 0.04974794387817383,
+      "forward_time_s": 2.0171976685523987,
+      "total_step_time_s": 2.0669456124305725
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 4,
+      "prep_time_s": 0.04385828971862793,
+      "forward_time_s": 1.9897786378860474,
+      "total_step_time_s": 2.0336369276046753
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 5,
+      "prep_time_s": 0.04150986671447754,
+      "forward_time_s": 1.9897786378860474,
+      "total_step_time_s": 2.031288504600525
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 6,
+      "prep_time_s": 0.04630303382873535,
+      "forward_time_s": 1.9897786378860474,
+      "total_step_time_s": 2.0360816717147827
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 7,
+      "prep_time_s": 0.05031180381774902,
+      "forward_time_s": 1.9897786378860474,
+      "total_step_time_s": 2.0400904417037964
+    },
+    {
+      "trajectory_id": "GENERAL-9472906111368386954",
+      "step_id": 8,
+      "prep_time_s": 0.03364825248718262,
+      "forward_time_s": 1.9586405754089355,
+      "total_step_time_s": 1.9922888278961182
+    },
+    {
+      "trajectory_id": "GENERAL-17831160965447905307",
+      "step_id": 0,
+      "prep_time_s": 0.01675558090209961,
+      "forward_time_s": 1.4775733947753906,
+      "total_step_time_s": 1.4943289756774902
+    },
+    {
+      "trajectory_id": "GENERAL-17831160965447905307",
+      "step_id": 1,
+      "prep_time_s": 0.023470163345336914,
+      "forward_time_s": 1.4775733947753906,
+      "total_step_time_s": 1.5010435581207275
+    },
+    {
+      "trajectory_id": "GENERAL-17831160965447905307",
+      "step_id": 2,
+      "prep_time_s": 0.02157878875732422,
+      "forward_time_s": 1.4775733947753906,
+      "total_step_time_s": 1.4991521835327148
+    },
+    {
+      "trajectory_id": "GENERAL-17831160965447905307",
+      "step_id": 3,
+      "prep_time_s": 0.02247929573059082,
+      "forward_time_s": 1.4775733947753906,
+      "total_step_time_s": 1.5000526905059814
+    },
+    {
+      "trajectory_id": "GENERAL-17831160965447905307",
+      "step_id": 4,
+      "prep_time_s": 0.015975236892700195,
+      "forward_time_s": 1.13364839553833,
+      "total_step_time_s": 1.1496236324310303
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 0,
+      "prep_time_s": 0.012335777282714844,
+      "forward_time_s": 1.7941821813583374,
+      "total_step_time_s": 1.8065179586410522
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 2,
+      "prep_time_s": 0.02891993522644043,
+      "forward_time_s": 1.7941821813583374,
+      "total_step_time_s": 1.8231021165847778
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 3,
+      "prep_time_s": 0.04496955871582031,
+      "forward_time_s": 1.7941821813583374,
+      "total_step_time_s": 1.8391517400741577
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 4,
+      "prep_time_s": 0.04122447967529297,
+      "forward_time_s": 1.7941821813583374,
+      "total_step_time_s": 1.8354066610336304
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 5,
+      "prep_time_s": 0.04030871391296387,
+      "forward_time_s": 2.075117031733195,
+      "total_step_time_s": 2.1154257456461587
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 6,
+      "prep_time_s": 0.03494739532470703,
+      "forward_time_s": 2.075117031733195,
+      "total_step_time_s": 2.110064427057902
+    },
+    {
+      "trajectory_id": "GENERAL-5115990858452344645",
+      "step_id": 7,
+      "prep_time_s": 0.023444175720214844,
+      "forward_time_s": 2.075117031733195,
+      "total_step_time_s": 2.0985612074534097
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 0,
+      "prep_time_s": 0.0280759334564209,
+      "forward_time_s": 2.1714990735054016,
+      "total_step_time_s": 2.1995750069618225
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 1,
+      "prep_time_s": 0.03934001922607422,
+      "forward_time_s": 2.1714990735054016,
+      "total_step_time_s": 2.210839092731476
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 2,
+      "prep_time_s": 0.04054141044616699,
+      "forward_time_s": 2.1714990735054016,
+      "total_step_time_s": 2.2120404839515686
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 3,
+      "prep_time_s": 0.04043269157409668,
+      "forward_time_s": 2.1714990735054016,
+      "total_step_time_s": 2.2119317650794983
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 4,
+      "prep_time_s": 0.04483461380004883,
+      "forward_time_s": 1.871558427810669,
+      "total_step_time_s": 1.9163930416107178
+    },
+    {
+      "trajectory_id": "GENERAL-6855511783923353553",
+      "step_id": 5,
+      "prep_time_s": 0.032187700271606445,
+      "forward_time_s": 1.871558427810669,
+      "total_step_time_s": 1.9037461280822754
+    },
+    {
+      "trajectory_id": "GENERAL-7430342116990981328",
+      "step_id": 0,
+      "prep_time_s": 0.004626750946044922,
+      "forward_time_s": 0.8210466504096985,
+      "total_step_time_s": 0.8256734013557434
+    },
+    {
+      "trajectory_id": "GENERAL-7430342116990981328",
+      "step_id": 1,
+      "prep_time_s": 0.0060863494873046875,
+      "forward_time_s": 0.8210466504096985,
+      "total_step_time_s": 0.8271329998970032
+    },
+    {
+      "trajectory_id": "GENERAL-7430342116990981328",
+      "step_id": 2,
+      "prep_time_s": 0.005198001861572266,
+      "forward_time_s": 0.8210466504096985,
+      "total_step_time_s": 0.8262446522712708
+    },
+    {
+      "trajectory_id": "GENERAL-7430342116990981328",
+      "step_id": 3,
+      "prep_time_s": 0.005579233169555664,
+      "forward_time_s": 0.8210466504096985,
+      "total_step_time_s": 0.8266258835792542
+    },
+    {
+      "trajectory_id": "GENERAL-7430342116990981328",
+      "step_id": 4,
+      "prep_time_s": 0.004400014877319336,
+      "forward_time_s": 0.738187313079834,
+      "total_step_time_s": 0.7425873279571533
+    }
+  ]
+}

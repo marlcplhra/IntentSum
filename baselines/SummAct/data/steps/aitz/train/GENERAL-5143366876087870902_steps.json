@@ -1,0 +1,21 @@
+{
+  "steps": [
+    "Navigate to Alarm settings",
+    "Select day as Sunday",
+    "Set time to 11:00 AM",
+    "Repeat alarm daily",
+    "Choose default alert type",
+    "Enable vibration",
+    "Wake up to music",
+    "Select music provider as Spotify/Pandora/YouTube Music",
+    "Delete unwanted alarms",
+    "Set time to Monday at 3:28 PM",
+    "Set number of repeats to 5",
+    "Set time to Tuesday at 3:28 PM",
+    "Set time to Wednesday at 3:28 PM",
+    "Set time to Thursday at 3:28 PM",
+    "Set time to Friday at 3:28 PM",
+    "Set final alarm time to 7:00 PM"
+  ],
+  "traj_id": "GENERAL-5143366876087870902"
+}

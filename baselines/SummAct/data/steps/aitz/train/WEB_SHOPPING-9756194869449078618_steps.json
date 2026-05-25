@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Scroll to top",
+    "Check view in cart option",
+    "Navigate to cart page",
+    "Add item 'LG UltraGear' to cart",
+    "Return to product listing",
+    "Search for 'lg ultragear'"
+  ],
+  "traj_id": "WEB_SHOPPING-9756194869449078618"
+}

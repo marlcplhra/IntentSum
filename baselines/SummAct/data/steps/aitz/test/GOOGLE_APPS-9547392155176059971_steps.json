@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter authentication details",
+    "Navigate to clock screen",
+    "View current time",
+    "Navigate back from clock screen",
+    "Access contacts"
+  ],
+  "traj_id": "GOOGLE_APPS-9547392155176059971"
+}

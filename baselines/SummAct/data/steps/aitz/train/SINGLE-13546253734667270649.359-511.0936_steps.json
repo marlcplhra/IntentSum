@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Target homepage",
+    "Find search bar",
+    "Focus on search bar",
+    "Type 'logitech g910' in the search bar"
+  ],
+  "traj_id": "SINGLE-13546253734667270649.359-511.0936"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select search bar",
+    "Enter query 'hotels in las vegas'",
+    "Choose option 'hotels in las vegas'"
+  ],
+  "traj_id": "GENERAL-5483996306327517951"
+}

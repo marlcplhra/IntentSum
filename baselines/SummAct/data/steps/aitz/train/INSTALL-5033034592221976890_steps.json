@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open 'Search for apps & games'",
+    "Type search query 'skype'",
+    "Select result 'Skype'",
+    "Click 'Install'"
+  ],
+  "traj_id": "INSTALL-5033034592221976890"
+}

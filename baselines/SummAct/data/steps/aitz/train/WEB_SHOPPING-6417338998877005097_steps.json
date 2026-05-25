@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to nike.com",
+    "Access homepage of nike.com Singapore site",
+    "Focus search bar",
+    "Input 'air max 270' in the search bar",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-6417338998877005097"
+}

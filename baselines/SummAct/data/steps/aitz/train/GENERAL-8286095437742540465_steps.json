@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Search for a product",
+    "Select category 'Makeup'",
+    "Enter search term 'blush'"
+  ],
+  "traj_id": "GENERAL-8286095437742540465"
+}

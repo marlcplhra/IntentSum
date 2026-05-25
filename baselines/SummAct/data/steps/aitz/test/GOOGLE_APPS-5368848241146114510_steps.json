@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main screen",
+    "Focus search bar",
+    "Enter query 'italian restaurant'",
+    "Submit search query",
+    "Select result 'italian restaurant'"
+  ],
+  "traj_id": "GOOGLE_APPS-5368848241146114510"
+}

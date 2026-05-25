@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Enter search query",
+    "Select 'Google' as search engine",
+    "Type 'subway near me'",
+    "Perform search"
+  ],
+  "traj_id": "GENERAL-17777428307220264118"
+}

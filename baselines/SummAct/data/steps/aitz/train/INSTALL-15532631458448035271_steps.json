@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open App Store",
+    "Search for 'DoorDash'",
+    "Install DoorDash",
+    "Launch DoorDash",
+    "Find and tap 'McDonald’s'"
+  ],
+  "traj_id": "INSTALL-15532631458448035271"
+}

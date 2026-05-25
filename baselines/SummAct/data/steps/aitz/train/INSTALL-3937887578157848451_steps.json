@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'Facebook' in app store",
+    "Select 'Facebook' from search results",
+    "Install 'Facebook'",
+    "Navigate back to home screen",
+    "Locate and tap 'Facebook' icon on home screen",
+    "Enter login credentials",
+    "Submit login form"
+  ],
+  "traj_id": "INSTALL-3937887578157848451"
+}

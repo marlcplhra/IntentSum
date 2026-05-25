@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select product",
+    "Add selected product to cart",
+    "Navigate to checkout page",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-16478777505303981138"
+}

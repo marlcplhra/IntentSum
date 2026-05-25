@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Ebay",
+    "Enter 'My Warehouse' page",
+    "Locate and select the shopping cart",
+    "Initiate removal process for items in the cart"
+  ],
+  "traj_id": "WEB_SHOPPING-15222317623166050553"
+}

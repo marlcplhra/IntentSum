@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to 'Web Shopping' screen",
+    "Enter search term 'usb-a'",
+    "Select suggested item 'Did you mean: usb-c (23,911 items)?', assuming misinterpretation due to autocomplete",
+    "Scroll up to view more results",
+    "Select the first result 'On The Go USB Host Adapter Cable'",
+    "Click 'Add to cart'"
+  ],
+  "traj_id": "WEB_SHOPPING-3884973932336373200"
+}

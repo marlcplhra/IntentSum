@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Apps & Games' screen",
+    "Search for 'YouTube Kids'",
+    "Select 'YouTube Kids' from search results",
+    "Install YouTube Kids app (if not already installed)"
+  ],
+  "traj_id": "INSTALL-301223089546398896"
+}

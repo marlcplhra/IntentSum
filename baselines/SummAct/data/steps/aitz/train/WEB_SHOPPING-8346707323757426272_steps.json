@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'usb-a'",
+    "Navigate to 'Trending' section",
+    "Filter results by 'Cell Phones'",
+    "Search for 'usb-a to usb-c'"
+  ],
+  "traj_id": "WEB_SHOPPING-8346707323757426272"
+}

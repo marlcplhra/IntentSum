@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate back to home screen",
+    "Find and open Google app",
+    "Search for 'YouTube' in search bar",
+    "Select YouTube from search results",
+    "Navigate to Subscription page"
+  ],
+  "traj_id": "GOOGLE_APPS-3917476202381326330"
+}

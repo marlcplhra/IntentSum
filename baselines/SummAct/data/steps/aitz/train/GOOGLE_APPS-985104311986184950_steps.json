@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Email App",
+    "Find and Open Inbox",
+    "Scroll through emails",
+    "Select Most Recent Email from Specific Sender",
+    "Forward Email"
+  ],
+  "traj_id": "GOOGLE_APPS-985104311986184950"
+}

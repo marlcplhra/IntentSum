@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to 'Installed apps'",
+    "Find 'Google Sheets'",
+    "Select 'Google Sheets'",
+    "Initiate uninstallation process",
+    "Confirm uninstallation"
+  ],
+  "traj_id": "GOOGLE_APPS-12872435233496183847"
+}

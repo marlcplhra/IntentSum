@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate homepage",
+    "Search for 'Nike Shoes'",
+    "Filter results based on ratings"
+  ],
+  "traj_id": "WEB_SHOPPING-11239567582067748769"
+}

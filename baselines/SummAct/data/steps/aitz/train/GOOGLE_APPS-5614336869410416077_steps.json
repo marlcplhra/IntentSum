@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to month view",
+    "Select current date",
+    "Navigate to weekly view",
+    "Perform task completion"
+  ],
+  "traj_id": "GOOGLE_APPS-5614336869410416077"
+}

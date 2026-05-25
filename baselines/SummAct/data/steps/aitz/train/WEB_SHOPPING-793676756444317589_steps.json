@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'costco.com'",
+    "Select search result 'costco.com'",
+    "Navigate to main page",
+    "Find and click 'Shopping Cart' link",
+    "Navigate to shopping cart page"
+  ],
+  "traj_id": "WEB_SHOPPING-793676756444317589"
+}

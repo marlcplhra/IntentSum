@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate back to homepage",
+    "Browse deals and best sellers",
+    "Search for specific item using model number",
+    "Select desired item from search results"
+  ],
+  "traj_id": "SINGLE-11584043761487107714.366-415.1090"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'aliexpress shopping'",
+    "Select 'AliExpress' from search results",
+    "Open 'AliExpress' app",
+    "Check if app is already installed",
+    "If not installed, initiate installation process",
+    "Navigate to login screen"
+  ],
+  "traj_id": "INSTALL-9490815771990353286"
+}

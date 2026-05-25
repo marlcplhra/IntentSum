@@ -1,0 +1,21 @@
+{
+  "steps": [
+    "Search for 'Ikea furniture'",
+    "Navigate away from Ikea",
+    "Search for 'Nintendo Switch Lite'",
+    "Navigate away from Walmart",
+    "Search for 'Goodreads best books'",
+    "Navigate away from Goodreads",
+    "Search for 'new Nintendo Switch'",
+    "Navigate away from Best Buy",
+    "Read reviews about 'the new Apple Watch' on Article.com",
+    "Navigate away from Article.com",
+    "Search for 'new nike air max shoes'",
+    "Open the Nike App",
+    "Browse through products on the Nike Website",
+    "Enter the Nike Store",
+    "Access the SNKRS App",
+    "Complete search and browsing process"
+  ],
+  "traj_id": "WEB_SHOPPING-2491198335508232527"
+}

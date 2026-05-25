@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate to bottom of screen",
+    "Navigate to bottom of screen again",
+    "Select 'Clear Cart' option",
+    "Confirm clear cart action"
+  ],
+  "traj_id": "WEB_SHOPPING-7998212925690482324"
+}

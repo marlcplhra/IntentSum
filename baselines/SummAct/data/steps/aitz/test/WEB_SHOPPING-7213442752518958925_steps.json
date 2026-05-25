@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate back to previous screen",
+    "Focus on search bar",
+    "Enter 'ig ultragear'",
+    "Perform SEARCH",
+    "Select item 'Corsair K70'"
+  ],
+  "traj_id": "WEB_SHOPPING-7213442752518958925"
+}

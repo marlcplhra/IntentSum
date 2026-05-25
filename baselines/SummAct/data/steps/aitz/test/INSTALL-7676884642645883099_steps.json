@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Search for 'file manager'",
+    "Select first result",
+    "Confirm installation",
+    "Complete installation process"
+  ],
+  "traj_id": "INSTALL-7676884642645883099"
+}

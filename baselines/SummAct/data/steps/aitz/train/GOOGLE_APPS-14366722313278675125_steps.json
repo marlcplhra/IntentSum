@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open settings",
+    "Navigate to Bookmarks",
+    "Create new bookmark",
+    "Set name for bookmark",
+    "Save bookmark"
+  ],
+  "traj_id": "GOOGLE_APPS-14366722313278675125"
+}

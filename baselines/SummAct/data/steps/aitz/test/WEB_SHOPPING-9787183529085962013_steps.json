@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Select laptop model",
+    "View previous items in the listing",
+    "Focus on price",
+    "Check shipping cost",
+    "Confirm item location",
+    "Verify time of posting",
+    "Navigate back to main product category",
+    "Complete action for selected item"
+  ],
+  "traj_id": "WEB_SHOPPING-9787183529085962013"
+}

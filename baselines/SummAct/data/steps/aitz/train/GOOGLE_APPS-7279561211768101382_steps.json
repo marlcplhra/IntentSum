@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'Photos' screen",
+    "Open hamburger menu",
+    "Select 'Create Album'",
+    "Enter desired album name and tap 'CREATE'"
+  ],
+  "traj_id": "GOOGLE_APPS-7279561211768101382"
+}

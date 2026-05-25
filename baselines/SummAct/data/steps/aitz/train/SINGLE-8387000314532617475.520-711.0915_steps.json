@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to NewEgg homepage",
+    "Focus on search bar",
+    "Enter 'macbook' in search bar"
+  ],
+  "traj_id": "SINGLE-8387000314532617475.520-711.0915"
+}

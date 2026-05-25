@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Home Screen",
+    "Open Google Apps",
+    "Select 'Maps'",
+    "Perform search for 'coffee shops'"
+  ],
+  "traj_id": "GOOGLE_APPS-8032302622070818059"
+}

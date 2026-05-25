@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Navigate to 'secure.m.newegg.com'",
+    "'Logitech G502' search",
+    "View product details for 'Logitech G502 Proteus Spectrum'",
+    "Check availability and price of 'Logitech G502 Hero'",
+    "Consider refurbished option ('Logitech G303')",
+    "Decide to purchase 'Logitech G502 Hero'",
+    "Add 'Logitech G502 Hero' to shopping cart",
+    "Confirm addition to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-4355263707257157447"
+}

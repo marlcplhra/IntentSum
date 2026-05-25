@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Add product to cart",
+    "Go to checkout for selected product",
+    "Navigate back to previous screen",
+    "Perform action related to sending as a gift",
+    "Include custom message while sending as a gift"
+  ],
+  "traj_id": "WEB_SHOPPING-3546384003053935309"
+}

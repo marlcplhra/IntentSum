@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select week view",
+    "Navigate to July 2022 events",
+    "Scroll through event list",
+    "Interact with specific event",
+    "Mark event as complete"
+  ],
+  "traj_id": "GOOGLE_APPS-7394863205040213112"
+}

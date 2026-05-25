@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open search bar\", \"Enter 'popular games' query\", \"Select 'Popular Games' result"
+  ],
+  "traj_id": "GOOGLE_APPS-17075974230989919445"
+}

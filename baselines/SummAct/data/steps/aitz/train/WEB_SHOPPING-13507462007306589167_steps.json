@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Complete task",
+    "Navigate to Costco app",
+    "Empty shopping cart in Costco",
+    "Search 'Amazon Basics Triple A' in Costco",
+    "Select the first search result",
+    "Add selected item to shopping cart",
+    "Navigate to Checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-13507462007306589167"
+}

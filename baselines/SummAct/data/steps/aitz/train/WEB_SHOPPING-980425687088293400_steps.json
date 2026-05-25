@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open main page",
+    "Navigate to search bar",
+    "Focus search bar",
+    "Input 'lawnmower'",
+    "Submit search query"
+  ],
+  "traj_id": "WEB_SHOPPING-980425687088293400"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'email' related apps",
+    "Select 'yMail: app for Android'",
+    "Install selected app",
+    "Open installed app",
+    "Create new email account"
+  ],
+  "traj_id": "INSTALL-257201956077998893"
+}

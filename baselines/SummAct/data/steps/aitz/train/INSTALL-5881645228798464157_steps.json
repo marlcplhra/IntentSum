@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Find search bar",
+    "Enter 'google docs' in search bar",
+    "Select Google Docs from search results",
+    "Click 'Open'"
+  ],
+  "traj_id": "INSTALL-5881645228798464157"
+}

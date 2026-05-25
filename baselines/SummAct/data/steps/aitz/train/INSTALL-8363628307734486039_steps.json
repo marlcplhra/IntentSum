@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Enter email address",
+    "Type 'infallible@icloud.com'",
+    "Navigate to next input field",
+    "Enter password",
+    "Type 'implored'",
+    "Submit login form"
+  ],
+  "traj_id": "INSTALL-8363628307734486039"
+}

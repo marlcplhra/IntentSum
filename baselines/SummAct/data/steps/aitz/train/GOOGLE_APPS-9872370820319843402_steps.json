@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select 'System' option",
+    "Navigate to next screen"
+  ],
+  "traj_id": "GOOGLE_APPS-9872370820319843402"
+}

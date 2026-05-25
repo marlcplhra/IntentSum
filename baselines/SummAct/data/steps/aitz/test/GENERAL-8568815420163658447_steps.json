@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'neleasing.realpage.com'",
+    "Enter search query",
+    "Select 'Papa John’s'",
+    "Access menu for selected restaurant"
+  ],
+  "traj_id": "GENERAL-8568815420163658447"
+}

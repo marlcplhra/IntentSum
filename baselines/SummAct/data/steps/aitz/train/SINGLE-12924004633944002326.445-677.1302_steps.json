@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open newegg.com",
+    "Navigate away from soundcore-3 page",
+    "Select 'Search or type web address'",
+    "Enter 'walmart.com' in URL field",
+    "Submit entered URL"
+  ],
+  "traj_id": "SINGLE-12924004633944002326.445-677.1302"
+}

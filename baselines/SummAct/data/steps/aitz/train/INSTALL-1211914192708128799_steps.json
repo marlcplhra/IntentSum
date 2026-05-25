@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Search for 'Facebook Lite' in app store",
+    "Select 'Facebook Lite'",
+    "Check if 'Facebook Lite' is already installed",
+    "If not installed, initiate installation process",
+    "Wait for installation to complete",
+    "Launch 'Facebook Lite'"
+  ],
+  "traj_id": "INSTALL-1211914192708128799"
+}

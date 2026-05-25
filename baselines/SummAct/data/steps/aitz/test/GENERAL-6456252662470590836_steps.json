@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Open camera",
+    "Close camera",
+    "Open browser",
+    "Type 'Lowe's' in search bar",
+    "Search for 'nearest Lowe's'",
+    "Select result 'nearest Lowe's'"
+  ],
+  "traj_id": "GENERAL-6456252662470590836"
+}

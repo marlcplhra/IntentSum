@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search 'macbook pro 15 inch' on Amazon",
+    "Select the first search result",
+    "Add selected item to shopping cart",
+    "Navigate to checkout page",
+    "Prepare to complete checkout process"
+  ],
+  "traj_id": "WEB_SHOPPING-11274857518669021528"
+}

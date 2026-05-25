@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Select 'google chrome'",
+    "Navigate to installed apps",
+    "Find and select 'uninstall'"
+  ],
+  "traj_id": "INSTALL-12068905556728390492"
+}

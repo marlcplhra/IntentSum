@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Doordash App",
+    "Navigate to search bar",
+    "Type 'HBO Max' in search bar",
+    "Select HBO Max from search results",
+    "Initiate installation process"
+  ],
+  "traj_id": "INSTALL-6897979219573105355"
+}

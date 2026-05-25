@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Open Skype App",
+    "Navigate to Login Screen",
+    "Select Forgot Password Option"
+  ],
+  "traj_id": "INSTALL-10435314154542354978"
+}

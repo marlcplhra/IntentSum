@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Browse through product details",
+    "Scroll up to view more information about the product",
+    "Scroll up again for further inspection",
+    "Express intent to add the product to shopping cart",
+    "Initiate adding the selected product to the shopping cart",
+    "Navigate to checkout page after adding item(s) to cart",
+    "Confirm there are 4 items in the cart before proceeding to checkout"
+  ],
+  "traj_id": "WEB_SHOPPING-13458035472639360794"
+}

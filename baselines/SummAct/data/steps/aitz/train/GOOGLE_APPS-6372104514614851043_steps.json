@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate back to main screen",
+    "Open Calendar app",
+    "Select 'Next Month'",
+    "Scroll down to find the third week"
+  ],
+  "traj_id": "GOOGLE_APPS-6372104514614851043"
+}

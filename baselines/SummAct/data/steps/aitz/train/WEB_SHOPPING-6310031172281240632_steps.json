@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Navigate to 'Account' section",
+    "Access 'Cart' in account section",
+    "Clear items from the cart",
+    "Navigate back to main page",
+    "Search for 'acer nitro'",
+    "Select first search result",
+    "Add selected item ('acer nitro') to the cart"
+  ],
+  "traj_id": "WEB_SHOPPING-6310031172281240632"
+}

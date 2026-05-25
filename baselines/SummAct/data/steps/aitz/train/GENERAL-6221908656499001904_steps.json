@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Hotel in Austin'",
+    "Navigate to Booking.com",
+    "Agree to terms and conditions",
+    "Initiate search for hotels in Austin"
+  ],
+  "traj_id": "GENERAL-6221908656499001904"
+}

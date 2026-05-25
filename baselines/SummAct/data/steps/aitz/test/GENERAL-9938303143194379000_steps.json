@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scrolling up to view more content",
+    "Scrolling up further to reach top of screen",
+    "Tapping on 'OpenTable' link",
+    "Tapping on 'Explore The Menu'",
+    "Performing task complete action after viewing menu"
+  ],
+  "traj_id": "GENERAL-9938303143194379000"
+}

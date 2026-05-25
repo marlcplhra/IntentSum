@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'kitchen knives'",
+    "Filter results based on ratings"
+  ],
+  "traj_id": "WEB_SHOPPING-811710685398356010"
+}

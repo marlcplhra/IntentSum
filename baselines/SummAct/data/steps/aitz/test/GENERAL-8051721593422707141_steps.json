@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Open search bar",
+    "Enter 'what's on the menu at red lobster'",
+    "Navigate back",
+    "Enter 'reddit weeknd'",
+    "Enter 'capital of spain country'",
+    "Enter 'new foundation sephora'",
+    "Enter '11'",
+    "Select calendar app",
+    "Navigate to play store",
+    "Search for 'Gmail'",
+    "Install/open Gmail",
+    "Perform currency exchange query"
+  ],
+  "traj_id": "GENERAL-8051721593422707141"
+}

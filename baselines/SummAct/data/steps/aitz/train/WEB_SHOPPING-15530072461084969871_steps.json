@@ -1,0 +1,16 @@
+{
+  "steps": [
+    "Open Costco website",
+    "Navigate to search page",
+    "Enter 'macbook' in search bar",
+    "Perform search",
+    "Select first MacBook product from results",
+    "Add selected MacBook product to cart",
+    "Navigate to cart",
+    "Verify subtotal and discount amount",
+    "Update delivery location to 98101",
+    "Proceed to checkout",
+    "Confirm checkout action"
+  ],
+  "traj_id": "WEB_SHOPPING-15530072461084969871"
+}

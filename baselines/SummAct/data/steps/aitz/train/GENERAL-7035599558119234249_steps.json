@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Accept terms of service",
+    "Navigate to home screen",
+    "Open settings menu",
+    "Toggle private browsing mode"
+  ],
+  "traj_id": "GENERAL-7035599558119234249"
+}

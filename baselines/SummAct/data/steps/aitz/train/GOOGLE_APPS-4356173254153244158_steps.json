@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Select 'Google Photos'",
+    "Navigate to manage preferences",
+    "Toggle off 'Back up & sync'"
+  ],
+  "traj_id": "GOOGLE_APPS-4356173254153244158"
+}

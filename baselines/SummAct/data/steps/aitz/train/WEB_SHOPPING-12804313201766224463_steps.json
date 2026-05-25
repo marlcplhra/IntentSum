@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Scroll up",
+    "Search 'Razer Thresher'",
+    "Select the first search result",
+    "Navigate to product details page",
+    "Add item to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-12804313201766224463"
+}

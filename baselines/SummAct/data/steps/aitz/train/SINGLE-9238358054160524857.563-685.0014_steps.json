@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Select delivery location",
+    "Enter shipping address",
+    "Confirm shipping address",
+    "Choose payment method",
+    "Enter billing information",
+    "Confirm billing information"
+  ],
+  "traj_id": "SINGLE-9238358054160524857.563-685.0014"
+}

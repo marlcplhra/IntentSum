@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Google Duo' in app store",
+    "Select Google Duo from search results",
+    "Click on 'Install' button for Google Duo",
+    "Enter credentials if prompted for authentication",
+    "Confirm installation and wait for it to complete"
+  ],
+  "traj_id": "INSTALL-5415219407236984919"
+}

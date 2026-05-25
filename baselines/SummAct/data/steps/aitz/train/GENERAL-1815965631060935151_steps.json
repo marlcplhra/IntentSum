@@ -1,0 +1,13 @@
+{
+  "steps": [
+    "Open maps app",
+    "Navigate to 'd snap food stamps' page",
+    "View details about Jacoby Pittman",
+    "Navigate to Jessamine County page",
+    "Navigate to Fort Wayne, Indiana page",
+    "View information about Tom Henry",
+    "Switch to search apps",
+    "Type in query 'flights from Seoul to Barcelona'"
+  ],
+  "traj_id": "GENERAL-1815965631060935151"
+}

@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate to NewEgg homepage",
+    "Select 'Electronics' category",
+    "Select 'Unlocked Cell Phones' subcategory",
+    "Select 'Cell Phones' subcategory",
+    "Focus on search input field",
+    "Enter 'sony triple a'"
+  ],
+  "traj_id": "SINGLE-4485318723585044578.604-697.1742"
+}

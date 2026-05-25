@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "Select product 'Panasonic Eneloop'",
+    "Add selected product to shopping cart",
+    "Navigate to secure checkout page"
+  ],
+  "traj_id": "WEB_SHOPPING-15623288639167427757"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Open browser app",
+    "Focus on URL input field",
+    "Enter 'target.com' as input",
+    "Submit entered URL"
+  ],
+  "traj_id": "SINGLE-11688852095702513501.162-259.0082"
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Enter search query",
+    "Type 'US dollar'",
+    "Type space",
+    "Type 'exchange rate'",
+    "Type space",
+    "Type 'against the'",
+    "Type space",
+    "Type 'South Korean Won'",
+    "Select result for 'Exchange Rate'"
+  ],
+  "traj_id": "GENERAL-4940677448964379226"
+}

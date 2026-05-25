@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open preferences",
+    "Navigate to search bar",
+    "Search for 'capital of the united kingdom'",
+    "Select result"
+  ],
+  "traj_id": "GENERAL-7952307120450642673"
+}

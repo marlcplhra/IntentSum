@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Search for 'macbook'",
+    "Select 'MacBook Pro' from search results",
+    "Navigate to product details page for 'MacBook Pro'",
+    "Add 'MacBook Pro' to shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-609074507183398261"
+}

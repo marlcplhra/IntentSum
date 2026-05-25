@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Dismiss removal confirmation for Logitech G910",
+    "Dismiss removal confirmation for Logitech G910 again",
+    "Proceed to checkout",
+    "Complete task"
+  ],
+  "traj_id": "WEB_SHOPPING-146846040024749057"
+}

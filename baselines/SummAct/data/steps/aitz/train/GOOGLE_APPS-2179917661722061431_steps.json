@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to settings",
+    "Scroll through settings menu",
+    "Select Data Saver option",
+    "Toggle off Data Saver"
+  ],
+  "traj_id": "GOOGLE_APPS-2179917661722061431"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Navigate to second item from top",
+    "Navigate to first item from top",
+    "Click 'Set Up Now' button",
+    "Purchase Duracell CopperTop AAA Batteries"
+  ],
+  "traj_id": "SINGLE-16835129789924029454.502-657.0474"
+}

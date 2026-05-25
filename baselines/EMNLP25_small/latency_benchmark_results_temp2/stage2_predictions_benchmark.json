@@ -1,0 +1,27 @@
+[
+    {
+        "trajectory_id": "GENERAL-9141341519572206651",
+        "gold_intent": "Search for flights from Buenos aires to Seoul",
+        "predicted_intent": "Search for flights from Buenos Aires to Seoul."
+    },
+    {
+        "trajectory_id": "GENERAL-9871870763143576764",
+        "gold_intent": "What is the capital of India?",
+        "predicted_intent": "What is the capital of India?"
+    },
+    {
+        "trajectory_id": "GENERAL-18158900732472387994",
+        "gold_intent": "What's the weather like in Mexico City?",
+        "predicted_intent": "Find the weather in Mexico City."
+    },
+    {
+        "trajectory_id": "GENERAL-8033145565587167888",
+        "gold_intent": "Check the settings for the Google Play Books app",
+        "predicted_intent": "open the settings menu in the 'Movies & TV' app"
+    },
+    {
+        "trajectory_id": "GENERAL-3395589326614424682",
+        "gold_intent": "Set an alarm for 10am",
+        "predicted_intent": "Set an alarm for 10:00 AM."
+    }
+]

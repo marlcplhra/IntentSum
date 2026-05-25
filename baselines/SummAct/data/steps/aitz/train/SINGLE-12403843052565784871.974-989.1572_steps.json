@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to sign in page",
+    "Enter email address",
+    "Enter password",
+    "Check 'Keep me signed in' option (if present)",
+    "Submit form to log in"
+  ],
+  "traj_id": "SINGLE-12403843052565784871.974-989.1572"
+}

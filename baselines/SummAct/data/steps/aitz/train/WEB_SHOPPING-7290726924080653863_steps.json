@@ -1,0 +1,17 @@
+{
+  "steps": [
+    "Open Target homepage",
+    "Navigate to Cart page",
+    "Search 'jbl charge 4'",
+    "Clear search history",
+    "Search 'usbc to usb a adapter'",
+    "Search 'duracell triple a'",
+    "Return to main screen",
+    "Search 'Apple'",
+    "Select 'AirPods Pro'",
+    "Add AirPods Pro to cart",
+    "Go to Checkout page",
+    "Perform sign-in action"
+  ],
+  "traj_id": "WEB_SHOPPING-7290726924080653863"
+}

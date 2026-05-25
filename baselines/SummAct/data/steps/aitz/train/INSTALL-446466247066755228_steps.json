@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to App Drawer",
+    "Search for 'McDonald\\'s'",
+    "Select McDonald's from search results",
+    "Install McDonald's app (if not installed)"
+  ],
+  "traj_id": "INSTALL-446466247066755228"
+}

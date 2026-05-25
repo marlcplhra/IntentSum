@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Search for 'Google Translate' in App Store",
+    "Enter query in App Store search bar",
+    "Select 'Google Translate' from search results",
+    "Initiate installation process of Google Translate",
+    "Confirm installation of Google Translate"
+  ],
+  "traj_id": "INSTALL-4541177595586510922"
+}

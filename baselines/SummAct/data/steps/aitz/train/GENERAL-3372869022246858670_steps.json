@@ -1,0 +1,6 @@
+{
+  "steps": [
+    "Open search app\", \"Search for 'news this week'\", \"Select first result"
+  ],
+  "traj_id": "GENERAL-3372869022246858670"
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Enter search query",
+    "Search for 'macbook'",
+    "Select first result",
+    "Navigate to Add button",
+    "Click Add button"
+  ],
+  "traj_id": "WEB_SHOPPING-12379421322313752436"
+}

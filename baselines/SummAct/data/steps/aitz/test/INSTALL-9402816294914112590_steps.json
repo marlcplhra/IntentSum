@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to home screen",
+    "Find and open NewsBreak app",
+    "Read notification",
+    "Tap on notification",
+    "Proceed with email login option"
+  ],
+  "traj_id": "INSTALL-9402816294914112590"
+}

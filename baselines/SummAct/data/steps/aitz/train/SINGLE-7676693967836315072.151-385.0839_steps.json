@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open Chrome",
+    "Agree to terms of service",
+    "Turn off sync",
+    "Navigate to address bar",
+    "Type 'crate and barrels'"
+  ],
+  "traj_id": "SINGLE-7676693967836315072.151-385.0839"
+}

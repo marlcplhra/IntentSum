@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Navigate to top of screen",
+    "Select item 'Chrome'",
+    "Open Chrome app",
+    "Scroll up to find desired webpage",
+    "Tap on desired webpage",
+    "Read content of selected webpage",
+    "Decide to perform action on webpage",
+    "Perform action 'delete' on webpage",
+    "Confirm deletion"
+  ],
+  "traj_id": "GOOGLE_APPS-206749484010865280"
+}

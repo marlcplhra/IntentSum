@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to 'AliExpress' page",
+    "Search for 'genuine leather jacket'",
+    "Enter US zip code",
+    "Select 'United States'"
+  ],
+  "traj_id": "WEB_SHOPPING-14487322529806383634"
+}

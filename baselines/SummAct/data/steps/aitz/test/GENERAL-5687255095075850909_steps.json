@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Search for 'what is the speed of a cheetah'",
+    "Filter search results for images",
+    "Specify units as kilometers per hour",
+    "Find out speed range of cheetahs",
+    "Learn about average speed of cheetahs",
+    "Determine conversion from miles per hour to kilometers per hour",
+    "Compare cheetah's top speed and acceleration to 0-60 mph",
+    "Discover maximum distance a cheetah can run",
+    "Understand cheetah's ability in 100 meter sprint"
+  ],
+  "traj_id": "GENERAL-5687255095075850909"
+}

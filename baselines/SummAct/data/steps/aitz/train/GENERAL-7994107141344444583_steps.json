@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open preferences",
+    "Select search engine",
+    "Type 'restaurant in dallas'",
+    "Search for restaurants in Dallas"
+  ],
+  "traj_id": "GENERAL-7994107141344444583"
+}

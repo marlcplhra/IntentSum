@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select 'Choose area'",
+    "Enter location 'San Jose'",
+    "Search for nearby businesses",
+    "Filter results by category 'Restaurant'"
+  ],
+  "traj_id": "GENERAL-9794426597295763437"
+}

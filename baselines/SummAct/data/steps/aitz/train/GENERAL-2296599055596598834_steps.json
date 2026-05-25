@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Select time",
+    "Navigate to evening hours",
+    "Set hour to 12",
+    "Confirm selection",
+    "Complete task"
+  ],
+  "traj_id": "GENERAL-2296599055596598834"
+}

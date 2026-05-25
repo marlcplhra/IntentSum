@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Search for 'Messenger Lite' in App Store",
+    "Install 'Messenger Lite'",
+    "Navigate to 'Messenger Lite' app icon",
+    "Tap on 'Messenger Lite' app icon",
+    "Enter credentials for login",
+    "Submit entered credentials",
+    "Wait for successful login"
+  ],
+  "traj_id": "INSTALL-5571588552337536226"
+}

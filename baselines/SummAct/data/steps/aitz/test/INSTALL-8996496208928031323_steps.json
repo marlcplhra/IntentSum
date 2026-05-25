@@ -1,0 +1,11 @@
+{
+  "steps": [
+    "Navigate home screen",
+    "Find and open Google Play Store app",
+    "Search for 'DoorDash - Food Delivery'",
+    "Select DoorDash app from search results",
+    "Install DoorDash app",
+    "Open installed DoorDash app"
+  ],
+  "traj_id": "INSTALL-8996496208928031323"
+}

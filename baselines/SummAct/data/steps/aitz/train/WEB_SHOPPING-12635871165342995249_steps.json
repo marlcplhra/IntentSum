@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Open website",
+    "Navigate to homepage",
+    "Search for 'coffee table'",
+    "Filter results based on ratings"
+  ],
+  "traj_id": "WEB_SHOPPING-12635871165342995249"
+}

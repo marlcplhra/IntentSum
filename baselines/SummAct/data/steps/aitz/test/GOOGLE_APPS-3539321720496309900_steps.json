@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Select current date",
+    "Navigate to month view",
+    "Find available time slot for 'Tue'",
+    "Start scheduling event for 'Culture Meet'"
+  ],
+  "traj_id": "GOOGLE_APPS-3539321720496309900"
+}

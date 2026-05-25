@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Open browser",
+    "Navigate to 'https://www.google.com/'",
+    "Enter search query 'weather in beijing'",
+    "Submit search query",
+    "Select 'News'"
+  ],
+  "traj_id": "GENERAL-8784750786268907059"
+}

@@ -1,0 +1,9 @@
+{
+  "steps": [
+    "Navigate to Settings",
+    "Access Location settings",
+    "Toggle Wi-Fi and Bluetooth Scanning",
+    "Enable Bluetooth Scanning"
+  ],
+  "traj_id": "GOOGLE_APPS-10241141125378334622"
+}

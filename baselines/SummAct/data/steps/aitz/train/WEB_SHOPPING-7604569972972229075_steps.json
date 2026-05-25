@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate to homepage",
+    "Select English as language",
+    "Choose 'United States' as location",
+    "Proceed without shopping in US",
+    "Access shopping cart"
+  ],
+  "traj_id": "WEB_SHOPPING-7604569972972229075"
+}

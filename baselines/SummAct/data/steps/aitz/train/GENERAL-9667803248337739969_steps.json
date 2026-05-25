@@ -1,0 +1,10 @@
+{
+  "steps": [
+    "Navigate homepage",
+    "Search for 'San Francisco'",
+    "Filter results by 'apartments for rent'",
+    "Specify number of bedrooms as '3'",
+    "View rental prices for 3 bedroom apartments in San Francisco"
+  ],
+  "traj_id": "GENERAL-9667803248337739969"
+}
