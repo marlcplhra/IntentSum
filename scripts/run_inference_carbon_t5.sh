@@ -18,8 +18,8 @@ TRAIN_SAMPLE=10000
 TEST_SAMPLE=-1       # -1 = 全量测试
 
 # 推理参数
-TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo/test"
-TEST_OCR_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/test"
+TEST_ORIGINAL_DATA_PATH="../datasets/android_in_the_zoo/test"
+TEST_OCR_DATA_PATH="../datasets/android_in_the_zoo_ocr_results/test"
 EVAL_DECODE="beam"
 EVAL_NUM_BEAMS=4
 EVAL_TEMPERATURE=0.7
@@ -34,8 +34,8 @@ MAX_WORKERS=8
 CKPT_BASE="./checkpoints"
 
 if [[ "${DATASET}" == "android_control" ]]; then
-  TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/Android-Control/test"
-  TEST_OCR_DATA_PATH="/data/zhanyirui/gui/Android-Control_ocr_results/test"
+  TEST_ORIGINAL_DATA_PATH="../datasets/Android-Control/test"
+  TEST_OCR_DATA_PATH="../datasets/Android-Control_ocr_results/test"
   TEST_SAMPLE=500
 
   CKPT_BASE="./checkpoints_android_control"

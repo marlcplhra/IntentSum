@@ -30,16 +30,16 @@ NOTE="fix_baap2_5.3final"
 # NOTE="ablation_filter_weighted_k10_a0.5"
 
 # 测试数据路径（会根据 DATASET 自动切换）
-TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo/test"
-TEST_OCR_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/test"
+TEST_ORIGINAL_DATA_PATH="../datasets/android_in_the_zoo/test"
+TEST_OCR_DATA_PATH="../datasets/android_in_the_zoo_ocr_results/test"
 # =========================
 # 根据 dataset 自动调整路径
 # =========================
 CKPT_BASE="./checkpoints"
 
 if [[ "${DATASET}" == "android_control" ]]; then
-  TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/Android-Control/test"
-  TEST_OCR_DATA_PATH="/data/zhanyirui/gui/Android-Control_ocr_results/test"
+  TEST_ORIGINAL_DATA_PATH="../datasets/Android-Control/test"
+  TEST_OCR_DATA_PATH="../datasets/Android-Control_ocr_results/test"
   CKPT_BASE="./checkpoints_android_control"
 fi
 # =========================

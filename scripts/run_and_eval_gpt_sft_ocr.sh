@@ -6,7 +6,7 @@ set -euo pipefail
 # =========================
 DATASET="android_control"   # aitz 或 android_control
 MODEL_PATH="/data/zhanyirui/LLM/gpt2-medium"
-OCR_ROOT="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/train"
+OCR_ROOT="../datasets/android_in_the_zoo_ocr_results/train"
 OCR_THRESH=0.8
 MAX_HISTORY_STEPS=7
 TOP_K=10
@@ -24,8 +24,8 @@ OCR_FILTER_STRATEGY="weighted"  # OCR 筛选策略: anchor / random / top_down /
 ALPHA=0.5         # 仅在 weighted 策略下生效，控制 top_down 的比例 (0~1)
 
 # 推理参数
-TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo/test"
-TEST_OCR_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/test"
+TEST_ORIGINAL_DATA_PATH="../datasets/android_in_the_zoo/test"
+TEST_OCR_DATA_PATH="../datasets/android_in_the_zoo_ocr_results/test"
 EVAL_DECODE="beam"
 EVAL_NUM_BEAMS=4
 EVAL_TEMPERATURE=0.7
@@ -41,9 +41,9 @@ CKPT_BASE="./checkpoints"
 RESULT_BASE="./bifact_results"
 
 if [[ "${DATASET}" == "android_control" ]]; then
-  OCR_ROOT="/data/zhanyirui/gui/Android-Control_ocr_results/train"
-  TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/Android-Control/test"
-  TEST_OCR_DATA_PATH="/data/zhanyirui/gui/Android-Control_ocr_results/test"
+  OCR_ROOT="../datasets/Android-Control_ocr_results/train"
+  TEST_ORIGINAL_DATA_PATH="../datasets/Android-Control/test"
+  TEST_OCR_DATA_PATH="../datasets/Android-Control_ocr_results/test"
 
   # [ "$TRAIN_SAMPLE" -eq -1 ] && TRAIN_SAMPLE=5000
   TEST_SAMPLE=500
@@ -51,7 +51,7 @@ if [[ "${DATASET}" == "android_control" ]]; then
   CKPT_BASE="./checkpoints_android_control"
   RESULT_BASE="./bifact_results_android_control"
 else
-  OCR_ROOT="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/train"
+  OCR_ROOT="../datasets/android_in_the_zoo_ocr_results/train"
 fi
 # =========================
 # 固定路径（一般不用改）

@@ -18,7 +18,7 @@ ALPHA=0.5                     # 仅在 weighted 策略下生效
 
 # 固定参数
 MODEL_NAME="/data/zhanyirui/LLM/flan-t5-base"
-OCR_ROOT="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/train"
+OCR_ROOT="../datasets/android_in_the_zoo_ocr_results/train"
 OCR_THRESH=0.8
 EPOCHS=30
 BATCH_SIZE=8
@@ -33,8 +33,8 @@ TRAIN_SAMPLE=-1
 TEST_SAMPLE=-1
 
 # 推理参数
-TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo/test"
-TEST_OCR_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/test"
+TEST_ORIGINAL_DATA_PATH="../datasets/android_in_the_zoo/test"
+TEST_OCR_DATA_PATH="../datasets/android_in_the_zoo_ocr_results/test"
 EVAL_DECODE="beam"
 EVAL_NUM_BEAMS=4
 EVAL_TEMPERATURE=0.7
@@ -51,9 +51,9 @@ CKPT_BASE="./checkpoints"
 RESULT_BASE="./bifact_results"
 
 if [[ "${DATASET}" == "android_control" ]]; then
-  OCR_ROOT="/data/zhanyirui/gui/Android-Control_ocr_results/train"
-  TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/Android-Control/test"
-  TEST_OCR_DATA_PATH="/data/zhanyirui/gui/Android-Control_ocr_results/test"
+  OCR_ROOT="../datasets/Android-Control_ocr_results/train"
+  TEST_ORIGINAL_DATA_PATH="../datasets/Android-Control/test"
+  TEST_OCR_DATA_PATH="../datasets/Android-Control_ocr_results/test"
 
   # [ "${TRAIN_SAMPLE}" -eq -1 ] && TRAIN_SAMPLE=5000
   [ "${TEST_SAMPLE}" -eq -1 ] && TEST_SAMPLE=500

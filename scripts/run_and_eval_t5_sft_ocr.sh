@@ -7,7 +7,7 @@ set -euo pipefail
 DATASET="android_control"   # aitz 或 android_control
 MODEL_NAME="/data/zhanyirui/LLM/flan-t5-base" # t5-small, google/flan-t5-small
 # MODEL_NAME="t5-base" # t5-small, google/flan-t5-small
-OCR_ROOT="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/train"
+OCR_ROOT="../datasets/android_in_the_zoo_ocr_results/train"
 OCR_THRESH=0.8
 MAX_HISTORY_STEPS=7
 TOP_K=1000
@@ -26,8 +26,8 @@ ALPHA=0.5         # 仅在 weighted 策略下生效，控制 top_down 的比例 
 ABLATION_NO_ORDER_NO_ACTION=0 # 设为 1 则消融实验：不进行空间重排序，不加动作说明
 
 # 推理参数
-TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo/test"
-TEST_OCR_DATA_PATH="/data/zhanyirui/gui/android_in_the_zoo_ocr_results/test"
+TEST_ORIGINAL_DATA_PATH="../datasets/android_in_the_zoo/test"
+TEST_OCR_DATA_PATH="../datasets/android_in_the_zoo_ocr_results/test"
 EVAL_DECODE="beam"
 EVAL_NUM_BEAMS=4
 EVAL_TEMPERATURE=0.7
@@ -43,9 +43,9 @@ CKPT_BASE="./checkpoints"
 RESULT_BASE="./bifact_results"
 
 if [[ "${DATASET}" == "android_control" ]]; then
-  OCR_ROOT="/data/zhanyirui/gui/Android-Control_ocr_results/train"
-  TEST_ORIGINAL_DATA_PATH="/data/zhanyirui/gui/Android-Control/test"
-  TEST_OCR_DATA_PATH="/data/zhanyirui/gui/Android-Control_ocr_results/test"
+  OCR_ROOT="../datasets/Android-Control_ocr_results/train"
+  TEST_ORIGINAL_DATA_PATH="../datasets/Android-Control/test"
+  TEST_OCR_DATA_PATH="../datasets/Android-Control_ocr_results/test"
 
   [ "$TRAIN_SAMPLE" -eq -1 ] && TRAIN_SAMPLE=10000
   TEST_SAMPLE=500
