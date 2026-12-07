@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Who is the prime minister'",
-    "Perform search for 'Who is the prime minister'",
-    "Change search query to 'What is the speed of a cheetah?'",
-    "Perform search for 'What is the speed of a cheetah'"
-  ],
-  "traj_id": "GENERAL-7237188208496848410"
-}

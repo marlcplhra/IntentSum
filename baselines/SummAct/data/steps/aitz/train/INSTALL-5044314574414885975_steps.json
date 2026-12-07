@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Return to previous screen",
-    "Enter search query 'uninstall The Home Depot'",
-    "Select app 'The Home Depot' from search results",
-    "Initiate uninstallation process"
-  ],
-  "traj_id": "INSTALL-5044314574414885975"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open App Store/Play Store",
-    "Search for 'Google Pay'",
-    "Select 'Google Pay: Save, Pay, Manage'"
-  ],
-  "traj_id": "INSTALL-6866313337441689648"
-}

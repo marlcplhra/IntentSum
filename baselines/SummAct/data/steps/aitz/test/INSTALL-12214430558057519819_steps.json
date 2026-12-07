@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Location' settings",
-    "Check current status of location services",
-    "View recent location requests",
-    "Identify which applications have access to location"
-  ],
-  "traj_id": "INSTALL-12214430558057519819"
-}

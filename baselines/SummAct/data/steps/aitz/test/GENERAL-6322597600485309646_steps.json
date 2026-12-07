@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Find 'Search on eBay' option",
-    "Focus search bar",
-    "Enter query 'sofa bed'"
-  ],
-  "traj_id": "GENERAL-6322597600485309646"
-}

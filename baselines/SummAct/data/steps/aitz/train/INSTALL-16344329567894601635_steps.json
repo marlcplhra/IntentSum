@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Check for updates",
-    "Install Google Calendar (if not already installed)",
-    "Accept terms & conditions",
-    "Launch Google Calendar"
-  ],
-  "traj_id": "INSTALL-16344329567894601635"
-}

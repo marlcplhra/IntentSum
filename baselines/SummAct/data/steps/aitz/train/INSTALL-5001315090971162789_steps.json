@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open App Store",
-    "Search 'firefox browser'",
-    "Select 'Firefox Browser' from search results",
-    "Click 'Install'"
-  ],
-  "traj_id": "INSTALL-5001315090971162789"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to top of screen",
-    "Scroll through product details",
-    "Find 'Add to Cart' button",
-    "Initiate action to add USB-B to shopping cart"
-  ],
-  "traj_id": "WEB_SHOPPING-17560833220899425212"
-}

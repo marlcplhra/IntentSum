@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to top of screen",
-    "Find 'Clock' app in app drawer",
-    "Select 'Clock' app",
-    "Confirm selection of 'Clock'"
-  ],
-  "traj_id": "INSTALL-871786911379326677"
-}

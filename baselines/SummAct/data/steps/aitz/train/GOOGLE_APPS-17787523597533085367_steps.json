@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Apps' section",
-    "Search for 'Facebook'",
-    "Select 'Facebook' from search results",
-    "Click 'Install'"
-  ],
-  "traj_id": "GOOGLE_APPS-17787523597533085367"
-}

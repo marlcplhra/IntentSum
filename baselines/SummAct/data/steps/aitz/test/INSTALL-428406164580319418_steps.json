@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Access main screen",
-    "Confirm intent to open app",
-    "Begin initial setup process"
-  ],
-  "traj_id": "INSTALL-428406164580319418"
-}

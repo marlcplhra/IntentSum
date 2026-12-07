@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Alarms screen",
-    "Select 'Add Alarm'",
-    "Set Time for Alarm (8:30 PM)",
-    "Confirm Alarm Settings (OK)"
-  ],
-  "traj_id": "GENERAL-7584648125340818104"
-}

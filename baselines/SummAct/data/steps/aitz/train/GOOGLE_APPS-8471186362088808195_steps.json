@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Google Calendar'",
-    "Select current month",
-    "Scroll through months to find next month",
-    "Find and select the fourth week in next month"
-  ],
-  "traj_id": "GOOGLE_APPS-8471186362088808195"
-}

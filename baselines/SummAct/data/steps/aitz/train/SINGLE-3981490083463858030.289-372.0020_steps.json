@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to Cart",
-    "Verify Presence of Item in Cart",
-    "Select Item for Deletion"
-  ],
-  "traj_id": "SINGLE-3981490083463858030.289-372.0020"
-}

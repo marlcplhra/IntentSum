@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Amazon website",
-    "Navigate to search bar",
-    "Search for 'macbook air'",
-    "Click on first result"
-  ],
-  "traj_id": "WEB_SHOPPING-3406660368200443576"
-}

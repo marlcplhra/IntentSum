@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Removing item from shopping cart",
-    "Selecting 'Save for later' removal option",
-    "Navigating to next item in shopping cart",
-    "Repeating removing process for each item"
-  ],
-  "traj_id": "SINGLE-3072717759890321352.264-357.0116"
-}

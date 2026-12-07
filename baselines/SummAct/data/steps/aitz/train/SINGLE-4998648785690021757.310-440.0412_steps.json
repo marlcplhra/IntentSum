@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Focus on search input field",
-    "Type 'jbl charge 4'",
-    "Select category 'Electronics'"
-  ],
-  "traj_id": "SINGLE-4998648785690021757.310-440.0412"
-}

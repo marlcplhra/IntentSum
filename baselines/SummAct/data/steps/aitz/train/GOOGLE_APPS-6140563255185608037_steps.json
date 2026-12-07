@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Scroll up",
-    "Select Wallpaper, Sleep, Font Size option",
-    "Open Display Settings"
-  ],
-  "traj_id": "GOOGLE_APPS-6140563255185608037"
-}

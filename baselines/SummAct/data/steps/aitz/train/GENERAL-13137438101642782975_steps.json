@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open search bar",
-    "Type 'weather singapore'",
-    "Search for 'weather singapore'"
-  ],
-  "traj_id": "GENERAL-13137438101642782975"
-}

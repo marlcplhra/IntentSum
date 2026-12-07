@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to search bar",
-    "Enter 'best rated 5.1 home theater speakers' as search query",
-    "Select 'Online only' option from filter menu",
-    "Click 'Search'"
-  ],
-  "traj_id": "WEB_SHOPPING-16196590434886220746"
-}

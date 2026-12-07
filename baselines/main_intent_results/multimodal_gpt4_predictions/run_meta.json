@@ -1,7 +1,0 @@
-{
-  "predictions_path": "/data2/zhanyirui/gui/screen2intent/baselines/WWW25_IUFUT/multimodal_gpt4_predictions.json",
-  "eval_type": "main_intent_match",
-  "eval_model": "gpt-4o-2024-11-20",
-  "model_name": "",
-  "model_ckpt_path": ""
-}

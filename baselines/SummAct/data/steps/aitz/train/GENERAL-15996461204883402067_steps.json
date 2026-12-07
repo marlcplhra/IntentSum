@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open App",
-    "Navigate to Home Screen",
-    "Navigate to Inbox",
-    "Check Email Notifications"
-  ],
-  "traj_id": "GENERAL-15996461204883402067"
-}

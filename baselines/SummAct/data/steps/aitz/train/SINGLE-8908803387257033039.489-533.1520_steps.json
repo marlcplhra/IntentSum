@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Select 'Male' option in Gender field",
-    "Dismiss 'Gender is required.' error message",
-    "Proceed to next screen (Country/Region)"
-  ],
-  "traj_id": "SINGLE-8908803387257033039.489-533.1520"
-}

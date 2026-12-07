@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll up to reach 'Add to Cart' button",
-    "Click 'Add to Cart' button to add product to cart",
-    "Scroll up to reach 'Proceed to Checkout'",
-    "Click 'Proceed to Checkout'"
-  ],
-  "traj_id": "SINGLE-16724203491827499914.1379-1551.1105"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'All apps' screen",
-    "Scroll through the list of applications",
-    "Locate the Google Maps app in the list",
-    "Select the Google Maps app"
-  ],
-  "traj_id": "GENERAL-17519862101145264353"
-}

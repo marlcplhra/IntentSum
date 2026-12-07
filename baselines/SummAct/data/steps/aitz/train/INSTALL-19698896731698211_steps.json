@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open apps menu",
-    "Find and select 'Chrome' app",
-    "Open bookmarks within Chrome app"
-  ],
-  "traj_id": "INSTALL-19698896731698211"
-}

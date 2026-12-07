@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Beats Solo 3'",
-    "Select the first entry",
-    "Add selected item to cart",
-    "Navigate to secure checkout"
-  ],
-  "traj_id": "WEB_SHOPPING-16927724786234069268"
-}

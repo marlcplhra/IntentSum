@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Alarms",
-    "Select 'Create Alarm'",
-    "Set Time to 15:00",
-    "Confirm creation"
-  ],
-  "traj_id": "GENERAL-4830409282595282713"
-}

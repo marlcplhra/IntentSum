@@ -1,27 +1,95 @@
+# Python and local environments
 __pycache__/
 *.py[cod]
-*$py.class
 .pytest_cache/
-.pickle
-.ipynb_checkpoints/
-.vscode/
-baselines/__pycache__/
-scripts/__pycache__/
-scripts/.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.venv*/
+.venvs/
+venv/
+.cache/
+*.egg-info/
+.DS_Store
 
-baselines/EMNLP25_small/qwen2-stage2-intent*/
+# Private configuration
+.env
+.env.*
+!.env.example
+*.local.sh
+*.pem
+*.key
 
-datasets/**
-!datasets/**/
-!datasets/**/.gitkeep
-ICLR2026_Screen_SBERT
+# Model weights and checkpoints, including nested experiments
+*checkpoint*/
+checkpoints_*/
+models/
+LLM/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.joblib
+*.npy
+*.npz
 
-scripts/bifact_results*/
-scripts/checkpoints*/
-scripts/curriculum
-scripts/main_intent_results
-scripts/main_intent_results_android_control
-scripts/other_tries
+# Generated caches (cache implementation .py files remain tracked)
+cache/
+*_cache/
+*_cache_*/
+*ocr_results*/
+*ocr-results*/
+ocr/
+ocr_*/
+judge_cache/
+judge_usage/
 
-scripts/android_control_positive_examples.txt
-scripts/plot_exp_results
+# Experiment outputs and temporary files
+runs/
+runs_*/
+results/
+results_*/
+output/
+outputs/
+logs/
+wandb/
+tensorboard/
+samples/
+samples_v2/
+visual_inputs/
+actual_prompts/
+audit_sheets/
+evaluations/
+evaluation_recovery/
+*.log
+*.lock
+*.pid
+*.tmp
+*.partial.*
+events.out.tfevents.*
+predictions*.json
+predictions*.jsonl
+*_predictions.json
+results*.json
+results*.csv
+*_results.json
+result.json
+metrics*.json
+*_metrics.json
+scores*.json
+*_scores.json
+status.json
+
+# Downloaded screenshots and annotations restored by tools/prepare_release_data.py
+# Compressed annotation archives and split templates in /data remain tracked.
+/Android-Control/
+/android_in_the_zoo/
+/MemGUI-Agent/
+/intentsum/datasets/
+/intentsum/new_10_30/data/
+
+# Derived prompt datasets are regenerated locally.
+/intentsum/new_10_30/experiments/*/data/
+/intentsum/new_10_30/layout_grid_*/data/
+/intentsum/new_10_30/ac_visual_train_*/data/

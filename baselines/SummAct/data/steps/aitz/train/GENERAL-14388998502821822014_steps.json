@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Perform search query 'What is the capital of China'",
-    "Filter results to 'Images'"
-  ],
-  "traj_id": "GENERAL-14388998502821822014"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open browser",
-    "Navigate to home screen",
-    "Find and open Google Chrome app",
-    "Perform 'New Tab' action"
-  ],
-  "traj_id": "GENERAL-17268038239262418270"
-}

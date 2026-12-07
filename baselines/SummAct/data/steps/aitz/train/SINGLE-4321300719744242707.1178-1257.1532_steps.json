@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Timer screen",
-    "Select '+' button to add new timer",
-    "Input time duration as '01:00'",
-    "Confirm input by performing TASK_COMPLETE"
-  ],
-  "traj_id": "SINGLE-4321300719744242707.1178-1257.1532"
-}

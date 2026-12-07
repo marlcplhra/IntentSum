@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Close current window",
-    "Scroll to top of results",
-    "Select USB Bluetooth Adapter from search results",
-    "Mark task as complete"
-  ],
-  "traj_id": "SINGLE-3243219709448398882.1861-2068.0196"
-}

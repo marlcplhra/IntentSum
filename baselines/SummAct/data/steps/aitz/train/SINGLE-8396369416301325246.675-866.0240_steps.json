@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Enter 'razor blackwidow' in search bar",
-    "Select first result from search results",
-    "View product details of selected item"
-  ],
-  "traj_id": "SINGLE-8396369416301325246.675-866.0240"
-}

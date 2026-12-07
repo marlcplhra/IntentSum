@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select compose screen",
-    "Navigate to email composition view",
-    "Focus on subject input field",
-    "Enter 'Hey there!' as the subject"
-  ],
-  "traj_id": "SINGLE-4852706046833005736.969-1019.0849"
-}

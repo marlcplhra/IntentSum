@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for something",
-    "Enter 'this evening' as search query",
-    "Select 'Evening News'",
-    "Complete task related to selected news item"
-  ],
-  "traj_id": "GENERAL-6458194457574888611"
-}

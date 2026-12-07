@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Search for 'Grab' in search bar",
-    "Select 'Grab' from search results",
-    "Install 'Grab'"
-  ],
-  "traj_id": "INSTALL-739573217253578376"
-}

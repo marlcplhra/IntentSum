@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Spots You Have to Try This Month'",
-    "Scroll through the list",
-    "Select one of the spots from the list",
-    "Mark the selected spot as visited/tried"
-  ],
-  "traj_id": "GENERAL-4615975746078612365"
-}

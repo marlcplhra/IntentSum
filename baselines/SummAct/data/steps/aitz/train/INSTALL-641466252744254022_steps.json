@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open app launcher",
-    "Search for 'The Home Depot' in apps",
-    "Select 'The Home Depot'"
-  ],
-  "traj_id": "INSTALL-641466252744254022"
-}

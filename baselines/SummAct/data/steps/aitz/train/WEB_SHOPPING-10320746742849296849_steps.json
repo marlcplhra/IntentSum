@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'razor deathadder' on NewEgg",
-    "Select the first search result",
-    "Navigate to the product page of selected item",
-    "Add the selected item to the shopping cart"
-  ],
-  "traj_id": "WEB_SHOPPING-10320746742849296849"
-}

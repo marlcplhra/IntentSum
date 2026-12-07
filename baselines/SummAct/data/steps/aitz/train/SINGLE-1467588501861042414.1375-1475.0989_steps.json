@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Set starting position as current location",
-    "Specify Starbucks as destination",
-    "Examine route information",
-    "Obtain estimated time of arrival"
-  ],
-  "traj_id": "SINGLE-1467588501861042414.1375-1475.0989"
-}

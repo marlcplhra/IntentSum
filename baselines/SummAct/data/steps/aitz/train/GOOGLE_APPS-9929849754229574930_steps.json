@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Inbox",
-    "Find the latest email",
-    "Select the latest email",
-    "Delete the selected email"
-  ],
-  "traj_id": "GOOGLE_APPS-9929849754229574930"
-}

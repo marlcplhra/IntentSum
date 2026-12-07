@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to bottom of screen",
-    "Tap 'Clear Cart' button",
-    "Navigate back to top of screen",
-    "Confirm clearance action"
-  ],
-  "traj_id": "WEB_SHOPPING-6848367164433912912"
-}

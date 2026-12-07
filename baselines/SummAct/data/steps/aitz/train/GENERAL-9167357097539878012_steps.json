@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open browser",
-    "Navigate to search engine",
-    "Enter query 'what's the news in myanmar'",
-    "Search for results related to 'news in myanmar'"
-  ],
-  "traj_id": "GENERAL-9167357097539878012"
-}

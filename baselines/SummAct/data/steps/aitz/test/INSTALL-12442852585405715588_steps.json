@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Venmo App",
-    "Navigate to installation page",
-    "Enter phone number in input field",
-    "Confirm installation"
-  ],
-  "traj_id": "INSTALL-12442852585405715588"
-}

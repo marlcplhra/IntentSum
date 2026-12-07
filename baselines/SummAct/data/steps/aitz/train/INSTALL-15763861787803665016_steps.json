@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Microsoft Excel'",
-    "Select search result 'Microsoft Excel for Android Mobile'",
-    "Download 'Microsoft Excel for Android Mobile'",
-    "Install downloaded 'Microsoft Excel for Android Mobile'"
-  ],
-  "traj_id": "INSTALL-15763861787803665016"
-}

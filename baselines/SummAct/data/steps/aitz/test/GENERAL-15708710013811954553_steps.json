@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open homepage",
-    "Navigate to search bar",
-    "Enter query 'new skincare products'",
-    "Submit search query"
-  ],
-  "traj_id": "GENERAL-15708710013811954553"
-}

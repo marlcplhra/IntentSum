@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open App Store",
-    "Search for 'ebay'",
-    "Select 'eBay' from search results",
-    "Tap 'Install'"
-  ],
-  "traj_id": "GENERAL-6819716897223156140"
-}

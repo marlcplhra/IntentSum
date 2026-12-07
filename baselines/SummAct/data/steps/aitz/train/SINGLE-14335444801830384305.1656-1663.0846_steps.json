@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to login page",
-    "Enter email address",
-    "Enter password",
-    "Submit login credentials"
-  ],
-  "traj_id": "SINGLE-14335444801830384305.1656-1663.0846"
-}

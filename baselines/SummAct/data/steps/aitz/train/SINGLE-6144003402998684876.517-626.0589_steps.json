@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open Walmart app",
-    "Enter search query 'logitech g933'",
-    "Submit search query"
-  ],
-  "traj_id": "SINGLE-6144003402998684876.517-626.0589"
-}

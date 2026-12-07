@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Copy to bifact.local.sh, fill values, then source that file in your shell.
+export BIFACT_API_KEY=""
+export BIFACT_BASE_URL=""
+export BIFACT_MODEL="gpt-4o-2024-11-20"

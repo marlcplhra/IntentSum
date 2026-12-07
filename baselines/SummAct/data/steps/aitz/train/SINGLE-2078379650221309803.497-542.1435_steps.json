@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Search for 'walmart' using Google",
-    "Navigate back to Google search results page after typing 'walmart'",
-    "Select 'walmart' option from the search results"
-  ],
-  "traj_id": "SINGLE-2078379650221309803.497-542.1435"
-}

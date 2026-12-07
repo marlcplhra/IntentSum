@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to top of screen",
-    "Search for 'Google'",
-    "Select search result 'Google'"
-  ],
-  "traj_id": "GOOGLE_APPS-9511813796105943209"
-}

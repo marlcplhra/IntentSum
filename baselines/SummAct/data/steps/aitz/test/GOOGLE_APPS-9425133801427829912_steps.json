@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open settings",
-    "Navigate to volume and vibration settings",
-    "Toggle 'Do Not Disturb' mode",
-    "Set 'Do Not Disturb' schedule for immediate activation"
-  ],
-  "traj_id": "GOOGLE_APPS-9425133801427829912"
-}

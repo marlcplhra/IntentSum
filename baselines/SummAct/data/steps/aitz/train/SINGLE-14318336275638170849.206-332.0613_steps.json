@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Find search bar",
-    "Focus search bar",
-    "Type 'jbl flip 4'"
-  ],
-  "traj_id": "SINGLE-14318336275638170849.206-332.0613"
-}

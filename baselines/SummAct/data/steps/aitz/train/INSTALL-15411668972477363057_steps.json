@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Facebook Messenger'",
-    "Select 'Facebook Messenger' from search results",
-    "Install 'Facebook Messenger' (if not already installed)",
-    "Launch 'Facebook Messenger'"
-  ],
-  "traj_id": "INSTALL-15411668972477363057"
-}

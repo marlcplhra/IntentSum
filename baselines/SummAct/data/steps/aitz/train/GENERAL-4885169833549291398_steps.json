@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to BBC News homepage",
-    "Perform search for 'US immigration: Why Indians...'",
-    "Scroll down until 'time in sydney' is visible",
-    "Click 'time in sydney'"
-  ],
-  "traj_id": "GENERAL-4885169833549291398"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Checkout",
-    "Remove all items from Cart",
-    "Add Logitech G Pro to Cart",
-    "Proceed to Checkout"
-  ],
-  "traj_id": "WEB_SHOPPING-7648971988300491101"
-}

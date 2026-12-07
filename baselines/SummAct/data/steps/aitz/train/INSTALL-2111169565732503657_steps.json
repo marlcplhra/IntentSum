@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Sign in or create' screen",
-    "Enter email address 'rumor@gmail.com'",
-    "Proceed to next step",
-    "Perform sign-in action"
-  ],
-  "traj_id": "INSTALL-2111169565732503657"
-}

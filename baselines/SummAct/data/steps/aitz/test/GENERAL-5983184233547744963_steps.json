@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll through the home screen",
-    "Open more options for the current app",
-    "Navigate to new tab in browser",
-    "Complete task related to opening new tab"
-  ],
-  "traj_id": "GENERAL-5983184233547744963"
-}

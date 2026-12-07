@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for flights from Sydney to Helsinki",
-    "Enter destination city in the search field",
-    "Select 'France' as the country",
-    "Check current exchange rate against Swiss Franc"
-  ],
-  "traj_id": "GENERAL-3194493911651021375"
-}

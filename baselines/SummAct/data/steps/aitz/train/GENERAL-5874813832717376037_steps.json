@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Home Screen",
-    "Open News App",
-    "Search for 'Nepal News'",
-    "Read Latest News from Nepal"
-  ],
-  "traj_id": "GENERAL-5874813832717376037"
-}

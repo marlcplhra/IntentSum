@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'google translate' in App Store",
-    "Select 'Google Translate'",
-    "Check if 'Google Translate' is available for installation",
-    "Click 'Install'"
-  ],
-  "traj_id": "INSTALL-7753355617072740348"
-}

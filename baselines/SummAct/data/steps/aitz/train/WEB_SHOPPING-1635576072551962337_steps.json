@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll up",
-    "Navigate to View Cart page",
-    "Add MacBook Pro 13 inch to the cart",
-    "Proceed to Checkout"
-  ],
-  "traj_id": "WEB_SHOPPING-1635576072551962337"
-}

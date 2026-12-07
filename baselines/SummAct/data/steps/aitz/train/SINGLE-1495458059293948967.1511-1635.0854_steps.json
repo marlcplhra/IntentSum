@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to product page",
-    "Select 'Add to Cart' button",
-    "Confirm addition to cart"
-  ],
-  "traj_id": "SINGLE-1495458059293948967.1511-1635.0854"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Scroll up",
-    "Find 'Clock' app",
-    "Perform tap on 'Clock'"
-  ],
-  "traj_id": "GOOGLE_APPS-523638528775825151"
-}

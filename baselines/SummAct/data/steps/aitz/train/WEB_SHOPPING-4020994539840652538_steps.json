@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to eBay",
-    "Search for 'Apple MacBook Pro 13...' on eBay",
-    "Leave eBay and navigate to Amazon"
-  ],
-  "traj_id": "WEB_SHOPPING-4020994539840652538"
-}

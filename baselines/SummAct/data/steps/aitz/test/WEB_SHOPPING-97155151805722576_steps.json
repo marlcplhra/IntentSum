@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to checkout",
-    "Enter payment information",
-    "Confirm payment details",
-    "Complete transaction"
-  ],
-  "traj_id": "WEB_SHOPPING-97155151805722576"
-}

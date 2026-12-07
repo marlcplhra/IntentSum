@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Walmart homepage",
-    "Search for 'walmart.com/cart'",
-    "Sign in to access saved items",
-    "Locate and tap 'Clear Cart' button"
-  ],
-  "traj_id": "WEB_SHOPPING-7987033426966341183"
-}

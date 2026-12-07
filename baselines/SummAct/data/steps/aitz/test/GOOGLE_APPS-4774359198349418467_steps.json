@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Gmail",
-    "Scroll up to reach Trash button",
-    "Mark 'Nothing in Inbox' as read/processed",
-    "Move email(s) from Inbox to Trash"
-  ],
-  "traj_id": "GOOGLE_APPS-4774359198349418467"
-}

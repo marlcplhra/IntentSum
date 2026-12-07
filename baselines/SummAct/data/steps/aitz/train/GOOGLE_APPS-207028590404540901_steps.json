@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to main menu",
-    "Select 'Settings'",
-    "Navigate to 'Privacy' section",
-    "Click on 'Permissions, accounts'"
-  ],
-  "traj_id": "GOOGLE_APPS-207028590404540901"
-}

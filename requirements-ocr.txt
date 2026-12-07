@@ -1,0 +1,6 @@
+# Install in a separate OCR environment; the source used paddlepaddle-gpu==3.2.2.
+# Install a compatible PaddlePaddle CPU/GPU build separately for your platform.
+paddleocr==3.4.0
+paddlex==3.4.2
+Pillow>=9.4
+tqdm>=4.64

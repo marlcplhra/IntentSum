@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Type 'newegg' in the search bar",
-    "Select 'newegg.com' from recent searches",
-    "Navigate to Newegg category page",
-    "Perform task completion"
-  ],
-  "traj_id": "SINGLE-12521620955503401231.985-1564.0822"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Return to the previous page",
-    "Navigate to the search bar on Walmart",
-    "Type 'logitech g910' into the search bar",
-    "Filter results by 'Electronics'"
-  ],
-  "traj_id": "SINGLE-1137802191789486003.616-1085.0203"
-}

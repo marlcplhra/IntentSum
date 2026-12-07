@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Best Buy website",
-    "Focus on search bar",
-    "Enter 'macbook' in the search bar",
-    "Request location permissions for the app"
-  ],
-  "traj_id": "SINGLE-8006311607243784679.475-981.0866"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select product 'Acer Nitro 5 AN515-57'",
-    "Add selected product 'Acer Nitro 5 AN515-57' to shopping cart",
-    "Navigate back to shopping cart page",
-    "Proceed to checkout for items in shopping cart"
-  ],
-  "traj_id": "WEB_SHOPPING-16299219834955834468"
-}

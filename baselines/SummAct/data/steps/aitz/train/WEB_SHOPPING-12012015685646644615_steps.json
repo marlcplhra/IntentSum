@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open main website",
-    "Navigate to search bar",
-    "Enter 'power drill'",
-    "Search for 'power drill'"
-  ],
-  "traj_id": "WEB_SHOPPING-12012015685646644615"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Search for 'ebay'",
-    "Open app",
-    "Enter URL 'https://www.ebay.com'"
-  ],
-  "traj_id": "WEB_SHOPPING-5161621993974635647"
-}

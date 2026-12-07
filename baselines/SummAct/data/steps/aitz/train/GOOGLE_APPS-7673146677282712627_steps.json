@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Exit Google Apps",
-    "Return Home Screen",
-    "Open Browser (Chrome)",
-    "Navigate to URL ('https://www.espn.com')"
-  ],
-  "traj_id": "GOOGLE_APPS-7673146677282712627"
-}

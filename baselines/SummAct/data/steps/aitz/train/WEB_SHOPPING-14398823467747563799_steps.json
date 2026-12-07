@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to product details",
-    "Verify product is 'Acer Nitro'",
-    "Add product to cart"
-  ],
-  "traj_id": "WEB_SHOPPING-14398823467747563799"
-}

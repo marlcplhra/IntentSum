@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Enter Costco website",
-    "Navigate to Xbox Series page",
-    "Search for 'razor'",
-    "Filter results to 'thresher'"
-  ],
-  "traj_id": "SINGLE-2797576940012877854.954-1179.1182"
-}

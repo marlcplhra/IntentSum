@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "android_control",
+    "path": "data/annotations/android_control.tar.gz",
+    "files": 15283,
+    "annotation_bytes": 46340118,
+    "archive_bytes": 3950407,
+    "sha256": "d6303a23c1a1f2beed7ac88d0f1a007d487a105afa6567d5cdef1327641e1e84"
+  },
+  {
+    "dataset": "aitz",
+    "path": "data/annotations/aitz.tar.gz",
+    "files": 2504,
+    "annotation_bytes": 66066207,
+    "archive_bytes": 14033024,
+    "sha256": "d479f53ce6a3f639d87895a6e181b7b7938952664604b9cbf0c6ca64d2209701"
+  },
+  {
+    "dataset": "memgui3k",
+    "path": "data/annotations/memgui3k.tar.gz",
+    "files": 4353,
+    "annotation_bytes": 13822774,
+    "archive_bytes": 1230950,
+    "sha256": "4cf7a4acbba2c2e0b12e936c248540c00db3bd6005dadb1162cdc9839d0c3b87"
+  }
+]

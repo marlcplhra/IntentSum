@@ -1,0 +1,15 @@
+# Main T5 pipeline: versions present in the source workspace (Python 3.10).
+# Install the appropriate PyTorch CUDA build for your machine if needed.
+torch==2.4.0
+transformers==4.45.1
+tokenizers==0.20.0
+sentencepiece==0.2.1
+safetensors==0.4.5
+numpy==1.23.5
+Pillow==9.4.0
+matplotlib==3.7.0
+tqdm==4.64.1
+openai==2.24.0
+codecarbon==2.3.5
+psutil==5.9.0
+accelerate==0.34.2

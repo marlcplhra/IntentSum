@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Open search bar",
-    "Type 'headphones' in the search bar",
-    "Search for 'best rated headphones'"
-  ],
-  "traj_id": "WEB_SHOPPING-15456077199227478299"
-}

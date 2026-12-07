@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to checkout page",
-    "Remove all items from the shopping cart",
-    "Add MacBook to the shopping cart",
-    "Initiate checkout process"
-  ],
-  "traj_id": "WEB_SHOPPING-832132238760302925"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Notifications' section",
-    "Scroll up in the 'Notifications' section",
-    "Select 'On for all apps'",
-    "Set default notification preference for 'Chrome'"
-  ],
-  "traj_id": "GOOGLE_APPS-15012851313932227493"
-}

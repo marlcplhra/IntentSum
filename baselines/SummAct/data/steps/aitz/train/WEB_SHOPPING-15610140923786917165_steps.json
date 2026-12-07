@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to product details",
-    "Verify product quantity and price",
-    "Add item to shopping cart",
-    "Proceed to checkout"
-  ],
-  "traj_id": "WEB_SHOPPING-15610140923786917165"
-}

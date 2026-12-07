@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'The Japan Times' website",
-    "Search for 'Home Depot'",
-    "Navigate to Home Depot's page",
-    "Find and click 'Lumber Prices'"
-  ],
-  "traj_id": "GENERAL-5900486186635780836"
-}

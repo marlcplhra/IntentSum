@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to Google flights page",
-    "Search for flights from Seoul to Barcelona",
-    "Check news updates"
-  ],
-  "traj_id": "GENERAL-7793064798849055148"
-}

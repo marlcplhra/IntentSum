@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to Display settings",
-    "Navigate to Screen Timeout settings",
-    "Select '30 minutes' for screen timeout duration"
-  ],
-  "traj_id": "GOOGLE_APPS-14227004126760691058"
-}

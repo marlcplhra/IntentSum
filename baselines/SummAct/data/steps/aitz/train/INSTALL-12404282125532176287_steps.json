@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "open 'Facebook Lite' app",
-    "enter username 'supers@inbox.com'",
-    "enter password 'downplayed'"
-  ],
-  "traj_id": "INSTALL-12404282125532176287"
-}

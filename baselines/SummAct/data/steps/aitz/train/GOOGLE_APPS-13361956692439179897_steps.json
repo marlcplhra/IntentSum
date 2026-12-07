@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Data Usage' section",
-    "Navigate to 'Mobile network' section within Data Usage",
-    "Scroll up in the Mobile network section",
-    "Select 'App data usage'"
-  ],
-  "traj_id": "GOOGLE_APPS-13361956692439179897"
-}

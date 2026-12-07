@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Notification Page",
-    "Read Notification Content",
-    "Decide not to accept the offer",
-    "Select 'NO, THANKS'"
-  ],
-  "traj_id": "SINGLE-15401870174727957562.155-177.0118"
-}

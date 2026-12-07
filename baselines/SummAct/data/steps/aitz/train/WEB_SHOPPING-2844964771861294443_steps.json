@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Scroll up to view product details",
-    "Perform tap on 'Add to cart' button",
-    "Scroll up after adding to cart"
-  ],
-  "traj_id": "WEB_SHOPPING-2844964771861294443"
-}

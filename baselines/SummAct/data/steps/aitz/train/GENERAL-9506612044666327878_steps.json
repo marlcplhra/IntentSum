@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Enter query",
-    "Search for 'Uruguay'",
-    "Navigate to 'News' section",
-    "Read headline 'savor life 50 years on'"
-  ],
-  "traj_id": "GENERAL-9506612044666327878"
-}

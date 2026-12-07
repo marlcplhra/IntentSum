@@ -1,6 +1,0 @@
-{
-  "steps": [
-    "Search for 'Home Depot', 'Mountain View', 'Ladder', '12\\'\", \"Navigate to search results page\", \"Filter results to ladders\", \"Select '12\\' ladder"
-  ],
-  "traj_id": "GENERAL-1269282725430726256"
-}

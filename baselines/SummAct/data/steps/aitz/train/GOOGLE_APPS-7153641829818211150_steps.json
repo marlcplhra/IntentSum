@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate home screen",
-    "Search for 'Play Movies' app",
-    "Open 'Play Movies' app",
-    "Navigate to Watchlist Tab"
-  ],
-  "traj_id": "GOOGLE_APPS-7153641829818211150"
-}

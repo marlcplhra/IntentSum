@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Open Weather app",
-    "Select 'Today's forecast'",
-    "Check for precipitation information"
-  ],
-  "traj_id": "GOOGLE_APPS-9346491593160717398"
-}

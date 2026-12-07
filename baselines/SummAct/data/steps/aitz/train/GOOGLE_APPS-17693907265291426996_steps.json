@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Find and open 'Settings' app",
-    "Scroll down in 'Settings'",
-    "Locate and tap 'Battery'"
-  ],
-  "traj_id": "GOOGLE_APPS-17693907265291426996"
-}

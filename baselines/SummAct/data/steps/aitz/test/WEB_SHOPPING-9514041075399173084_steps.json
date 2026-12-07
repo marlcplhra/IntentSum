@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Select shopping app",
-    "Enter search query for 'Amazon'",
-    "Press enter/search button"
-  ],
-  "traj_id": "WEB_SHOPPING-9514041075399173084"
-}

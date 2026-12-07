@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Toggle notifications for all apps",
-    "Scroll up in settings menu",
-    "Navigate to notification settings",
-    "Enable notifications on lock screen"
-  ],
-  "traj_id": "GOOGLE_APPS-5584184678335848394"
-}

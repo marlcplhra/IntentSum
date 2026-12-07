@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open 'DoorDash - Dasher' app",
-    "Check if 'DoorDash - Dasher' is not installed",
-    "Download and install 'DoorDash - Dasher'",
-    "Launch 'DoorDash - Dasher'"
-  ],
-  "traj_id": "GOOGLE_APPS-9948457085112720666"
-}

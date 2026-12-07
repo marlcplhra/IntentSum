@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Find and open Google Play Store app",
-    "Search for 'Google Docs'",
-    "Select 'Uninstall' option for 'Google Docs'"
-  ],
-  "traj_id": "INSTALL-7006480060355495237"
-}

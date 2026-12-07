@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "test": 1543,
+    "train": 13594,
+    "validation": 137
+  },
+  "inventory_sha256": "25b67ce9f07f533a08fc8431963112283a357143adece481ba3a0014db8a9993",
+  "order_sha256": "20aa5c6b7a192846313fefa214c2c03680b9a1a73c9eac64d4f0d86cdcaec1d0",
+  "sampler": {
+    "length_tercile_upper_edges": [
+      4,
+      6
+    ],
+    "min_app_size": 40,
+    "missing_app_policy": "retain in __unknown_app__ stratum",
+    "order_policy": "largest proportional deficit; SHA256 seeded ties and within-cell order",
+    "rare_app_policy": "proportional quota; no minimum one-per-app",
+    "secondary_strata": "length tercile x has_TYPE within apps of at least min_app_size",
+    "seed": 42,
+    "version": "nested_app_length_type_v1"
+  }
+}

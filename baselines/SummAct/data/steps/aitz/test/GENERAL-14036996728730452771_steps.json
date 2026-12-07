@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Accepting default location",
-    "Changing location to 'Moscow, Russia'",
-    "Requesting current weather data for 'Moscow, Russia'",
-    "Displaying weather information for 'Moscow, Russia'"
-  ],
-  "traj_id": "GENERAL-14036996728730452771"
-}

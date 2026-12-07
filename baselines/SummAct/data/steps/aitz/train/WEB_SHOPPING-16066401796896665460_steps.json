@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Clear Cart",
-    "Search 'Acer Predator'",
-    "Select First Result",
-    "Add Item to Cart"
-  ],
-  "traj_id": "WEB_SHOPPING-16066401796896665460"
-}

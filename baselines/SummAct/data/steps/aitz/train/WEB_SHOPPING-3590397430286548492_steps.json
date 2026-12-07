@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Search for 'coffee maker'",
-    "Filter results based on location 'Mountain View, CA 94043'"
-  ],
-  "traj_id": "WEB_SHOPPING-3590397430286548492"
-}

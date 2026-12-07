@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Search location 'Chile'",
-    "Select option 'Where is...'",
-    "Enter search query 'Capital of Chile'"
-  ],
-  "traj_id": "GENERAL-1604363247692545504"
-}

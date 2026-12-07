@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open browser",
-    "Navigate to Aliexpress website",
-    "Search 'leather ottoman'",
-    "Filter results based on location 'living room'"
-  ],
-  "traj_id": "WEB_SHOPPING-2493506365023443034"
-}

@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open specific app (Google Apps)",
-    "Interact with top level content (Top stories)"
-  ],
-  "traj_id": "GOOGLE_APPS-4535061593066467604"
-}

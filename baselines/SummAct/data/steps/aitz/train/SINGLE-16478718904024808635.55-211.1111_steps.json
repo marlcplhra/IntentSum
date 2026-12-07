@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Chrome",
-    "Navigate to URL input field",
-    "Type 'bestbuy.com'",
-    "Perform GO"
-  ],
-  "traj_id": "SINGLE-16478718904024808635.55-211.1111"
-}

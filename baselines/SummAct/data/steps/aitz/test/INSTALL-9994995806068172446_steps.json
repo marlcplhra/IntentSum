@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Indeed Job Search App",
-    "Navigate to 'Jobs' section",
-    "Search for 'Lyft'",
-    "Select 'Lyft'"
-  ],
-  "traj_id": "INSTALL-9994995806068172446"
-}

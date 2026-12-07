@@ -1,0 +1,9 @@
+{
+  "source": "https://storage.googleapis.com/gresearch/android_control/",
+  "files": [
+    "splits.json",
+    "test_subsplits.json"
+  ],
+  "local_source": "intentsum/new_10_30/experiments/ac_generalization_20261109/analysis",
+  "non_IDD_definition": "official test minus official IDD; unseen labels can overlap"
+}

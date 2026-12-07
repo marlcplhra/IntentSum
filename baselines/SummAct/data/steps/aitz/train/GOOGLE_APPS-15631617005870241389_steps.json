@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Home Screen",
-    "Open Gmail App",
-    "Search for 'All Mail'",
-    "Find and Open Email"
-  ],
-  "traj_id": "GOOGLE_APPS-15631617005870241389"
-}

@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Select 'Add to Cart'",
-    "Navigate back to product page",
-    "Find and select the previously added item in the shopping cart"
-  ],
-  "traj_id": "SINGLE-10691673958381766779.2049-2124.0945"
-}

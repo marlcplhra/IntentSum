@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "open 'Airtel Thanks' app",
-    "download 'Airtel Thanks' app",
-    "navigate to login screen",
-    "select 'forgot password'"
-  ],
-  "traj_id": "INSTALL-7803214879909755385"
-}

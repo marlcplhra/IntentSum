@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open browser",
-    "Navigate to search page",
-    "Enter query 'Where is the nearest sushi restaurant'",
-    "Submit search query"
-  ],
-  "traj_id": "GENERAL-3502434423451398844"
-}

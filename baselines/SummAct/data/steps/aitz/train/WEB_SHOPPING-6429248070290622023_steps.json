@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll to top",
-    "Find 'Add to Cart' button",
-    "Click 'Add to Cart' button",
-    "Navigate to Checkout page"
-  ],
-  "traj_id": "WEB_SHOPPING-6429248070290622023"
-}

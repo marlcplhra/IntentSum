@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open search page",
-    "Enter query 'What's the news in Myanmar'",
-    "Navigate to search results",
-    "Click on link related to speed of light"
-  ],
-  "traj_id": "GENERAL-8636728807716256403"
-}

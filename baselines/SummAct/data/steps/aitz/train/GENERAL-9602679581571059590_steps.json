@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select location as 'Washington DC'",
-    "Navigate to hotel search results page",
-    "Filter results based on discounts",
-    "Initiate hotel search process"
-  ],
-  "traj_id": "GENERAL-9602679581571059590"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'spotify music and podcasts'",
-    "Select first search result",
-    "Check if app is installed",
-    "If not installed, initiate installation process"
-  ],
-  "traj_id": "INSTALL-1915504976394637995"
-}

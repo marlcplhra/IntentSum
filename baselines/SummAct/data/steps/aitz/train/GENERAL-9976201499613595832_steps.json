@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to search page",
-    "Enter 'latest video from game informer' as query",
-    "Select 'Video' content type",
-    "Filter results for 'Game Informer'"
-  ],
-  "traj_id": "GENERAL-9976201499613595832"
-}

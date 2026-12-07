@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to website 'boston.com'",
-    "Search for information related to 'capital of sweden' within the webpage",
-    "Enter query 'capital of sweden ?'"
-  ],
-  "traj_id": "GENERAL-8567072503012992083"
-}

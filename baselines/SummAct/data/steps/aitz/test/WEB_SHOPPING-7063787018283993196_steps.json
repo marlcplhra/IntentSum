@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Aliexpress website",
-    "Navigate to homepage",
-    "Search for '3d printer'",
-    "Select search result for '3d printer'"
-  ],
-  "traj_id": "WEB_SHOPPING-7063787018283993196"
-}

@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Search for 'news'",
-    "Navigate to search results page",
-    "Filter search results to 'News'"
-  ],
-  "traj_id": "GENERAL-2540812965200596540"
-}

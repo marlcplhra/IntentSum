@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Install Zoom Cloud Meetings",
-    "Launch Zoom Cloud Meetings",
-    "Navigate to Sign In screen",
-    "Select Forgot Password option"
-  ],
-  "traj_id": "INSTALL-16517495135683437564"
-}

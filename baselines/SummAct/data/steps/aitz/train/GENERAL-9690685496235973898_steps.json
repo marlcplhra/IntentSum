@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open search",
-    "Enter 'what's the menu at five guys'",
-    "Submit search query",
-    "Select result for 'Five Guys Menu'"
-  ],
-  "traj_id": "GENERAL-9690685496235973898"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll up",
-    "Navigate to 'All apps'",
-    "Tap on 'Settings'",
-    "Navigate to 'Privacy'"
-  ],
-  "traj_id": "GOOGLE_APPS-9119888451138939319"
-}

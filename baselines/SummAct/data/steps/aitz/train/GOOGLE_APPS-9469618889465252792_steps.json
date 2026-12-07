@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'doordash' in apps",
-    "Select 'DoorDash - Food Delivery'",
-    "Install the app if it is not already installed",
-    "Open the installed 'DoorDash - Food Delivery'"
-  ],
-  "traj_id": "GOOGLE_APPS-9469618889465252792"
-}

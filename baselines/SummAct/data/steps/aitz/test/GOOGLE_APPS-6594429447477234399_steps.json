@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Calendar",
-    "Open specific event",
-    "Edit event details",
-    "Save edited event"
-  ],
-  "traj_id": "GOOGLE_APPS-6594429447477234399"
-}

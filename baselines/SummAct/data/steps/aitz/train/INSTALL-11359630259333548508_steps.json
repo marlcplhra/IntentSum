@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "open 'Yahoo Mail' app",
-    "navigate to login screen",
-    "select 'Forgot Password'"
-  ],
-  "traj_id": "INSTALL-11359630259333548508"
-}

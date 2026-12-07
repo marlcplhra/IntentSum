@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Find search bar",
-    "Enter 'duracell triple a'",
-    "Select search result for Duracell Triple A batteries",
-    "Add Duracell Triple A batteries to shopping cart"
-  ],
-  "traj_id": "WEB_SHOPPING-17021847277386927867"
-}

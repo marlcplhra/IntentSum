@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Google Find My Device'",
-    "Check if 'Google Find My Device' is installed",
-    "If not installed, initiate installation process",
-    "Navigate to 'Downloads'"
-  ],
-  "traj_id": "INSTALL-5858663683803373668"
-}

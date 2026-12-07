@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Spotify app",
-    "Initiate installation process",
-    "Confirm installation",
-    "Navigate to login screen"
-  ],
-  "traj_id": "INSTALL-544319578801727628"
-}

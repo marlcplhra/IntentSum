@@ -1,6 +1,0 @@
-{
-  "steps": [
-    "Scroll through photo gallery\", \"Select first photo in gallery\", \"Open selected photo\", \"View details of selected photo\", \"Mark task as complete"
-  ],
-  "traj_id": "GOOGLE_APPS-16912831769718946099"
-}

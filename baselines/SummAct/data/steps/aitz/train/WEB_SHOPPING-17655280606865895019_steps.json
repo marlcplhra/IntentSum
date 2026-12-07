@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to bottom of screen",
-    "Navigate back to top of screen",
-    "Select 'Bose SoundLink Flex Wireless'",
-    "Initiate adding item to cart"
-  ],
-  "traj_id": "WEB_SHOPPING-17655280606865895019"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Alarms screen",
-    "Select day(s)",
-    "Set time for alarm",
-    "Confirm alarm settings"
-  ],
-  "traj_id": "GENERAL-8019305444254623379"
-}

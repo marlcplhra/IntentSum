@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to the home screen",
-    "Find and select Phone app from the apps list",
-    "Open the Phone app",
-    "Navigate to Voicemail tab"
-  ],
-  "traj_id": "GOOGLE_APPS-6659023884370138548"
-}

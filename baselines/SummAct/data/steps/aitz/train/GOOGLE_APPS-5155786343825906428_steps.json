@@ -1,6 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Advanced' settings\", \"Toggle 'Emergency Location Service' to 'On'\", \"Toggle 'Google Location Accuracy' to 'On'\", \"Enable 'Google Location History'"
-  ],
-  "traj_id": "GOOGLE_APPS-5155786343825906428"
-}

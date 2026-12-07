@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open browser",
-    "Navigate to search page",
-    "Enter 'extension cord' in search bar",
-    "Select '100 ft extension cord'"
-  ],
-  "traj_id": "WEB_SHOPPING-18269182292731499053"
-}

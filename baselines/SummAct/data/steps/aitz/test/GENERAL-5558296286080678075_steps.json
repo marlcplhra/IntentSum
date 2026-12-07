@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Dismiss 'You can now add all your email addresses.' message",
-    "Navigate to Inbox",
-    "Mark current task as complete"
-  ],
-  "traj_id": "GENERAL-5558296286080678075"
-}

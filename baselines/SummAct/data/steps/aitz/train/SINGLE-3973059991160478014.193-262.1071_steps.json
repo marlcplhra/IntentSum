@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Clear search bar",
-    "Navigate away from current search query",
-    "Focus on search bar",
-    "Input URL 'ebay.com'"
-  ],
-  "traj_id": "SINGLE-3973059991160478014.193-262.1071"
-}

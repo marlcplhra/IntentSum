@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Cancel deletion of search history",
-    "Navigate back to search results page",
-    "Select 'walmart' from search results",
-    "Navigate to Walmart.com homepage"
-  ],
-  "traj_id": "SINGLE-16788307489825847577.116-221.1714"
-}

@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "open main screen",
-    "navigate to login page",
-    "select 'forgot password'"
-  ],
-  "traj_id": "INSTALL-7824940898324864351"
-}

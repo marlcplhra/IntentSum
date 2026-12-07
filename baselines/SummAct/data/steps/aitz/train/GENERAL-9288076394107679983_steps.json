@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Enter search query",
-    "Type 'news about the US'",
-    "Press Enter key",
-    "Select 'News'"
-  ],
-  "traj_id": "GENERAL-9288076394107679983"
-}

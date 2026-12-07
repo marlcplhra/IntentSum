@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open 'Pley Store'",
-    "Search for 'Las Vegas restaurants'",
-    "Select a result",
-    "Perform task completion"
-  ],
-  "traj_id": "GENERAL-9557773821161956075"
-}

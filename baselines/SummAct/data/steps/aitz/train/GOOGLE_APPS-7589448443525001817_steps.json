@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open News app",
-    "Select 'Today' section",
-    "Read headlines"
-  ],
-  "traj_id": "GOOGLE_APPS-7589448443525001817"
-}

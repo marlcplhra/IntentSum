@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Enter 'ebay' in the search bar",
-    "Select 'ebay' from the autocomplete suggestions",
-    "Navigate to Google search results for 'ebay'"
-  ],
-  "traj_id": "SINGLE-15631336323464145638.640-699.0271"
-}

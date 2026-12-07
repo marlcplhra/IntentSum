@@ -1,148 +1,119 @@
-# IntentSum: Lightweight On-Device User Intent Summarization from GUI Trajectories
+# IntentSum
 
-## Abstract
+**User intent summarization from GUI trajectories with lightweight text models.**
 
-Summarizing user intent from historical GUI interactions is key to personalized recommendation and proactive assistance. Running this task on mobile devices, however, is challenging: models must fit within tight latency and energy budgets, and sending screen captures to the cloud raises privacy concerns. We propose **IntentSum**, a lightweight framework that converts GUI trajectories into text via OCR. It then applies hierarchical temporal and spatial filtering to compress long trajectories while preserving action-relevant screen semantics. The filtered elements are reorganized into structured sequences, and a small encoder-decoder model (<300M) is fine-tuned to generate intent summaries. On the Android in the Zoo benchmark, IntentSum with Flan-T5-base (247M) achieves 0.674 BiFact F1, outperforming a 7B multimodal baseline. It also cuts inference latency by 46× and energy use by 169×, with similar efficiency gains on AndroidControl.
+IntentSum converts screenshots and actions into a compact text history through action-guided OCR differencing, then fine-tunes a small text model to summarize the user's intent. The current configuration is **v3 + 3×2 layout + native TYPE text**, named `action_delta_v3_grid2_type` in code.
 
-## Environment Setup
+[中文说明](README_zh.md) · [Method](docs/method_zh.md) · [Code map](docs/code_map.md) · [Experiments](docs/experiments.md) · [Release notes](docs/release.md)
+
+This revision supersedes the earlier temporal/spatial filtering implementation. It supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**. The earlier code and baselines remain accessible in Git history at commit `c9207a45ff00a7e985c093f7ddb05951cb663820`; see [CHANGELOG.md](CHANGELOG.md).
+
+## Method
+
+1. Extract OCR text and its screen coordinates.
+2. Describe the initial screen, then record text changes after same-page interactions and the visible screen after scrolling or page transitions.
+3. Associate actions with nearby OCR targets, encode positions using six regions, and include native typed strings when available. Missing TYPE text is not inferred from task labels.
+4. Apply the v3 budget-triggered font filter, then tokenize while preserving the complete instruction and the trajectory tail within 4,096 source tokens.
+5. Fine-tune T5/FLAN-T5 using the validation set for checkpoint selection and generate an intent summary.
+
+## Layout
+
+```text
+run.sh                       Main OCR / training / inference entry point
+ablate.sh                    Data scale, layout, modules, coordinates
+intentsum/scripts/           Shared method, data adapters, training, evaluation
+intentsum/new_10_30/         Experiment entry points and frozen ablation sources
+data/annotations/           Compressed annotations for all three benchmarks
+data/splits/                Frozen AndroidControl subset definitions
+tools/                      Data restoration and shared launch defaults
+docs/                       Method, code navigation, experiments, release notes
+```
+
+Source paths are retained where imports and frozen integrity manifests depend on them. The root scripts provide the public entry points. Exploration scripts, remote job queues, model weights, screenshots, OCR caches, predictions, and scores are excluded from this distribution.
+
+## Setup
+
+The main workflow uses Python 3.10 and Linux/Bash. The dependency versions match the local training environment; a fresh installation on every CUDA/platform combination has not been tested.
 
 ```bash
-conda env create -f environment.yml
-conda activate intentsum
+python3.10 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python tools/prepare_release_data.py
+python -c 'from huggingface_hub import snapshot_download; snapshot_download("google/flan-t5-base", local_dir="models/flan-t5-base")'
 ```
 
-The environment includes all core dependencies: PyTorch, transformers, PaddleOCR, vLLM, einops, scikit-learn.
+The model is subsequently loaded from local files. Set `MODEL=/path/to/flan-t5-base` to use an existing download.
 
-The training scripts automatically set `LD_LIBRARY_PATH` and `LD_PRELOAD` for CXXABI compatibility within the conda environment.
+For OCR, install a compatible PaddlePaddle CPU/GPU build in a separate environment and install `requirements-ocr.txt`. The source OCR environment used PaddlePaddle GPU 3.2.2, PaddleOCR 3.4.0, and PaddleX 3.4.2. Select its interpreter with `OCR_PYTHON`.
 
-## Datasets
+## Data
 
-Download the datasets and place them under `datasets/`:
+The annotation archives and frozen splits are included; screenshots must be obtained separately. Data restoration verifies SHA-256 checksums and refuses to overwrite differing annotations. See [data/README.md](data/README.md) for upstream sources and the required screenshot layout.
 
-| Dataset | Source | Expected Path |
-|---------|--------|---------------|
-| Android in the Zoo (AitW) | [CoAT](https://github.com/IMNearth/CoAT) | `datasets/android_in_the_zoo/` |
-| AndroidControl | [HuggingFace](https://huggingface.co/datasets/leosltl/Android-Control) | `datasets/Android-Control/` |
+| Benchmark argument | Train | Validation | Test |
+| --- | ---: | ---: | ---: |
+| `android_control` | 13,594 | 137 | 1,543 |
+| `aitz` | 1,799 | 199 | 506 |
+| `memgui3k` | 1,769 | 197 | 210 |
 
-OCR results should be pre-computed using `scripts/ocr_process.py` and placed under `datasets/<dataset>_ocr_results/`.
+These are this project's usable trajectory counts, not the sizes of the full upstream datasets. AitZ validation is drawn from its training partition with seed 42. MemGUI-3K uses the prepared successful trajectories and its fixed split manifest.
 
-## Quick Start: T5 SFT Training + Evaluation
+## Run
 
-The main entry point is `scripts/run_and_eval_t5_sft_ocr.sh`, which runs a complete two-phase pipeline:
-
-- **Phase 1**: Train Flan-T5-base with SFT, then run inference on the test set
-- **Phase 2**: Evaluate predictions with the BiFact metric
+Run from the repository root after restoring annotations and providing screenshots:
 
 ```bash
-cd scripts
-bash run_and_eval_t5_sft_ocr.sh
+OCR_PYTHON=/path/to/ocr/env/bin/python bash run.sh android_control ocr
+bash run.sh android_control train
 ```
 
-### Key Parameters
+Replace `android_control` with `aitz` or `memgui3k`. The `train` stage includes generation from the best checkpoint. `SKIP_INFERENCE=1` disables this step. For the bundled MemGUI-3K annotations use `ocr`, then `train`; the optional `prepare`/`all` stages additionally require the upstream raw JSONL files.
 
-Edit the parameter block at the top of the script:
-
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-| `DATASET` | `android_control` | Dataset choice: `aitz` (AitW) or `android_control` |
-| `MODEL_NAME` | `/data/zhanyirui/LLM/flan-t5-base` | HuggingFace model path or name (e.g. `google/flan-t5-base`, `t5-small`) |
-| `OCR_THRESH` | `0.8` | Minimum OCR confidence score for filtering text elements |
-| `MAX_HISTORY_STEPS` | `7` | Number of previous screens to include as context |
-| `TOP_K` | `1000` | Max UI elements retained near the action point (spatial filter) |
-| `EPOCHS` | `30` | Training epochs with early stopping |
-| `BATCH_SIZE` | `8` | Training batch size |
-| `PATIENCE` | `5` | Early stopping patience (epochs without improvement) |
-| `COMPRESS_HISTORY` | `0` | Set to `1` to drop SCROLL steps from history |
-| `SEED` | `42` | Random seed |
-| `GPU_ID` | `1` | Which GPU to use (via `CUDA_VISIBLE_DEVICES`) |
-| `TRAIN_SAMPLE` | `-1` | Training sample limit; `-1` = full dataset. |
-| `TEST_SAMPLE` | `-1` | Test sample limit; `-1` = full. |
-| `NOTE` | `"fix_baap2_5.3final"` | Suffix appended to checkpoint directory name |
-
-**OCR Filter Strategy** (`OCR_FILTER_STRATEGY`):
-
-| Value | Description |
-|-------|-------------|
-| `anchor` | Keep elements spatially closest to the action point |
-| `random` | Randomly sample elements (baseline) |
-| `top_down` | Keep elements from top to bottom in reading order |
-| `weighted` | Blend of `top_down` and `anchor`, controlled by `ALPHA` (0~1, higher = more top_down) |
-| `none` | No filtering, keep all OCR elements |
-
-**Inference Parameters**:
-
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-| `EVAL_DECODE` | `beam` | Decoding strategy: `beam` or `sample` |
-| `EVAL_NUM_BEAMS` | `4` | Number of beams for beam search |
-| `EVAL_TEMPERATURE` | `0.7` | Sampling temperature |
-| `EVAL_TOP_P` | `0.9` | Nucleus sampling threshold |
-| `EVAL_DO_SAMPLE` | `1` | Enable sampling (1) or greedy (0) |
-
-## Other Training Scripts
-
-### GPT-2
+Defaults: seed 42, 4,096/500 source/target tokens, GPU 0, BF16, per-GPU batch 4, accumulation 2, up to 30 epochs, validation every 100 optimizer updates, LR patience 5 and early stopping patience 15 validation checks.
 
 ```bash
-bash run_and_eval_gpt_sft_ocr.sh
+DRY_RUN=1 bash run.sh android_control train
+GPU_IDS=0,1 BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=1 bash run.sh android_control train
+bash run.sh android_control train --resume
 ```
 
-Fine-tunes GPT-2 Medium for intent summarization. Shares the same parameter structure as the T5 script. Key differences: `TOP_K=10`, `COMPRESS_HISTORY=1` by default.
+The two-GPU example preserves effective batch size 8. Keep the original settings when resuming. Use `PRECISION=fp32` on hardware without BF16 support. See [tools/defaults.sh](tools/defaults.sh) for defaults and `bash run.sh --help` for modes. Outputs are written under `intentsum/new_10_30/{checkpoints,runs}/` and are ignored by Git.
 
-### Qwen2.5
+## Evaluate
+
+BiFact uses an API judge and is disabled in the main launcher's automatic post-training stage by default (`SKIP_BIFACT=1`). Configure it locally:
 
 ```bash
-bash run_and_eval_qwen_sft_ocr.sh
+cp intentsum/bifact.local.sh.example intentsum/bifact.local.sh
+# Edit the local file to configure your endpoint, model, and API key.
+source intentsum/bifact.local.sh
+python intentsum/scripts/evaluate_text_bifact_ocr_only.py \
+  --benchmark android_control \
+  --predictions_path /path/to/predictions.json \
+  --output_dir output/bifact/android_control \
+  --require_complete
 ```
 
-Fine-tunes Qwen2.5-0.5B-Instruct. Same parameter structure; uses `TOP_K=10`, `COMPRESS_HISTORY=1` by default.
+Change `--benchmark` with the dataset. The maintained evaluator uses the original two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For frozen ablations, evaluate saved predictions with this maintained evaluator; see [evaluation rules](intentsum/AGENTS.md).
 
-### Ablation: Top-K Sweep
+## Ablations and checks
 
 ```bash
-bash run_ablation.sh
+bash ablate.sh data-scale 25 train
+bash ablate.sh layout 3x2 train
+bash ablate.sh modules no_font train
+bash ablate.sh coordinates train
 ```
 
-Runs a grid search over `TOP_K_LIST` values (e.g. `5 10 15 20`) to study the effect of spatial filtering on intent prediction. Edit `TOP_K_LIST` and `HISTORY_STEPS_LIST` in the script to configure the sweep.
+These use AndroidControl and require restored data and OCR. `ablate.sh` always defers BiFact to the maintained evaluator. See [docs/experiments.md](docs/experiments.md) for variants, source integrity, and historical environment limitations.
 
-### Ablation: OCR Filter Strategy
+Run the main regression suite after downloading the tokenizer:
 
 ```bash
-bash run_ocr_filter_ablation.sh
+PYTHONPATH=intentsum/scripts python -m unittest \
+  test_action_delta_v3_grid2_type test_action_delta_v3 test_action_delta_v3_font \
+  test_action_delta_v2 test_memgui3k test_keyboard_filter
 ```
 
-Compares different `OCR_FILTER_STRATEGY` values (`anchor`, `random`, `top_down`, `none`) under identical settings. Edit `OCR_FILTER_STRATEGY_LIST` to choose strategies.
-
-### Latency Benchmark
-
-```bash
-bash run_latency_benchmark.sh
-```
-
-Measures inference latency and throughput of the trained model. Configurable via `NUM_SAMPLES` and `WARMUP` iterations.
-
-## Directory Structure
-
-```
-intentsum/
-├── datasets/                  # Raw datasets + OCR results (contents git-ignored)
-├── scripts/                   # All training/eval scripts and source code
-│   ├── run_and_eval_t5_sft_ocr.sh     # Main T5 pipeline
-│   ├── run_and_eval_gpt_sft_ocr.sh    # GPT-2 pipeline
-│   ├── run_and_eval_qwen_sft_ocr.sh   # Qwen2.5 pipeline
-│   ├── run_ablation.sh                # Top-K / history steps ablation
-│   ├── run_ocr_filter_ablation.sh     # OCR filter strategy ablation
-│   ├── run_latency_benchmark.sh       # Latency measurement
-│   ├── train_text_t5_only_ocr.py      # T5 training script
-│   ├── train_text_gpt_only_ocr.py     # GPT-2 training script
-│   ├── train_text_qwen25_only_ocr.py  # Qwen2.5 training script
-│   ├── evaluate_text_bifact_ocr_only.py  # BiFact evaluation
-│   ├── bifact_evaluator.py            # BiFact metric implementation
-│   └── OCRTextGUITrajectoryDataset.py # Dataset loading
-├── baselines/                 # Baseline implementations
-│   ├── EMNLP25_small/         # EMNLP25 CoAT-based baseline
-│   ├── SummAct/               # SummAct baseline
-│   └── WWW25_IUFUT/           # IUFUT baseline
-└── checkpoints/               # Model checkpoints (git-ignored)
-```
-
+`INTENTSUM_TEST_MODEL=/path/to/flan-t5-base` overrides the test tokenizer location. The tiny training test uses randomly initialized model weights. Packaging checks and their limits are recorded in [docs/validation.json](docs/validation.json); they are not a full training reproduction or new benchmark results.

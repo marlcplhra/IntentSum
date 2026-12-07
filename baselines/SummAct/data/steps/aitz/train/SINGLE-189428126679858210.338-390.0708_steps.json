@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to Amazon homepage",
-    "Scroll through product categories until 'Electronics' is reached",
-    "Search for 'Logitech'",
-    "Filter results to show only products containing 'g502'"
-  ],
-  "traj_id": "SINGLE-189428126679858210.338-390.0708"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll up to view more options",
-    "Click 'Emergency Location Service'",
-    "Scroll up again after clicking 'Emergency Location Service'",
-    "Enable 'Both Wi-Fi and Bluetooth scanning'"
-  ],
-  "traj_id": "GOOGLE_APPS-17389441031472803925"
-}

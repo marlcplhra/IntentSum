@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Lyft'",
-    "Select 'Lyft' from search results",
-    "Navigate to 'Lyft App for Android' page",
-    "Install 'Lyft'"
-  ],
-  "traj_id": "INSTALL-6878804769074032534"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open Ebay app",
-    "Navigate to home screen",
-    "Enter search term 'usb-c to usb-b'",
-    "Select USB C to USB B cable from search results"
-  ],
-  "traj_id": "SINGLE-6674063848018874926.550-638.0103"
-}

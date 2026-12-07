@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open home screen",
-    "Navigate to news feed",
-    "Find article about 'full moon'",
-    "Read article about 'full moon'"
-  ],
-  "traj_id": "GENERAL-9863698158448692461"
-}

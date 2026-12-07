@@ -1,7 +1,0 @@
-{
-  "steps": [
-    "Deny access to device location",
-    "Prevent bestbuy.com from using device's location"
-  ],
-  "traj_id": "SINGLE-10593135947376229277.505-554.0033"
-}

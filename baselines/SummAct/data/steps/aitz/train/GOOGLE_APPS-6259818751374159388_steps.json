@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to top of screen",
-    "Navigate to Chrome settings",
-    "Select Data Saver option",
-    "Toggle Data Saver setting"
-  ],
-  "traj_id": "GOOGLE_APPS-6259818751374159388"
-}

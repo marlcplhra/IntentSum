@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'My Apps' screen",
-    "Select 'Play Store'",
-    "Search for 'HBO Max Lite'",
-    "Install 'HBO Max Lite'"
-  ],
-  "traj_id": "INSTALL-5668343297649934129"
-}

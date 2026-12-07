@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Open Google Apps",
-    "Navigate to Calendar screen",
-    "Scroll through calendar to reach current day"
-  ],
-  "traj_id": "GOOGLE_APPS-9876109773718708799"
-}

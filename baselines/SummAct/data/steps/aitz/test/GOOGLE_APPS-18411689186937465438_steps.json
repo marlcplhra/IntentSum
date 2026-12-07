@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to Settings",
-    "Select email account 'dbwr.playstore.testing@gmail.com'",
-    "Complete task"
-  ],
-  "traj_id": "GOOGLE_APPS-18411689186937465438"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Selena Gomez'",
-    "Select 'Selena Gomez' from search results",
-    "Navigate to 'Videos' tab",
-    "Filter results with keyword 'new'"
-  ],
-  "traj_id": "GENERAL-3327192842250673156"
-}

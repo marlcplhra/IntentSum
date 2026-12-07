@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Microsoft Authenticator'",
-    "Select search result",
-    "Check if app is installed",
-    "If not installed, initiate installation process"
-  ],
-  "traj_id": "INSTALL-18295431880933216738"
-}

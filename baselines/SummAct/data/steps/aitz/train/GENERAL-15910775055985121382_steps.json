@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Reading headline",
-    "Navigating to article",
-    "Opening article in new tab",
-    "Changing browser mode to private"
-  ],
-  "traj_id": "GENERAL-15910775055985121382"
-}

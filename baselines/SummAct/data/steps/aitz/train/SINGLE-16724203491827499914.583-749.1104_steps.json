@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select first item in cart",
-    "Navigate to 'Delete' option",
-    "Confirm deletion of selected item",
-    "Repeat process for remaining items"
-  ],
-  "traj_id": "SINGLE-16724203491827499914.583-749.1104"
-}

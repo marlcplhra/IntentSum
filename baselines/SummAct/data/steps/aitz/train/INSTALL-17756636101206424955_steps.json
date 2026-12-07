@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to 'Photos' screen",
-    "Open 'Settings' from 'Photos'",
-    "Navigate to 'Trash' option under 'Settings'",
-    "Select 'Empty Trash'"
-  ],
-  "traj_id": "INSTALL-17756636101206424955"
-}

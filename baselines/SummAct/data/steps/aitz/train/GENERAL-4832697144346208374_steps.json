@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to the home screen",
-    "Search for 'IHOP'",
-    "View details of search results",
-    "Find 'What's On The Menu'"
-  ],
-  "traj_id": "GENERAL-4832697144346208374"
-}

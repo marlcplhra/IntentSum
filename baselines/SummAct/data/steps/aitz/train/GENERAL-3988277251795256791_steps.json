@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Find 'Calendar' app in all apps",
-    "Open 'Calendar' app",
-    "Accept notification if present"
-  ],
-  "traj_id": "GENERAL-3988277251795256791"
-}

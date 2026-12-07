@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'The Home Depot' app",
-    "Select 'The Home Depot' from search results",
-    "Initiate installation process",
-    "Confirm installation of 'The Home Depot'"
-  ],
-  "traj_id": "INSTALL-698872578798897233"
-}

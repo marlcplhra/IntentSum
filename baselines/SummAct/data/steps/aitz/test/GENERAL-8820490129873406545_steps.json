@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Opening 'Camora'",
-    "Selecting item from 'Contacts'",
-    "Entering name/number for contact",
-    "Saving new contact information"
-  ],
-  "traj_id": "GENERAL-8820490129873406545"
-}

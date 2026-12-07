@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Find 'San Francisco Apartments'",
-    "Select 'New 2 Bedroom'",
-    "View details of selected apartment"
-  ],
-  "traj_id": "GENERAL-6209007521857654658"
-}

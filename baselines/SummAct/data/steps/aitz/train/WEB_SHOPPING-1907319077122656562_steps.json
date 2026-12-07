@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Razer BlackWidow'",
-    "Select the first entry",
-    "Add Razer BlackWidow to the cart",
-    "Navigate to Checkout page"
-  ],
-  "traj_id": "WEB_SHOPPING-1907319077122656562"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open browser app",
-    "Enter 'ebay' in search bar",
-    "Select 'ebay.com' from search results"
-  ],
-  "traj_id": "GOOGLE_APPS-9740734857154147318"
-}

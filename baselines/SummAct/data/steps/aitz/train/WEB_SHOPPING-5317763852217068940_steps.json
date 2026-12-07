@@ -1,8 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Focus search bar",
-    "Input search query 'custom wallets'"
-  ],
-  "traj_id": "WEB_SHOPPING-5317763852217068940"
-}

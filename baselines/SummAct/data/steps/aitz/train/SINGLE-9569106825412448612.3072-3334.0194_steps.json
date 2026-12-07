@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select product",
-    "Scroll to top",
-    "Select 'Add to Cart'",
-    "Scroll to top"
-  ],
-  "traj_id": "SINGLE-9569106825412448612.3072-3334.0194"
-}

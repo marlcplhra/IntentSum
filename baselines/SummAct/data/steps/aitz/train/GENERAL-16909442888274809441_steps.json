@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open main screen",
-    "Navigate to search apps",
-    "Type 'hotels in mexico city' as query",
-    "Select 'hotels in mexico city'"
-  ],
-  "traj_id": "GENERAL-16909442888274809441"
-}

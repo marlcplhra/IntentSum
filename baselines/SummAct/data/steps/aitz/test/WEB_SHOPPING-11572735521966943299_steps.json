@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Scroll through product listing",
-    "Reach top of product listing",
-    "Select 'View Item' button for specific product",
-    "Open product details page"
-  ],
-  "traj_id": "WEB_SHOPPING-11572735521966943299"
-}

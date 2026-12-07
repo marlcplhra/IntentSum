@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'LG UltraGear' product",
-    "Select the first displayed result",
-    "Add selected item to shopping cart",
-    "Prepare for checkout"
-  ],
-  "traj_id": "WEB_SHOPPING-14922621072117868623"
-}

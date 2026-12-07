@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to home screen",
-    "Open search bar",
-    "Type 'foundation' into search bar",
-    "Submit search query"
-  ],
-  "traj_id": "GENERAL-8554112507716602818"
-}

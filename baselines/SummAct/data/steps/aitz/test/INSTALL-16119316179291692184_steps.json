@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Search for 'Google Home' app",
-    "Select Google Home App from search results",
-    "Download and install Google Home App",
-    "Launch Google Home App after installation"
-  ],
-  "traj_id": "INSTALL-16119316179291692184"
-}

@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to search bar",
-    "Enter 'flipkart' in the search bar",
-    "Select 'Flipkart Online Shopping App'",
-    "Initiate installation process"
-  ],
-  "traj_id": "INSTALL-16281423599000552218"
-}

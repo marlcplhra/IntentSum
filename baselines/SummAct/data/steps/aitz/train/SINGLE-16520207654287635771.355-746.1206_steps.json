@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to homepage",
-    "Focus on search bar",
-    "Enter 'razor blade' as query",
-    "Submit search query"
-  ],
-  "traj_id": "SINGLE-16520207654287635771.355-746.1206"
-}

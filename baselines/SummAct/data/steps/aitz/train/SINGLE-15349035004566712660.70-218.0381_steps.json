@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Open app",
-    "Navigate to search screen",
-    "Focus on search input field",
-    "Enter 'walmart.com' in search input field"
-  ],
-  "traj_id": "SINGLE-15349035004566712660.70-218.0381"
-}

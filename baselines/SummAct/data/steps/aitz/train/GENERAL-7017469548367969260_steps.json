@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Navigate to the home screen",
-    "Perform TAP",
-    "Type text into the input field",
-    "Click the element with text 'how do i get to the nearest walmart from'"
-  ],
-  "traj_id": "GENERAL-7017469548367969260"
-}

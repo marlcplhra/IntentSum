@@ -1,9 +1,0 @@
-{
-  "steps": [
-    "Select hour",
-    "Confirm selection",
-    "Set time",
-    "Complete action"
-  ],
-  "traj_id": "GENERAL-5418683977031456637"
-}
