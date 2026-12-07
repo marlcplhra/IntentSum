@@ -13,7 +13,7 @@ All four experiments use AndroidControl. The data-scale subsets contain 1,359 / 
 
 `no_action` removes explicit action descriptions after fixing the evidence selection; it does not remove the internal use of actions for OCR selection. The coordinate ablation retains the internal 3×2 grouping and changes the displayed position representation.
 
-The annotation restoration tool materializes the frozen data-scale inventory directly. Regenerating a new sampling inventory using the lower-level `prepare_ac_data_scale.py` additionally needs upstream app-package metadata, which is outside this distribution.
+The annotation restoration tool materializes the frozen data-scale inventory directly. Regenerating a new sampling inventory using the lower-level `prepare_ac_data_scale.py` additionally needs upstream app-package metadata, which must be provided separately.
 
 ## Frozen sources
 
@@ -23,8 +23,6 @@ python intentsum/new_10_30/experiments/ac_module_ablation_20261115/prepare_runti
 python intentsum/new_10_30/experiments/ac_coordinate_ablation_20261115/prepare_runtime.py --verify
 ```
 
-The complete `baseline_scripts/`, `runtime/`, and manifests remain byte-identical to the research workspace. Their historical scripts retain some environment assumptions, including localhost proxy assignments and local model locations in ancillary tests. Root wrappers provide portable model and interpreter defaults for the training entry points; full training of these frozen snapshots in a fresh environment has not been rerun during packaging.
+Each experiment verifies `baseline_scripts/` and `runtime/` against its source manifest before launch. Root wrappers provide model and interpreter defaults through `MODEL` and `PYTHON`. The experiment scripts contain localhost proxy settings, and some ancillary tests use local model paths; check these settings when configuring your environment.
 
-`ablate.sh` forces `SKIP_BIFACT=1` and rejects the old `evaluate` mode. Evaluate generated predictions with the maintained `intentsum/scripts/evaluate_text_bifact_ocr_only.py --benchmark android_control`, as described in the root README. This preserves the current shared BiFact cache protocol.
-
-Remote deployment scripts, process-specific queues, exploratory vision/decoder methods, and experiment outputs are retained in the original workspace and full local export, outside this compact distribution.
+`ablate.sh` forces `SKIP_BIFACT=1` and rejects the `evaluate` mode. Evaluate generated predictions with the maintained `intentsum/scripts/evaluate_text_bifact_ocr_only.py --benchmark android_control`, as described in the root README. This preserves the current shared BiFact cache protocol.

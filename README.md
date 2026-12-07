@@ -2,18 +2,18 @@
 
 **User intent summarization from GUI trajectories with lightweight text models.**
 
-IntentSum converts screenshots and actions into a compact text history through action-guided OCR differencing, then fine-tunes a small text model to summarize the user's intent. The current configuration is **v3 + 3×2 layout + native TYPE text**, named `action_delta_v3_grid2_type` in code.
+IntentSum converts screenshots and actions into a compact text history through action-guided OCR differencing, then fine-tunes a small text model to summarize the user's intent. It combines **action-guided OCR differencing, a 3×2 layout, and native TYPE text**, implemented as `action_delta_v3_grid2_type`.
 
-[中文说明](README_zh.md) · [Method](docs/method_zh.md) · [Code map](docs/code_map.md) · [Experiments](docs/experiments.md) · [Release notes](docs/release.md)
+[中文说明](README_zh.md) · [Method](docs/method_zh.md) · [Code map](docs/code_map.md) · [Experiments](docs/experiments.md)
 
-This revision supersedes the earlier temporal/spatial filtering implementation. It supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**. The earlier code and baselines remain accessible in Git history at commit `c9207a45ff00a7e985c093f7ddb05951cb663820`; see [CHANGELOG.md](CHANGELOG.md).
+IntentSum supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**.
 
 ## Method
 
 1. Extract OCR text and its screen coordinates.
 2. Describe the initial screen, then record text changes after same-page interactions and the visible screen after scrolling or page transitions.
 3. Associate actions with nearby OCR targets, encode positions using six regions, and include native typed strings when available. Missing TYPE text is not inferred from task labels.
-4. Apply the v3 budget-triggered font filter, then tokenize while preserving the complete instruction and the trajectory tail within 4,096 source tokens.
+4. Apply the budget-triggered font filter, then tokenize while preserving the complete instruction and the trajectory tail within 4,096 source tokens.
 5. Fine-tune T5/FLAN-T5 using the validation set for checkpoint selection and generate an intent summary.
 
 ## Layout
@@ -26,14 +26,14 @@ intentsum/new_10_30/         Experiment entry points and frozen ablation sources
 data/annotations/           Compressed annotations for all three benchmarks
 data/splits/                Frozen AndroidControl subset definitions
 tools/                      Data restoration and shared launch defaults
-docs/                       Method, code navigation, experiments, release notes
+docs/                       Method, code navigation, and experiments
 ```
 
-Source paths are retained where imports and frozen integrity manifests depend on them. The root scripts provide the public entry points. Exploration scripts, remote job queues, model weights, screenshots, OCR caches, predictions, and scores are excluded from this distribution.
+Use `run.sh` for the main workflow and `ablate.sh` for ablations. Download model weights and screenshots separately; generated checkpoints, caches, and results are ignored by Git.
 
 ## Setup
 
-The main workflow uses Python 3.10 and Linux/Bash. The dependency versions match the local training environment; a fresh installation on every CUDA/platform combination has not been tested.
+The main workflow uses Python 3.10 and Linux/Bash. Dependencies are listed in `requirements.txt`.
 
 ```bash
 python3.10 -m venv .venv
@@ -45,7 +45,7 @@ python -c 'from huggingface_hub import snapshot_download; snapshot_download("goo
 
 The model is subsequently loaded from local files. Set `MODEL=/path/to/flan-t5-base` to use an existing download.
 
-For OCR, install a compatible PaddlePaddle CPU/GPU build in a separate environment and install `requirements-ocr.txt`. The source OCR environment used PaddlePaddle GPU 3.2.2, PaddleOCR 3.4.0, and PaddleX 3.4.2. Select its interpreter with `OCR_PYTHON`.
+For OCR, install a compatible PaddlePaddle CPU/GPU build in a separate environment and install `requirements-ocr.txt`. The OCR configuration uses PaddlePaddle GPU 3.2.2, PaddleOCR 3.4.0, and PaddleX 3.4.2. Select its interpreter with `OCR_PYTHON`.
 
 ## Data
 
@@ -95,7 +95,7 @@ python intentsum/scripts/evaluate_text_bifact_ocr_only.py \
   --require_complete
 ```
 
-Change `--benchmark` with the dataset. The maintained evaluator uses the original two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For frozen ablations, evaluate saved predictions with this maintained evaluator; see [evaluation rules](intentsum/AGENTS.md).
+Change `--benchmark` with the dataset. The evaluator uses a two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For frozen ablations, evaluate saved predictions with this maintained evaluator; see [evaluation rules](intentsum/AGENTS.md).
 
 ## Ablations and checks
 
@@ -106,7 +106,7 @@ bash ablate.sh modules no_font train
 bash ablate.sh coordinates train
 ```
 
-These use AndroidControl and require restored data and OCR. `ablate.sh` always defers BiFact to the maintained evaluator. See [docs/experiments.md](docs/experiments.md) for variants, source integrity, and historical environment limitations.
+These use AndroidControl and require restored data and OCR. `ablate.sh` always defers BiFact to the maintained evaluator. See [docs/experiments.md](docs/experiments.md) for variants, source verification, and environment settings.
 
 Run the main regression suite after downloading the tokenizer:
 
@@ -116,4 +116,4 @@ PYTHONPATH=intentsum/scripts python -m unittest \
   test_action_delta_v2 test_memgui3k test_keyboard_filter
 ```
 
-`INTENTSUM_TEST_MODEL=/path/to/flan-t5-base` overrides the test tokenizer location. The tiny training test uses randomly initialized model weights. Packaging checks and their limits are recorded in [docs/validation.json](docs/validation.json); they are not a full training reproduction or new benchmark results.
+`INTENTSUM_TEST_MODEL=/path/to/flan-t5-base` overrides the test tokenizer location. The tiny training test uses randomly initialized model weights.
