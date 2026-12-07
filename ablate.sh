@@ -29,4 +29,4 @@ for argument in "$@"; do
   fi
 done
 export SKIP_BIFACT=1
-exec bash "${ROOT}/intentsum/new_10_30/${entry}" "$@"
+exec bash "${ROOT}/intentsum/src/${entry}" "$@"

@@ -4,7 +4,7 @@
 
 IntentSum converts screenshots and actions into a compact text history through action-guided OCR differencing, then fine-tunes a small text model to summarize the user's intent. It combines **action-guided OCR differencing, a 3×2 layout, and native TYPE text**, implemented as `action_delta_v3_grid2_type`.
 
-[中文说明](README_zh.md) · [Method](docs/method_zh.md) · [Code map](docs/code_map.md) · [Experiments](docs/experiments.md)
+[中文说明](README_zh.md) · [Code map](docs/code_map.md)
 
 IntentSum supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**.
 
@@ -22,11 +22,11 @@ IntentSum supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**.
 run.sh                       Main OCR / training / inference entry point
 ablate.sh                    Data scale, layout, modules, coordinates
 intentsum/scripts/           Shared method, data adapters, training, evaluation
-intentsum/new_10_30/         Experiment entry points and frozen ablation sources
+intentsum/src/               Main entry point and ablation launch scripts
 data/annotations/           Compressed annotations for all three benchmarks
 data/splits/                Frozen AndroidControl subset definitions
 tools/                      Data restoration and shared launch defaults
-docs/                       Method, code navigation, and experiments
+docs/code_map.md            Source code navigation
 ```
 
 Use `run.sh` for the main workflow and `ablate.sh` for ablations. Download model weights and screenshots separately; generated checkpoints, caches, and results are ignored by Git.
@@ -78,7 +78,7 @@ GPU_IDS=0,1 BATCH_SIZE=4 GRADIENT_ACCUMULATION_STEPS=1 bash run.sh android_contr
 bash run.sh android_control train --resume
 ```
 
-The two-GPU example preserves effective batch size 8. Keep the original settings when resuming. Use `PRECISION=fp32` on hardware without BF16 support. See [tools/defaults.sh](tools/defaults.sh) for defaults and `bash run.sh --help` for modes. Outputs are written under `intentsum/new_10_30/{checkpoints,runs}/` and are ignored by Git.
+The two-GPU example preserves effective batch size 8. Keep the original settings when resuming. Use `PRECISION=fp32` on hardware without BF16 support. See [tools/defaults.sh](tools/defaults.sh) for defaults and `bash run.sh --help` for modes. Outputs are written under `intentsum/src/{checkpoints,runs}/` and are ignored by Git.
 
 ## Evaluate
 
@@ -95,18 +95,9 @@ python intentsum/scripts/evaluate_text_bifact_ocr_only.py \
   --require_complete
 ```
 
-Change `--benchmark` with the dataset. The evaluator uses a two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For frozen ablations, evaluate saved predictions with this maintained evaluator; see [evaluation rules](intentsum/AGENTS.md).
+Change `--benchmark` with the dataset. The evaluator uses a two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For ablations, evaluate saved predictions with the same evaluator; see [evaluation rules](intentsum/AGENTS.md).
 
-## Ablations and checks
-
-```bash
-bash ablate.sh data-scale 25 train
-bash ablate.sh layout 3x2 train
-bash ablate.sh modules no_font train
-bash ablate.sh coordinates train
-```
-
-These use AndroidControl and require restored data and OCR. `ablate.sh` always defers BiFact to the maintained evaluator. See [docs/experiments.md](docs/experiments.md) for variants, source verification, and environment settings.
+## Checks
 
 Run the main regression suite after downloading the tokenizer:
 

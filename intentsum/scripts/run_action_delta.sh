@@ -5,7 +5,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 usage() {
-  echo 'Usage: bash intentsum/new_10_30/run.sh [DATASET] [MODE] [--num-workers N] [--eval-steps N] [--lr-patience N] [--early-stopping-patience N] [--context-mode MODE] [--resume]'
+  echo 'Usage: bash intentsum/src/run.sh [DATASET] [MODE] [--num-workers N] [--eval-steps N] [--lr-patience N] [--early-stopping-patience N] [--context-mode MODE] [--resume]'
   echo 'DATASET: android_control (default) | memgui3k | aitz | all'
   echo 'MODE: all (default) | prepare | ocr | precompute | samples | train | inference | evaluate'
   echo 'all: prepare -> OCR -> train (load/build prompts once) -> inference -> evaluate.'
@@ -20,7 +20,7 @@ usage() {
   echo '--early-stopping-patience N / --early_stopping_patience N / --patience N: stop after N validation checks without improvement.'
   echo 'Priority: command-line option > EARLY_STOPPING_PATIENCE > PATIENCE > 15; all count validation checks.'
   echo '--resume: continue from last_checkpoint.pt in the matching run directory.'
-  echo '--context-mode action_delta_v3 (default) | action_delta_v3_grid2_type | action_delta_v4_grid2_final | action_delta_v5 | action_delta_v4 | action_delta_v2 | action_delta (original v1).'
+  echo '--context-mode action_delta_v3 (default) | action_delta_v3_grid2_type | action_delta_v3_layout_type | action_delta_v3_modules | action_delta_v3_xy_type | action_delta_v4_grid2_final | action_delta_v5 | action_delta_v4 | action_delta_v2 | action_delta (original v1).'
   echo 'CONTEXT_MODE is the environment equivalent; MAX_SOURCE_LENGTH defaults to 2048 tokens.'
   echo 'RUNS_BASE optionally changes the parent of auto-named run directories; OUTPUT_DIR selects an exact run directory.'
   echo 'NO_REPEAT_NGRAM_SIZE: generation-only repeat ban; 0 disables it (v3/v4 default), 2 restores the old policy.'
@@ -123,6 +123,7 @@ else
 fi
 case "${CONTEXT_MODE}" in
   action_delta_v3_grid2_type) CONTEXT_MODULE=action_delta_v3_grid2_type_context; CONTEXT_VERSION=action_delta_v3_grid2_type ;;
+  action_delta_v3_layout_type|action_delta_v3_modules|action_delta_v3_xy_type) CONTEXT_MODULE="${CONTEXT_MODE}_context"; CONTEXT_VERSION="${CONTEXT_MODE}" ;;
   action_delta_v4_grid2_final) CONTEXT_MODULE=action_delta_v4_grid2_final_context; CONTEXT_VERSION=action_delta_v4_grid2_final ;;
   action_delta_v5) CONTEXT_MODULE=action_delta_v5_context; CONTEXT_VERSION=action_delta_v5 ;;
   action_delta_v4) CONTEXT_MODULE=action_delta_v4_context; CONTEXT_VERSION=action_delta_v4 ;;
@@ -132,7 +133,7 @@ case "${CONTEXT_MODE}" in
   *) echo '--context-mode / CONTEXT_MODE must be action_delta_v3_grid2_type, action_delta_v4_grid2_final, action_delta_v5, action_delta_v4, action_delta_v3, action_delta_v2, or action_delta' >&2; exit 2 ;;
 esac
 export CONTEXT_MODE
-if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then DEFAULT_NO_REPEAT=0; else DEFAULT_NO_REPEAT=2; fi
+if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v3_layout_type || "${CONTEXT_MODE}" == action_delta_v3_modules || "${CONTEXT_MODE}" == action_delta_v3_xy_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then DEFAULT_NO_REPEAT=0; else DEFAULT_NO_REPEAT=2; fi
 export NO_REPEAT_NGRAM_SIZE="${NO_REPEAT_NGRAM_SIZE:-${DEFAULT_NO_REPEAT}}"
 if [[ ! "${NO_REPEAT_NGRAM_SIZE}" =~ ^(0|[1-9][0-9]*)$ ]]; then
   echo 'NO_REPEAT_NGRAM_SIZE must be a non-negative integer' >&2; exit 2
@@ -226,8 +227,8 @@ TAG="${CONTEXT_VERSION}_seed${SEED}_src${SRC}_tgt${TGT}_ot${OCR_THRESH}_bs${BATC
 if [[ "${EVAL_STEPS}" != 0 ]]; then TAG="${TAG}_ev${EVAL_STEPS}"; fi
 TAG="${TAG}_nr${NO_REPEAT_NGRAM_SIZE}"
 if (( NPROC > 1 )); then TAG="${TAG}_ddp${NPROC}"; fi
-OUTPUT_DIR="${OUTPUT_DIR:-${RUNS_BASE:-${PROJECT_DIR}/intentsum/new_10_30/runs/${DATASET}}/${TAG}}"
-CKPT_BASE="${CKPT_BASE:-${PROJECT_DIR}/intentsum/new_10_30/checkpoints/${DATASET}}"
+OUTPUT_DIR="${OUTPUT_DIR:-${RUNS_BASE:-${PROJECT_DIR}/intentsum/src/runs/${DATASET}}/${TAG}}"
+CKPT_BASE="${CKPT_BASE:-${PROJECT_DIR}/intentsum/src/checkpoints/${DATASET}}"
 SAMPLES_DIR="${SAMPLES_DIR:-${OUTPUT_DIR}/samples}"
 
 run() {
@@ -238,7 +239,7 @@ if [[ "${DRY_RUN:-0}" != 1 ]]; then
   exec > >(tee -a "${OUTPUT_DIR}/pipeline.log") 2>&1
 fi
 echo "Dataset=${DATASET}; mode=${MODE}; output=${OUTPUT_DIR}"
-if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then
+if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v3_layout_type || "${CONTEXT_MODE}" == action_delta_v3_modules || "${CONTEXT_MODE}" == action_delta_v3_xy_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then
   echo "OCR=${OCR_ROOT}; context=${CONTEXT_MODE}; model source limit=${SRC} tokens; preserve instruction prefix and newlines; retain trajectory tail"
   echo "Whole-row font filter=${ACTION_DELTA_V3_FONT_MODE}; alpha=${ACTION_DELTA_V3_FONT_ALPHA}; applied after screen diff"
 elif [[ "${CONTEXT_MODE}" == action_delta_v2 ]]; then
@@ -254,7 +255,7 @@ if [[ "${CONTEXT_MODE}" == action_delta_v4_grid2_final ]]; then
   echo "Final method=action_delta_v4_grid2_final; base=v4 nearby_first_no_final_screen_no_font; OCR/actions=3 rows x 2 columns; OCR augmentation=off"
 fi
 if [[ "${CONTEXT_MODE}" == action_delta_v3_grid2_type ]]; then
-  echo "Method=v3 + grid2 + native TYPE only; historical v3 targets/font/page decisions and at TOP/MIDDLE/BOTTOM LEFT/RIGHT wording retained"
+  echo "Method=v3 + grid2 + native TYPE only; action-guided OCR differences with six-region layout"
 fi
 echo "CPU prompt workers=${EVIDENCE_WORKERS}"
 echo "Training GPUs=${GPU_IDS}; processes=${NPROC}; per-GPU batch=${BATCH}; accumulation=${GA}; effective batch=$((BATCH * GA * NPROC))"
@@ -311,9 +312,12 @@ samples() {
   if [[ "${CONTEXT_MODE}" == action_delta_v2 ]]; then exporter="${SCRIPT_DIR}/export_action_delta_v2_samples.py"; fi
   if [[ "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then exporter="${SCRIPT_DIR}/export_action_delta_v4_samples.py"; fi
   if [[ "${CONTEXT_MODE}" == action_delta_v3_grid2_type ]]; then exporter="${SCRIPT_DIR}/export_action_delta_v3_grid2_type_samples.py"; fi
+  case "${CONTEXT_MODE}" in
+    action_delta_v3_layout_type|action_delta_v3_modules|action_delta_v3_xy_type) exporter="${SCRIPT_DIR}/export_${CONTEXT_MODE}_samples.py" ;;
+  esac
   local -a selected=() names=()
   if [[ "${CONTEXT_MODE}" == action_delta_v4_grid2_final ]]; then selected+=(--context_mode "${CONTEXT_MODE}"); fi
-  if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then selected+=(--max_source_length "${SRC}"); fi
+  if [[ "${CONTEXT_MODE}" == action_delta_v3 || "${CONTEXT_MODE}" == action_delta_v3_grid2_type || "${CONTEXT_MODE}" == action_delta_v3_layout_type || "${CONTEXT_MODE}" == action_delta_v3_modules || "${CONTEXT_MODE}" == action_delta_v3_xy_type || "${CONTEXT_MODE}" == action_delta_v4_grid2_final || "${CONTEXT_MODE}" == action_delta_v4 || "${CONTEXT_MODE}" == action_delta_v5 ]]; then selected+=(--max_source_length "${SRC}"); fi
   if [[ -n "${SAMPLE_EPISODES:-}" ]]; then
     read -r -a names <<< "${SAMPLE_EPISODES}"
     selected+=(--episodes "${names[@]}")

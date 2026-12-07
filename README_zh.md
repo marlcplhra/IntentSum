@@ -23,7 +23,7 @@ DRY_RUN=1 bash run.sh android_control train
 
 训练默认使用 4096/500 token、seed 42、GPU 0、BF16、batch 4、梯度累积 2，并在训练结束后使用验证集选出的最佳模型生成测试预测。BiFact 单独按英文 README 配置 API 并评测，复用统一缓存。
 
-数据规模、布局、模块、精细坐标消融统一从 `ablate.sh` 启动，详见 [消融说明](docs/experiments.md)。日常使用从根目录的 `run.sh` 和 `ablate.sh` 启动。
+主实验从根目录的 `run.sh` 启动。其他实验的实现和入口见 [代码导航](docs/code_map.md)。
 
 ## 数据与模型
 

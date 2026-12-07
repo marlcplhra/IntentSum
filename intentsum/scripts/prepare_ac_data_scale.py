@@ -16,8 +16,8 @@ from pathlib import Path
 from statistics import mean
 
 PROJECT = Path(__file__).resolve().parents[2]
-DEFAULT_ROOT = PROJECT / 'intentsum/new_10_30/data/ac_scale_s42'
-DEFAULT_PACKAGES = PROJECT / 'intentsum/new_10_30/experiments/ac_v4_multidomain_holdout_20261112/source_metadata/train_packages.json'
+DEFAULT_ROOT = PROJECT / 'intentsum/src/data/ac_scale_s42'
+DEFAULT_PACKAGES = None
 VERSION = 'nested_app_length_type_v1'
 DEFAULT_PERCENTAGES = (10, 25, 50, 100)
 
@@ -324,6 +324,8 @@ def main():
     if args.verify:
         report = verify(args.output_root,args.percentages)
     else:
+        if args.packages is None:
+            parser.error("--packages is required to create new subsets; use tools/prepare_release_data.py to restore the provided subsets")
         inv = inventory(args.source_root,args.packages)
         order,config = build_order(inv['splits']['train'],args.seed,args.min_app_size)
         materialize(args.output_root,inv,order,config,args.percentages or DEFAULT_PERCENTAGES)

@@ -96,7 +96,7 @@ def restore_ac_subsets(target):
     inventory, order = json.loads(inventory_raw), json.loads(order_raw)
     inventory['source_root'] = str(target/'Android-Control')
     percentages = sorted(int(p.name[1:]) for p in template.glob('p[0-9][0-9][0-9]'))
-    root = target/'intentsum/new_10_30/data/ac_scale_s42'
+    root = target/'intentsum/src/data/ac_scale_s42'
     module.materialize(root, inventory, order, collection['sampler'], percentages)
     module.verify(root, percentages)
     for percent in percentages:

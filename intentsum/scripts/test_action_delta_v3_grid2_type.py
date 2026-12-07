@@ -26,7 +26,7 @@ import train_text_t5_only_ocr as trainer
 ROOT = Path(__file__).resolve().parents[2]
 MODEL = Path(os.environ.get('INTENTSUM_TEST_MODEL', ROOT/'models/flan-t5-base'))
 spec = importlib.util.spec_from_file_location('original_grid_layout',
-    ROOT/'intentsum/new_10_30/layout_grid_fulltrain_20261110/layout.py')
+    Path(__file__).with_name('test_layout_reference.py'))
 historical = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(historical)
 

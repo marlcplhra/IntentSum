@@ -1,4 +1,4 @@
-"""Natural-language screen updates, following new_10_30/sample_input.md.
+"""Natural-language screen updates from OCR observations and actions.
 
 All text comes from OCR. Positions decide local correspondence and targets;
 neither goal labels nor native typed strings participate in input construction.

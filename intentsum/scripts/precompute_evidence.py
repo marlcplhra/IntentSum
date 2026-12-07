@@ -1,4 +1,5 @@
 """Precompute resumable evidence prompts on CPU before starting GPU training."""
+from ablation_modes import ABLATION_MODES, context_module, cache_builder
 
 import argparse
 import json
@@ -16,7 +17,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dataset', choices=['memgui3k', 'aitz', 'android_control'],
                         default='memgui3k')
-    parser.add_argument('--context_mode', choices=['evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'],
+    parser.add_argument('--context_mode', choices=['evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'],
                         default='evidence_v2')
     parser.add_argument('--data_root', type=Path, default=project / 'datasets/memgui3k')
     parser.add_argument('--ocr_root', type=Path, default=None,
@@ -42,7 +43,9 @@ def main() -> None:
         os.environ['EVIDENCE_WORKERS'] = str(args.workers)
     tokenizer = configure_tokenizer(
         T5Tokenizer.from_pretrained(args.model, local_files_only=True), args.context_mode)
-    if args.context_mode == 'action_delta_v3_grid2_type':
+    if args.context_mode in ABLATION_MODES:
+        build_evidence_records = cache_builder(args.context_mode)
+    elif args.context_mode == 'action_delta_v3_grid2_type':
         from action_delta_v3_grid2_type_cache import build_evidence_records
     elif args.context_mode == 'action_delta_v4_grid2_final':
         from action_delta_v4_grid2_final_cache import build_evidence_records
@@ -71,7 +74,7 @@ def main() -> None:
             discover_evidence_episodes(args.data_root / split, args.dataset), split_ocr,
             tokenizer, None if args.context_mode == 'action_delta_v2' else args.token_budget, args.ocr_thresh,
             args.context_mode != 'concat'
-            and (args.context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'} or args.dataset == 'memgui3k')
+            and (args.context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'} or args.dataset == 'memgui3k')
             and not args.keep_debug_overlay,
             split, args.dataset,
         )

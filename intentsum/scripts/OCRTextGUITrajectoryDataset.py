@@ -1,3 +1,4 @@
+from ablation_modes import ABLATION_MODES, context_module, cache_builder
 import os
 import json
 import math
@@ -197,14 +198,14 @@ class OCRTextGUITrajectoryDataset(Dataset):
         self.alpha = alpha
         self.ablation_no_order_no_action = ablation_no_order_no_action
         self.remove_debug_overlay = (
-            (context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'} or dataset_mode == 'memgui3k')
+            (context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'} or dataset_mode == 'memgui3k')
             if remove_debug_overlay is None else remove_debug_overlay
         )
         if context_mode == 'concat':
             self.remove_debug_overlay = False
-        if context_mode not in {'legacy', 'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'}:
+        if context_mode not in {'legacy', 'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'}:
             raise ValueError(f'Unknown context mode: {context_mode}')
-        if context_mode in {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'}:
+        if context_mode in {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'}:
             if dataset_mode not in {'memgui3k', 'aitz', 'android_control'}:
                 raise ValueError(
                     'Evidence context supports memgui3k, aitz, and android_control'
@@ -694,7 +695,9 @@ class OCRTextGUITrajectoryDataset(Dataset):
 
     def _build_index_evidence(self):
         """Build full-history evidence prompts without reading goals in selection."""
-        if self.context_mode == 'action_delta_v3_grid2_type':
+        if self.context_mode in ABLATION_MODES:
+            build_evidence_records = cache_builder(self.context_mode)
+        elif self.context_mode == 'action_delta_v3_grid2_type':
             from action_delta_v3_grid2_type_cache import build_evidence_records
         elif self.context_mode == 'action_delta_v4_grid2_final':
             from action_delta_v4_grid2_final_cache import build_evidence_records
@@ -727,7 +730,7 @@ class OCRTextGUITrajectoryDataset(Dataset):
         print(f'{self.dataset_mode} evidence dataset: {len(self.trajectories)} trajectories')
 
     def _build_index(self):
-        if self.context_mode in {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'}:
+        if self.context_mode in {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'}:
             self._build_index_evidence()
         elif self.dataset_mode == "android_control":
             self._build_index_android_control()

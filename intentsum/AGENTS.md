@@ -15,5 +15,3 @@
   canonical evaluator after inference instead of editing hashed source snapshots.
 - Preserve existing prediction and evaluation artifacts. New reevaluations go in
   a new output directory; update paper scores only from complete validated runs.
-- The current paper-wide rerun is driven by `scripts/run_bifact_global.py` with
-  results under `output/bifact_global_20261118/` at the workspace root.

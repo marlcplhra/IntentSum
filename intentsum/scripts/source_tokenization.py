@@ -1,17 +1,20 @@
 """One source encoding policy shared by training, validation, and generation."""
+from ablation_modes import ABLATION_MODES, context_module, cache_builder
 from transformers import AddedToken
 
 from action_delta_v2_context import PREFIX
 
 
 def configure_tokenizer(tokenizer, context_mode='legacy'):
-    if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'}:
+    if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'}:
         tokenizer.add_tokens([AddedToken('\n', normalized=False, lstrip=False,
                                          rstrip=False, special=False)])
         # Keep this policy flag for compatibility with saved v3 tokenizers.
         tokenizer.action_delta_v3 = True
         instruction_prefix = PREFIX
-        if context_mode == 'action_delta_v3_grid2_type':
+        if context_mode in ABLATION_MODES:
+            instruction_prefix = context_module(context_mode).PREFIX
+        elif context_mode == 'action_delta_v3_grid2_type':
             from action_delta_v3_grid2_type_context import PREFIX as instruction_prefix
         elif context_mode == 'action_delta_v4_grid2_final':
             from action_delta_v4_grid2_final_context import PREFIX as instruction_prefix

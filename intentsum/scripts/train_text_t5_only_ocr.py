@@ -1,3 +1,4 @@
+from ablation_modes import ABLATION_MODES, context_module, cache_builder
 import os
 
 import csv
@@ -42,10 +43,12 @@ from training_timing import TrainingTimer, utc_now
 from inference_compatibility import validate_inference_config
 
 
-EVIDENCE_MODES = {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'}
+EVIDENCE_MODES = {'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'}
 
 
 def context_version(context_mode):
+    if context_mode in ABLATION_MODES:
+        return context_mode
     return {
         'evidence': 'evidence_v1_ocr960_space_nokbd', 'evidence_v2': 'evidence_v2',
         'evidence_v3': 'evidence_v3', 'action_delta': 'action_delta_v1', 'action_delta_v2': 'action_delta_v2',
@@ -56,6 +59,8 @@ def context_version(context_mode):
 
 
 def context_options(context_mode, max_source_length=None):
+    if context_mode in ABLATION_MODES:
+        return dict(context_module(context_mode).configuration(), source_length_limit=max_source_length)
     if context_mode == 'action_delta_v3_grid2_type':
         from action_delta_v3_grid2_type_context import configuration
         return dict(configuration(), source_length_limit=max_source_length)
@@ -90,17 +95,17 @@ def removes_debug_overlay(context_mode, dataset_mode, keep_debug_overlay):
         return False
     if keep_debug_overlay:
         return False
-    return context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'} or dataset_mode == 'memgui3k'
+    return context_mode in {'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'} or dataset_mode == 'memgui3k'
 
 
 def source_policy_description(context_mode):
     return ('preserve complete instruction prefix and newlines; truncate trajectory from left'
-            if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'} else 'truncate left')
+            if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'} else 'truncate left')
 
 
 def resolve_no_repeat_ngram_size(value, context_mode):
     if value is None:
-        return 0 if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'evidence_v3'} else 2
+        return 0 if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'evidence_v3'} else 2
     if not isinstance(value, int) or value < 0:
         raise ValueError('no_repeat_ngram_size must be a non-negative integer; 0 disables it')
     return value
@@ -122,7 +127,7 @@ class Text2IntentModel(nn.Module):
             validate_source_limit(self.tokenizer, max_source_length)
 
         self.seq2seq = T5ForConditionalGeneration.from_pretrained(model_name)
-        if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'}:
+        if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'}:
             if len(self.tokenizer) > self.seq2seq.get_input_embeddings().num_embeddings:
                 self.seq2seq.resize_token_embeddings(len(self.tokenizer))
             # T5-base already has unused padded vocabulary rows. Do not shrink it.
@@ -513,7 +518,7 @@ def train(ocr_root, epochs, note, subset_size, patience, batch_size, model_name,
     if epochs <= 0 or patience <= 0:
         raise ValueError('epochs and early-stopping patience must be positive')
     if eval_steps is None:
-        eval_steps = 200 if context_mode in {'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'} else 0
+        eval_steps = 200 if context_mode in {'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'} else 0
     if eval_steps < 0:
         raise ValueError('eval_steps must be non-negative; 0 means epoch end only')
 
@@ -638,7 +643,7 @@ def train(ocr_root, epochs, note, subset_size, patience, batch_size, model_name,
     save_dir = f"{ckpt_base}/{model_tag}_hist{max_history_steps}_topk{top_k}_ot{ocr_thresh}_bs{batch_size}_ga{gradient_accumulation_steps}_gn{max_grad_norm}_ep{epochs}{comp_suffix}{filter_suffix}{note_suffix}{ablation_suffix}{length_suffix}"
     if context_mode in EVIDENCE_MODES:
         save_dir = f'{ckpt_base}/{model_tag}_{context_version(context_mode)}_src{source_tag}_tgt{max_target_length}_ot{ocr_thresh}_bs{batch_size}_ga{gradient_accumulation_steps}_gn{max_grad_norm}_ep{epochs}{note_suffix}'
-    if context_mode in {'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'}:
+    if context_mode in {'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'}:
         import hashlib
         settings_hash = hashlib.sha256(json.dumps(context_options(context_mode, max_source_length), sort_keys=True).encode()).hexdigest()[:10]
         save_dir += f'_cfg{settings_hash}'
@@ -793,7 +798,7 @@ def train(ocr_root, epochs, note, subset_size, patience, batch_size, model_name,
 
     if distributed.primary():
         save_run_config(save_dir, **run_config)
-        if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5'}:
+        if context_mode in {'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5'}:
             model.tokenizer.save_pretrained(Path(save_dir) / 'tokenizer')
         save_prompt_length_stats(save_dir, prompt_stats)
         if output_dir and os.path.realpath(output_dir) != os.path.realpath(save_dir):
@@ -1105,7 +1110,7 @@ if __name__ == "__main__":
                         help="Skip optional CodeCarbon measurement during inference")
     add_data_arguments(parser)
     parser.add_argument('--context_mode',
-                        choices=['legacy', 'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', 'action_delta_v5', 'concat'],
+                        choices=['legacy', 'evidence', 'evidence_v2', 'evidence_v3', 'action_delta', 'action_delta_v2', 'action_delta_v3', 'action_delta_v4', 'action_delta_v4_grid2_final', 'action_delta_v3_grid2_type', *ABLATION_MODES, 'action_delta_v5', 'concat'],
                         default='legacy',
                         help='legacy uses last-N/top-K; evidence preserves v1; '
                              'evidence_v2 denoises blocks; evidence_v3 models state transitions '

@@ -18,4 +18,18 @@ The maintained implementation is in `intentsum/scripts/`. Start with these files
 | AndroidControl nested training subsets | `prepare_ac_data_scale.py` |
 | Maintained BiFact evaluation | `evaluate_text_bifact_ocr_only.py`, `bifact_evaluator.py`, `bifact_cache.py` |
 
-`intentsum/new_10_30/experiments/` contains the layout, module, and coordinate ablation implementations. Each experiment verifies the hashes of its `baseline_scripts/` and `runtime/` files before launch.
+The root `run.sh` launches `intentsum/src/run.sh` with the main method settings.
+Ablations share the same data loader,
+training loop, tokenization, and cached evaluator. Their specific code is:
+
+| Experiment | Implementation in `intentsum/scripts/` | Entry point in `intentsum/src/` |
+| --- | --- | --- |
+| Data scale | `prepare_ac_data_scale.py` | `run_ac_data_scale.sh` |
+| Layout | `action_delta_v3_layout_type_context.py` | `run_ac_layout_ablation.sh` |
+| Modules | `action_delta_v3_modules_context.py` | `run_ac_module_ablation.sh` |
+| Coordinates | `action_delta_v3_xy_type_context.py` | `run_ac_coordinate_ablation.sh` |
+
+`ablation_modes.py` registers these context implementations with the shared
+pipeline. Each renderer has a corresponding cache module and sample exporter.
+The root `ablate.sh` selects the appropriate entry point. Fixed subset membership
+is stored under `data/splits/`; `tools/prepare_release_data.py` restores it for use.

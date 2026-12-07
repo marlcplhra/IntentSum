@@ -12,8 +12,8 @@ Then install upstream screenshots and download models/flan-t5-base (see README.m
 Use ocr followed by train; MemGUI-3K prepare/all also need raw upstream JSONL.
 DRY_RUN=1 prints commands; SKIP_BIFACT=1 is the default (no API scoring).
 Use --resume for training continuation. Environment overrides are in tools/defaults.sh.
-For the underlying option list: bash intentsum/new_10_30/run.sh --help
+For the underlying option list: bash intentsum/src/run.sh --help
 EOF
   exit 0
 fi
-exec bash "${ROOT}/intentsum/new_10_30/run.sh" "$@"
+exec bash "${ROOT}/intentsum/src/run.sh" "$@"

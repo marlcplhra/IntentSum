@@ -87,9 +87,18 @@ status.json
 /android_in_the_zoo/
 /MemGUI-Agent/
 /intentsum/datasets/
-/intentsum/new_10_30/data/
+/intentsum/src/data/
 
-# Derived prompt datasets are regenerated locally.
-/intentsum/new_10_30/experiments/*/data/
-/intentsum/new_10_30/layout_grid_*/data/
-/intentsum/new_10_30/ac_visual_train_*/data/
+# Generated experiment reports and evaluation outputs
+reports/
+figures/
+*.csv
+*.sqlite
+*.sqlite3
+*.db
+*_report.json
+*_report.md
+*_report.txt
+*_stats.json
+training_config.json
+inference_config.json
