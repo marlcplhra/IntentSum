@@ -2,7 +2,7 @@
 
 **User intent summarization from GUI trajectories with lightweight text models.**
 
-IntentSum converts screenshots and actions into a compact text history through action-guided OCR differencing, then fine-tunes a small text model to summarize the user's intent. It combines **action-guided OCR differencing, a 3×2 layout, and native TYPE text**, implemented as `action_delta_v3_grid2_type`.
+IntentSum converts screenshots and actions into a compact text history through **action-guided OCR differencing, a 3×2 layout, and native TYPE text**, then fine-tunes a small text model to summarize the user's intent.
 
 [中文说明](README_zh.md) · [Code map](docs/code_map.md)
 
@@ -21,8 +21,7 @@ IntentSum supports **AndroidControl, Android in the Zoo (AitZ), and MemGUI-3K**.
 ```text
 run.sh                       Main OCR / training / inference entry point
 ablate.sh                    Data scale, layout, modules, coordinates
-intentsum/scripts/           Shared method, data adapters, training, evaluation
-intentsum/src/               Main entry point and ablation launch scripts
+intentsum/src/               Method, data adapters, training, evaluation, ablations
 data/annotations/           Compressed annotations for all three benchmarks
 data/splits/                Frozen AndroidControl subset definitions
 tools/                      Data restoration and shared launch defaults
@@ -88,7 +87,7 @@ BiFact uses an API judge and is disabled in the main launcher's automatic post-t
 cp intentsum/bifact.local.sh.example intentsum/bifact.local.sh
 # Edit the local file to configure your endpoint, model, and API key.
 source intentsum/bifact.local.sh
-python intentsum/scripts/evaluate_text_bifact_ocr_only.py \
+python intentsum/src/evaluate.py \
   --benchmark android_control \
   --predictions_path /path/to/predictions.json \
   --output_dir output/bifact/android_control \
@@ -97,14 +96,15 @@ python intentsum/scripts/evaluate_text_bifact_ocr_only.py \
 
 Change `--benchmark` with the dataset. The evaluator uses a two-stage BiFact protocol and a persistent per-benchmark cache at `intentsum/cache/bifact/`. Local credentials and caches are ignored by Git. For ablations, evaluate saved predictions with the same evaluator; see [evaluation rules](intentsum/AGENTS.md).
 
-## Checks
+## Ablations
 
-Run the main regression suite after downloading the tokenizer:
+The paper's input ablations share the main data adapters, training loop, tokenizer, and evaluator. Restore the provided splits first, then run:
 
 ```bash
-PYTHONPATH=intentsum/scripts python -m unittest \
-  test_action_delta_v3_grid2_type test_action_delta_v3 test_action_delta_v3_font \
-  test_action_delta_v2 test_memgui3k test_keyboard_filter
+bash ablate.sh data-scale 10 train            # 10%, 25%, 50%, or 100% training data
+bash ablate.sh layout none train         # none, 3x1, 3x2, or 3x3
+bash ablate.sh modules no_diff train     # no_diff, no_action, or no_font
+bash ablate.sh coordinates train         # normalized numerical positions
 ```
 
-`INTENTSUM_TEST_MODEL=/path/to/flan-t5-base` overrides the test tokenizer location. The tiny training test uses randomly initialized model weights.
+These runs use AndroidControl's fixed validation and test sets. Evaluate their saved predictions with `intentsum/src/evaluate.py`. Generated results are excluded from the repository.

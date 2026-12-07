@@ -82,7 +82,7 @@ def restore_memgui_links(target):
 
 def restore_ac_subsets(target):
     spec = importlib.util.spec_from_file_location(
-        'release_ac_scale', REPOSITORY/'intentsum/scripts/prepare_ac_data_scale.py')
+        'release_ac_scale', REPOSITORY/'intentsum/src/prepare_ac_data_scale.py')
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     template = REPOSITORY/'data/splits/ac_scale_s42'

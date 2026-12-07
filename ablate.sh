@@ -24,7 +24,7 @@ shift
 # Evaluate saved predictions separately with the shared BiFact cache.
 for argument in "$@"; do
   if [[ "$argument" == evaluate ]]; then
-    echo 'Evaluate saved predictions with intentsum/scripts/evaluate_text_bifact_ocr_only.py --benchmark android_control (see README.md).' >&2
+    echo 'Evaluate saved predictions with intentsum/src/evaluate.py --benchmark android_control (see README.md).' >&2
     exit 2
   fi
 done
